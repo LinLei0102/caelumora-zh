@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "v2.24.3 — Cut and Polished",
+  "count": 1,
+  "ctx": "{version:\"2.24.3\",date:\"2026-06-13\",title:\"v2.24.3 — Cut and Polished\",sections:[{type:\"fixed\",title:\"Fixed\",items:[\"The Jeweler's Prism now does what it promis"
+ },
+ {
+  "text": "v2.5.0 — Caelumora Renamed",
+  "count": 1,
+  "ctx": ",{version:\"2.5.0\",date:\"2026-04-29\",title:\"v2.5.0 — Caelumora Renamed\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Renamed roughly thirty locations,"
+ },
+ {
+  "text": "You successfully defended ",
+  "count": 1,
+  "ctx": "uccess\",title:\"Territory Defended\",message:`You successfully defended ${t}! The siege has been repelled.`,duration:5e3}}},conflict_level_changed:{toNotification"
+ },
+ {
+  "text": " · T1: low → T4: high bonus",
+  "count": 1,
+  "ctx": "(${s.fixedAttribute.skill})`:\" (global)\",\" · T1: low → T4: high bonus\",e.jsx(\"div\",{className:\"mt-1 text-[10px] leading-snug\",style:{color:\"rgba(147,197,253,0.6"
+ },
+ {
+  "text": " (+10 BP per cast) and from",
+  "count": 1,
+  "ctx": "t-secondary)\"},children:\"Sacred Altar\"}),\" (+10 BP per cast) and from\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"dungeon completions\"}"
+ },
+ {
+  "text": " (primary source ~47k/week)",
+  "count": 1,
+  "ctx": "r(--text-secondary)\"},children:\"Tasks\"}),\" (primary source ~47k/week)\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": " couldn't sustain the push.",
+  "count": 1,
+  "ctx": "dren:t}),\" collapsed:\",\" \",e.factionName,\" couldn't sustain the push.\"]}):o.jsxs(o.Fragment,{children:[\"Your garrison held \",o.jsx(\"span\",{className:\"font-semib"
+ },
+ {
+  "text": " reached familiarity level ",
+  "count": 1,
+  "ctx": "ipment Familiarity!`,message:`${e.itemName} reached familiarity level ${e.newLevel}`,duration:4e3}},food_none:{toNotification:e=>e.type!==\"food_none\"?null:{type"
+ },
+ {
+  "text": " skill points refunded for ",
+  "count": 1,
+  "ctx": ",message:e.goldSpent>0?`${e.refundedPoints} skill points refunded for ${it(e.goldSpent)} gold.`:`${e.refundedPoints} skill points refunded.`,duration:3e3}},buil"
+ },
+ {
+  "text": ". The hit never drops below",
+  "count": 1,
+  "ctx": ".9)\"},children:[Math.round(j*100),\"%\"]}),\". The hit never drops below\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(250,204,21,0.9)\"},children:\"1 damage\"}),\": you alw"
+ },
+ {
+  "text": "%, sum of the five sources)",
+  "count": 1,
+  "ctx": "dren:[\"totalDR = min(\",Math.round(j*100),\"%, sum of the five sources)\"]}),e.jsx(\"p\",{children:\"damage = damage × (1 - totalDR)\"})]}),e.jsxs(\"p\",{className:\"text"
+ },
+ {
+  "text": "• Gather specific resources",
+  "count": 1,
+  "ctx": "of XP in a skill\"}),e.jsx(\"li\",{children:\"• Gather specific resources\"}),e.jsx(\"li\",{children:\"• Defeat enemies in combat\"}),e.jsx(\"li\",{children:\"• Gain master"
+ },
+ {
+  "text": "• Increased resource yields",
+  "count": 1,
+  "ctx": "46% at level 99)\"}),e.jsx(\"li\",{children:\"• Increased resource yields\"}),e.jsx(\"li\",{children:\"• Bonus XP gains\"}),e.jsx(\"li\",{children:\"• Chance to double reso"
+ },
+ {
+  "text": "• Instant action completion",
+  "count": 1,
+  "ctx": "• Double XP gain\"}),e.jsx(\"li\",{children:\"• Instant action completion\"}),e.jsx(\"li\",{children:\"• Preserve input materials\"}),e.jsx(\"li\",{children:\"• Gold multip"
+ },
+ {
+  "text": "• Shop boosts (temp & perm)",
+  "count": 1,
+  "ctx": "ment familiarity\"}),e.jsx(\"li\",{children:\"• Shop boosts (temp & perm)\"}),e.jsx(\"li\",{children:\"• Gems (speed / XP / mastery XP / resource bonuses: gold drops, s"
+ },
+ {
+  "text": "+10% Exploration mastery XP",
+  "count": 1,
+  "ctx": "fact_eye\",name:\"Artifact Eye\",description:\"+10% Exploration mastery XP\",icon:\"🔮\",skill:l.EXPLORATION,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"ex_t"
+ },
+ {
+  "text": "+12% Fletching Action Speed",
+  "count": 1,
+  "ctx": "tcher\",name:\"Master Fletcher\",description:\"+12% Fletching Action Speed\",icon:\"🌪️\",skill:l.FLETCHING,tier:ne.TIER_3,cost:3,levelRequired:50,prerequisites:[\"fl_ra"
+ },
+ {
+  "text": "+20% build progress (total)",
+  "count": 1,
+  "ctx": " (max)\"},C_={30:\"+10% build progress\",70:\"+20% build progress (total)\",99:\"+5% build progress\"};function aD(e){const[t,s]=rD[e];return f5.map(n=>{let r=n.descri"
+ },
+ {
+  "text": "+25% mastery XP for 4 hours",
+  "count": 1,
+  "ctx": "ame:\"Mastery Boost (4 Hours)\",description:\"+25% mastery XP for 4 hours\",icon:\"💎\",category:je.BOOSTS,itemType:we.MASTERY_BOOST,cost:{gold:28e3},reward:{boostType"
+ },
+ {
+  "text": "+5% Construction mastery XP",
+  "count": 1,
+  "ctx": "_sense\",name:\"Material Sense\",description:\"+5% Construction mastery XP\",icon:\"🧱\",skill:l.CONSTRUCTION,tier:ne.TIER_1,cost:1,levelRequired:5,prerequisites:[],bon"
+ },
+ {
+  "text": "+5% Crafting resource yield",
+  "count": 1,
+  "ctx": ":85,areaId:\"desert\",benefit:{description:\"+5% Crafting resource yield\",type:\"resource_bonus\",skill:s.CRAFTING,value:.05},buildTime:8*60*60*1e3,buildCost:[{id:\"c"
+ },
+ {
+  "text": "+5% Enchanting Action Speed",
+  "count": 1,
+  "ctx": "ed_mind\",name:\"Focused Mind\",description:\"+5% Enchanting Action Speed\",icon:\"⚡\",skill:l.ENCHANTING,tier:ne.TIER_1,cost:1,levelRequired:5,prerequisites:[],bonuse"
+ },
+ {
+  "text": "+5% Fletching resource gain",
+  "count": 1,
+  "ctx": "s_arrows\",name:\"Bonus Arrows\",description:\"+5% Fletching resource gain\",icon:\"🍀\",skill:l.FLETCHING,tier:ne.TIER_2,cost:2,levelRequired:30,prerequisites:[\"fl_mat"
+ },
+ {
+  "text": "+75% crafting XP for 1 hour",
+  "count": 1,
+  "ctx": "\",name:\"Crafting XP (1 Hour)\",description:\"+75% crafting XP for 1 hour\",icon:\"🧵\",category:je.BOOSTS,itemType:we.XP_BOOST,cost:{gold:4200},reward:{boostType:\"xp\""
+ },
+ {
+  "text": "+75% smithing XP for 1 hour",
+  "count": 1,
+  "ctx": ",name:\"Smithing XP (1 Hour)\",description:\"+75% smithing XP for 1 hour\",icon:\"⚒️\",category:je.BOOSTS,itemType:we.XP_BOOST,cost:{gold:4200},reward:{boostType:\"xp\""
+ },
+ {
+  "text": "⚠️ Waiting for resources...",
+  "count": 1,
+  "ctx": "rn t.length>0?`⚠️ Need: ${t.join(\", \")}`:\"⚠️ Waiting for resources...\";const n=ka[e];return`${n.icon} ${n.text}`}function hg(e,t){const s=Mm(e,t),n=Bc(t),r=C(i="
+ },
+ {
+  "text": "❌ Not Enough Star Fragments",
+  "count": 1,
+  "ctx": "u)return oe({type:\"prestige_error\",title:\"❌ Not Enough Star Fragments\",message:`Refund costs ${u} star fragments.`}),!1;if(s.removeGold(d,\"prestige_refund\",`Ref"
+ },
+ {
+  "text": "A Tumba do Soberano Decaído",
+  "count": 1,
+  "ctx": "st_steps\"}},{id:\"composiia_171842\",title:\"A Tumba do Soberano Decaído\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Tumba do Soberano Decaído.ogg\",un"
+ },
+ {
+  "text": "Achievement unlock fanfares",
+  "count": 1,
+  "ctx": "ements\",label:\"Achievements\",description:\"Achievement unlock fanfares\",value:f.categoryVolumes[u.ACHIEVEMENTS],onChange:t=>S(u.ACHIEVEMENTS,t)}),e.jsx(k,{id:\"vo"
+ },
+ {
+  "text": "Advanced Cartographer's Den",
+  "count": 1,
+  "ctx": "ut Tower\"],effName:[\"Cartographer's Den\",\"Advanced Cartographer's Den\",\"Grand Cartographer's Den\"],prodIdBase:\"exploration_scout_tower\",effIdBase:\"exploration_c"
+ },
+ {
+  "text": "All properties already rare",
+  "count": 1,
+  "ctx": "?i.star_scroll<1?\"Need a Star Scroll\":\"\":\"All properties already rare\",R=!t.isElder&&(t.starScrollCount??0)>=1&&!t.voidEnchanted&&i.void_scroll>=1,j=t.isElder?\""
+ },
+ {
+  "text": "Assistants allow you to run",
+  "count": 1,
+  "ctx": "le:{color:\"var(--text-muted)\"},children:[\"Assistants allow you to run\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"concurrent actions\"})"
+ },
+ {
+  "text": "Bonus Golden Fish (1 extra)",
+  "count": 1,
+  "ctx": "bonus_rare_fish\",chance:.015,description:\"Bonus Golden Fish (1 extra)\"},enchanting:{type:\"extra_enchant_property\",chance:.02,description:\"Focus casts: roll one "
+ },
+ {
+  "text": "Boosts open at total level ",
+  "count": 1,
+  "ctx": "oosts\",s,n))return{canPurchase:!1,reason:\"Boosts open at total level \"+xt.shopBoosts.unlockLevel};if(e.category===je.UPGRADES&&!Ks(\"shopUpgrades\",s,n))return{ca"
+ },
+ {
+  "text": "Bug Fixes & Quality of Life",
+  "count": 1,
+  "ctx": "version:\"0.24.0\",date:\"2026-02-28\",title:\"Bug Fixes & Quality of Life\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Bank capacity significantly expan"
+ },
+ {
+  "text": "Buy tools and special items",
+  "count": 1,
+  "ctx": "={shop:{id:\"shop\",name:\"Shop\",description:\"Buy tools and special items\",icon:\"🛒\",unlockLevel:25,unlockSkill:null},shopBoosts:{id:\"shopBoosts\",name:\"Shop Boosts\""
+ },
+ {
+  "text": "Choose a skill to use your ",
+  "count": 1,
+  "ctx": "le:{color:\"var(--text-primary)\"},children:\"Choose a skill to use your \"+z+\".\"});if(o===\"xp_potion_500k\")return e.jsxs(f,{...y,title:\"🧪 XP Potion (500k)\",maxWidt"
+ },
+ {
+  "text": "Combat operation: defeated ",
+  "count": 1,
+  "ctx": "\"gain\",text:o.jsxs(o.Fragment,{children:[\"Combat operation: defeated \",it(e.unitsKilled),\" \",e.factionName,\" unit\",e.unitsKilled===1?\"\":\"s\",\" in\",\" \",o.jsx(\"spa"
+ },
+ {
+  "text": "Complete 1 combat operation",
+  "count": 1,
+  "ctx": "ar_effort\",name:\"War Effort\",description:\"Complete 1 combat operation\",type:be.DAILY,difficulty:ye.EASY,icon:\"⚔️\",conditions:[{type:ge.COMPLETE_OPERATIONS,targe"
+ },
+ {
+  "text": "Complete 100 Mining actions",
+  "count": 1,
+  "ctx": "ing_10\",name:\"Miner's Start\",description:\"Complete 100 Mining actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"⛏️\",conditions:[{type:ge.COMPLETE_ACTIONS,targetVa"
+ },
+ {
+  "text": "Complete 30 Fishing actions",
+  "count": 1,
+  "ctx": "rgetValue:30,skill:l.FISHING,description:\"Complete 30 Fishing actions\"}],rewards:{gold:600,skillXp:[{skill:l.WOODCUTTING,amount:2e3},{skill:l.FISHING,amount:150"
+ },
+ {
+  "text": "Complete 5 very hard quests",
+  "count": 1,
+  "ctx": ",name:\"Legendary Questmaster\",description:\"Complete 5 very hard quests\",category:he.PROGRESSION,tier:me.GOLD,icon:\"🏆\",conditions:[{type:\"quests_completed\",targe"
+ },
+ {
+  "text": "Complete 50 Agility actions",
+  "count": 1,
+  "ctx": "agility_5\",name:\"Warm-Up Lap\",description:\"Complete 50 Agility actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"🏃\",conditions:[{type:ge.COMPLETE_ACTIONS,targetVa"
+ },
+ {
+  "text": "Complete 500 Mining actions",
+  "count": 1,
+  "ctx": "ing_50\",name:\"Ore Collector\",description:\"Complete 500 Mining actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"⛏️\",conditions:[{type:ge.COMPLETE_ACTIONS,target"
+ },
+ {
+  "text": "Convert + enchant gold cost",
+  "count": 1,
+  "ctx": "llCount:1};t().removeGold(g,\"enchanting\",\"Convert + enchant gold cost\"),e(x=>({enchantedItems:{...x.enchantedItems,[y]:v}})),s.addEnchantedItem(y),Je(\"ui_enchan"
+ },
+ {
+  "text": "Craft a full iron armor set",
+  "count": 1,
+  "ctx": "\"iron_will\",name:\"Iron Will\",description:\"Craft a full iron armor set\",category:he.EQUIPMENT,tier:me.SILVER,icon:\"⚙️\",conditions:[{type:\"equipment_owned\",equipm"
+ },
+ {
+  "text": "Craft sturdy steel footwear",
+  "count": 1,
+  "ctx": "el_boots\",name:\"Steel Boots\",description:\"Craft sturdy steel footwear\",skill:l.SMITHING,levelRequired:50,baseInterval:4725,baseSkillXp:95,baseMasteryXp:19,gold:"
+ },
+ {
+  "text": "currency.gold is negative (",
+  "count": 1,
+  "ctx": "(Number.isFinite(a.gold)?a.gold<0&&t.push(`currency.gold is negative (${a.gold})`):t.push(`currency.gold is not finite (${a.gold})`))}for(const a of[\"health\",\"s"
+ },
+ {
+  "text": "Decoding audio data failed.",
+  "count": 1,
+  "ctx": "ar n=function(){t._emit(\"loaderror\",null,\"Decoding audio data failed.\")},o=function(u){u&&t._sounds.length>0?(c[t._src]=u,s(t,u)):n()};typeof Promise<\"u\"&&r.ctx"
+ },
+ {
+  "text": "Defeat 30 Orcs in the field",
+  "count": 1,
+  "ctx": "targetValue:30,enemyId:\"orc\",description:\"Defeat 30 Orcs in the field\"},{type:\"complete_actions\",targetValue:60,skill:l.SMITHING,description:\"Complete 60 Smithi"
+ },
+ {
+  "text": "Deliver 30 Cooked Swordfish",
+  "count": 1,
+  "ctx": "esourceId:\"cooked_swordfish\",description:\"Deliver 30 Cooked Swordfish\"}],rewards:{gold:2e3,skillXp:[{skill:l.WOODCUTTING,amount:4e3},{skill:l.FLETCHING,amount:3"
+ },
+ {
+  "text": "Enchanting action gold cost",
+  "count": 1,
+  "ctx": "s\");return}t().removeGold(y,\"enchanting\",\"Enchanting action gold cost\");const v=s.getSkillLevel(l.ENCHANTING),b=s.getGemBonuses(l.ENCHANTING).enchantingPotency,"
+ },
+ {
+  "text": "Equip items to gain bonuses",
+  "count": 1,
+  "ctx": "yle:{color:\"var(--text-muted)\"},children:\"Equip items to gain bonuses\"})]});const d={};n.forEach(l=>{const a=l.skill?`${l.type}_${l.skill}`:l.type;d[a]||(d[a]=["
+ },
+ {
+  "text": "Forge leg armor from bronze",
+  "count": 1,
+  "ctx": "egs\",name:\"Bronze Platelegs\",description:\"Forge leg armor from bronze\",skill:l.SMITHING,levelRequired:15,baseInterval:4050,baseSkillXp:30,baseMasteryXp:8,costs:"
+ },
+ {
+  "text": "Guilherme Bernardes William",
+  "count": 1,
+  "ctx": "splayName:\"Guilherme Bernardes\",realName:\"Guilherme Bernardes William\",profileUrl:\"https://pixabay.com/users/guilhermebernardes-24203804/\",youtubeUrl:\"https://y"
+ },
+ {
+  "text": "Instantly gain 100,000 gold",
+  "count": 1,
+  "ctx": "h\",name:\"Prestige Gold Pouch\",description:\"Instantly gain 100,000 gold\",icon:\"💰\",category:gt.UTILITY,cost:{prestigePoints:20},reward:{utilityType:\"gold_pouch_10"
+ },
+ {
+  "text": "Maximum purchases reached (",
+  "count": 1,
+  "ctx": "maxPurchases)return{canPurchase:!1,reason:`Maximum purchases reached (${a.maxPurchases}/${a.maxPurchases})`};if(a.requirements){for(const c of a.requirements)if"
+ },
+ {
+  "text": "N/A: repair relations first",
+  "count": 1,
+  "ctx": "ba(167,139,250,0.16)\"},W=500,$e={hostile:\"N/A: repair relations first\",stranger:\"Not eligible for membership\",known:\"Can join guild: +25% reputation gain bonus\""
+ },
+ {
+  "text": "No room for the rewards of ",
+  "count": 1,
+  "ctx": "erity:\"warning\",title:\"📦 No Room\",message:`No room for the rewards of ${e.questName}: your backpack and bank are full. Free a slot, then claim again.`,duration:"
+ },
+ {
+  "text": "None · available from start",
+  "count": 1,
+  "ctx": "yle:{color:\"var(--text-muted)\"},children:\"None · available from start\"})]}),e.jsxs(\"tr\",{className:\"border-b border-[#0a1222]/60\",children:[e.jsx(\"td\",{classNam"
+ },
+ {
+  "text": "Not eligible for membership",
+  "count": 1,
+  "ctx": "e:\"N/A: repair relations first\",stranger:\"Not eligible for membership\",known:\"Can join guild: +25% reputation gain bonus\",trusted:\"Member perk: +5% Speed in ski"
+ },
+ {
+  "text": "Open menu, rewards to claim",
+  "count": 1,
+  "ctx": "tive flex md:hidden p-2\",\"aria-label\":Te?\"Open menu, rewards to claim\":\"Open menu\",children:[Te&&o.jsx(\"span\",{className:\"absolute top-1 right-1 w-2 h-2 rounded"
+ },
+ {
+  "text": "Open the Building Board in ",
+  "count": 1,
+  "ctx": "le:{color:\"var(--text-muted)\"},children:[\"Open the Building Board in \",_||\"a faction home area\",\" and pick from the Commerce category.\"]})]})})()]})}export{Ue a"
+ },
+ {
+  "text": "Permanent +1% resource gain",
+  "count": 1,
+  "ctx": "r_upgrade_1\",name:\"Fortune I\",description:\"Permanent +1% resource gain\",icon:\"🍀\",category:je.UPGRADES,itemType:we.RESOURCE_MULTIPLIER,cost:{gold:7e4},reward:{up"
+ },
+ {
+  "text": "Permanent +2% resource gain",
+  "count": 1,
+  "ctx": "_upgrade_2\",name:\"Fortune II\",description:\"Permanent +2% resource gain\",icon:\"🍀\",category:je.UPGRADES,itemType:we.RESOURCE_MULTIPLIER,cost:{gold:14e4},reward:{u"
+ },
+ {
+  "text": "Permanent +3% resource gain",
+  "count": 1,
+  "ctx": "upgrade_3\",name:\"Fortune III\",description:\"Permanent +3% resource gain\",icon:\"🍀\",category:je.UPGRADES,itemType:we.RESOURCE_MULTIPLIER,cost:{gold:28e4},reward:{u"
+ },
+ {
+  "text": "Permanent +6% resource gain",
+  "count": 1,
+  "ctx": "_1\",name:\"Abundant Harvest I\",description:\"Permanent +6% resource gain\",icon:\"🌾\",category:gt.MULTIPLIERS,cost:{prestigePoints:35},reward:{bonusId:\"resourceMulti"
+ },
+ {
+  "text": "Prestige celebration sounds",
+  "count": 1,
+  "ctx": "e-prestige\",label:\"Prestige\",description:\"Prestige celebration sounds\",value:f.categoryVolumes[u.PRESTIGE],onChange:t=>S(u.PRESTIGE,t)}),e.jsx(k,{id:\"volume-err"
+ },
+ {
+  "text": "Raw materials, combat drops",
+  "count": 1,
+  "ctx": "ier:\"P\",range:\"100+\",price:\"180–600g\",ex:\"Raw materials, combat drops\"},{tier:\"P\",range:\"100+\",price:\"280–700g\",ex:\"Void bars, cooked food\"},{tier:\"P\",range:\"10"
+ },
+ {
+  "text": "Reach level 25 in any skill",
+  "count": 1,
+  "ctx": "journeyman\",name:\"Journeyman\",description:\"Reach level 25 in any skill\",category:he.SKILLS,tier:me.SILVER,icon:\"🎓\",conditions:[{type:\"skill_level\",targetValue:2"
+ },
+ {
+  "text": "Reach level 50 in any skill",
+  "count": 1,
+  "ctx": "},{id:\"expert\",name:\"Expert\",description:\"Reach level 50 in any skill\",category:he.SKILLS,tier:me.GOLD,icon:\"⭐\",conditions:[{type:\"skill_level\",targetValue:50}]"
+ },
+ {
+  "text": "Reach level 50 in Fletching",
+  "count": 1,
+  "ctx": "id:\"fletcher\",name:\"Fletcher\",description:\"Reach level 50 in Fletching\",category:he.SKILLS,tier:me.SILVER,icon:\"🏹\",conditions:[{type:\"skill_level\",skill:l.FLETC"
+ },
+ {
+  "text": "Reach level 75 in any skill",
+  "count": 1,
+  "ctx": "3},{id:\"master\",name:\"Master\",description:\"Reach level 75 in any skill\",category:he.SKILLS,tier:me.PLATINUM,icon:\"💫\",conditions:[{type:\"skill_level\",targetValue"
+ },
+ {
+  "text": "Reach level 99 in any skill",
+  "count": 1,
+  "ctx": "\"maxed_out\",name:\"Maxed Out\",description:\"Reach level 99 in any skill\",category:he.SKILLS,tier:me.DIAMOND,icon:\"✨\",conditions:[{type:\"skill_level\",targetValue:9"
+ },
+ {
+  "text": "Reach level 99 in Fletching",
+  "count": 1,
+  "ctx": "tcher\",name:\"Master Fletcher\",description:\"Reach level 99 in Fletching\",category:he.SKILLS,tier:me.DIAMOND,icon:\"🎯\",conditions:[{type:\"skill_level\",skill:l.FLET"
+ },
+ {
+  "text": "Single piece of Aurora Logs",
+  "count": 1,
+  "ctx": "ora_logs\",name:\"Aurora Logs\",description:\"Single piece of Aurora Logs\",icon:\"✨\",category:je.RESOURCES,itemType:we.SINGLE_RESOURCE,cost:{gold:7e3},reward:{resour"
+ },
+ {
+  "text": "Soft feathers from chickens",
+  "count": 1,
+  "ctx": "hers\",name:\"Chicken Feathers\",description:\"Soft feathers from chickens\",icon:\"🐔\",category:\"combat\"},goblin_ears:{id:\"goblin_ears\",name:\"Goblin Ears\",description"
+ },
+ {
+  "text": "Steamed lobster, a delicacy",
+  "count": 1,
+  "ctx": "obster\",name:\"Cooked Lobster\",description:\"Steamed lobster, a delicacy\",icon:\"🦞\",category:\"food\"},cooked_shark:{id:\"cooked_shark\",name:\"Cooked Shark\",descriptio"
+ },
+ {
+  "text": "The end of the guided steps",
+  "count": 1,
+  "ctx": "complete:{label:\"Tutorial Complete\",text:\"The end of the guided steps\"}};function Zr(){return e.jsxs(\"div\",{className:\"space-y-3\",children:[e.jsx(\"p\",{className"
+ },
+ {
+  "text": "Train your Enchanting skill",
+  "count": 1,
+  "ctx": ":\"Reach Enchanting level 80\",description:\"Train your Enchanting skill\"},{label:\"Complete 50 Enchanting actions this run\",description:\"Focus-enchant any item 50 "
+ },
+ {
+  "text": "Treasury storage costs gold",
+  "count": 1,
+  "ctx": "e:{color:\"rgba(239,68,68,0.8)\"},children:\"Treasury storage costs gold\"}),L(r).map(x=>e.jsx(\"div\",{style:{color:\"rgba(239,68,68,0.8)\"},children:x},x))]})]},r.id)"
+ },
+ {
+  "text": "v2.9.1 — Treasury Stockpile",
+  "count": 1,
+  "ctx": "{version:\"2.9.1\",date:\"2026-05-06\",title:\"v2.9.1 — Treasury Stockpile\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Crafting actions auto-draw materi"
+ },
+ {
+  "text": "Wealth (shared-table drops)",
+  "count": 1,
+  "ctx": "Fixed(2)}%`},{source:\"enchantment\",label:\"Wealth (shared-table drops)\",getValue:e=>e.lootInputs.wealth,format:e=>`${(e*100).toFixed(2)}%`},{source:\"enchantment\""
+ },
+ {
+  "text": "Weapon Special Attack Types",
+  "count": 1,
+  "ctx": "{color:\"var(--text-secondary)\"},children:\"Weapon Special Attack Types\"}),e.jsxs(\"p\",{className:\"text-[10px] mb-2\",style:{color:\"var(--text-muted)\"},children:[\"W"
+ },
+ {
+  "text": "Working outside the Sanctum",
+  "count": 1,
+  "ctx": "{color:\"var(--text-secondary)\"},children:\"Working outside the Sanctum\"}),e.jsxs(\"ul\",{className:\"text-[10px] space-y-0.5\",style:{color:\"var(--text-muted)\"},chil"
+ },
+ {
+  "text": " + floor(your Combat level ×",
+  "count": 1,
+  "ctx": "ary)\"},children:[ie.basePresencePerKill,\" + floor(your Combat level ×\",\" \",ie.presenceLevelScaling,\")\"]}),\" \",\"presence from the target\"]}),e.jsxs(\"li\",{childre"
+ },
+ {
+  "text": " and skip all further steps.",
+  "count": 1,
+  "ctx": "74,222,128,0.9)\"},children:\"0 damage\"}),\" and skip all further steps.\"]}),e.jsxs(\"p\",{className:\"text-[10px] mt-0.5\",style:{color:\"var(--text-muted)\"},children:"
+ },
+ {
+  "text": " outside the Arcane Sanctum.",
+  "count": 1,
+  "ctx": "\"rgba(251,191,36,0.9)\"},children:\"×2\"}),\" outside the Arcane Sanctum.\"]}),e.jsxs(\"li\",{children:[\"• The \",e.jsx(\"em\",{children:\"Traveler's Resonance\"}),\" access"
+ },
+ {
+  "text": " right-sheet to select up to",
+  "count": 1,
+  "ctx": "ext-secondary)\"},children:\"Blessings\"}),\" right-sheet to select up to\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"2 active blessings\"})"
+ },
+ {
+  "text": " to set to mastery level 99.",
+  "count": 1,
+  "ctx": "}),\" Choose which action in\",\" \",h.name,\" to set to mastery level 99.\"]})}),e.jsxs(\"div\",{children:[e.jsxs(\"div\",{className:\"flex items-center justify-between m"
+ },
+ {
+  "text": " world-map__traveller--glide",
+  "count": 1,
+  "ctx": "iv\",{className:`world-map__traveller${d?\" world-map__traveller--glide\":\"\"}`,\"data-testid\":\"world-map-traveller\",\"data-role\":r.role,\"aria-hidden\":\"true\",style:{t"
+ },
+ {
+  "text": " You have already prestiged ",
+  "count": 1,
+  "ctx": "t class bonuses will be replaced.\",E&&(Y?` You have already prestiged ${r==null?void 0:r.primarySkill}, so ${r==null?void 0:r.name} evolves immediately and you "
+ },
+ {
+  "text": ": your XP and level are kept",
+  "count": 1,
+  "ctx": "ext-secondary)\"},children:\"level 120\"}),\": your XP and level are kept\"]}),e.jsxs(\"li\",{children:[\"• Earn\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(167,139,250,0.9"
+ },
+ {
+  "text": "[deferBatch] callback error:",
+  "count": 1,
+  "ctx": "t s of t)try{s()}catch(n){console.error(\"[deferBatch] callback error:\",n)}}))}const Nv={[l.WOODCUTTING]:\"Hatchet\",[l.MINING]:\"Pickaxe\",[l.FISHING]:\"Fishing Rod\""
+ },
+ {
+  "text": "[Steam] Achievement synced: ",
+  "count": 1,
+  "ctx": "lockAchievement(t);return n&&console.log(`[Steam] Achievement synced: ${e} -> ${t}`),n}catch(n){return console.error(`[Steam] Failed to sync achievement: ${e}`,"
+ },
+ {
+  "text": "• Chance to double resources",
+  "count": 1,
+  "ctx": " Bonus XP gains\"}),e.jsx(\"li\",{children:\"• Chance to double resources\"})]})]}),e.jsxs(\"div\",{children:[e.jsx(\"h3\",{className:\"font-semibold mb-2\",style:{color:\""
+ },
+ {
+  "text": "• If your current area has a",
+  "count": 1,
+  "ctx": "ted)\"},children:[e.jsxs(\"li\",{children:[\"• If your current area has a\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"commerce building\"}),"
+ },
+ {
+  "text": "• On completion, you receive",
+  "count": 1,
+  "ctx": "ldren:\"10×\"})]}),e.jsxs(\"li\",{children:[\"• On completion, you receive\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(74,222,128,0.9)\"},children:\"guaranteed drops\"}),\" "
+ },
+ {
+  "text": "+1 Guaranteed Extra Resource",
+  "count": 1,
+  "ctx": "5% Action Speed\"},{level:30,description:\"+1 Guaranteed Extra Resource\"},{level:35,description:\"+1% XP Gain (Total: +3%)\"},{level:40,description:\"+10% Action Spe"
+ },
+ {
+  "text": "+10% Action Speed for 1 hour",
+  "count": 1,
+  "ctx": "name:\"Speed Boost (1 Hour)\",description:\"+10% Action Speed for 1 hour\",icon:\"⚡\",category:je.BOOSTS,itemType:we.SPEED_BOOST,cost:{gold:7e3},reward:{boostType:\"sp"
+ },
+ {
+  "text": "+10% Jewelry preserve inputs",
+  "count": 1,
+  "ctx": ":120,name:\"Master Lapidary\",description:\"+10% Jewelry preserve inputs\",appliesTo:l.JEWELRY,bonusType:\"preserve\",value:.1,implemented:!0},{id:\"exploration_110\",s"
+ },
+ {
+  "text": "+12% Enchanting Action Speed",
+  "count": 1,
+  "ctx": "ter\",name:\"Master Enchanter\",description:\"+12% Enchanting Action Speed\",icon:\"🌪️\",skill:l.ENCHANTING,tier:ne.TIER_3,cost:3,levelRequired:50,prerequisites:[\"en_r"
+ },
+ {
+  "text": "+3% Exploration action speed",
+  "count": 1,
+  "ctx": "level:110,name:\"Pathfinder\",description:\"+3% Exploration action speed\",appliesTo:l.EXPLORATION,bonusType:\"speed\",value:.03,implemented:!0},{id:\"exploration_120\""
+ },
+ {
+  "text": "+5% Enchanting resource gain",
+  "count": 1,
+  "ctx": "_resonance\",name:\"Resonance\",description:\"+5% Enchanting resource gain\",icon:\"🍀\",skill:l.ENCHANTING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"en_ma"
+ },
+ {
+  "text": "+5% Exploration Action Speed",
+  "count": 1,
+  "ctx": "ex_keen_eye\",name:\"Keen Eye\",description:\"+5% Exploration Action Speed\",icon:\"👁️\",skill:l.EXPLORATION,tier:ne.TIER_1,cost:1,levelRequired:5,prerequisites:[],bon"
+ },
+ {
+  "text": "+5% Woodcutting action speed",
+  "count": 1,
+  "ctx": "120,name:\"Ancient Arborist\",description:\"+5% Woodcutting action speed\",appliesTo:l.WOODCUTTING,bonusType:\"speed\",value:.05,implemented:!0},{id:\"mining_110\",skil"
+ },
+ {
+  "text": "+5% Woodcutting Action Speed",
+  "count": 1,
+  "ctx": "ift_chop\",name:\"Swift Chop\",description:\"+5% Woodcutting Action Speed\",icon:\"⚡\",skill:l.WOODCUTTING,tier:ne.TIER_1,cost:1,levelRequired:5,prerequisites:[],bonus"
+ },
+ {
+  "text": "+75% fletching XP for 1 hour",
+  "count": 1,
+  "ctx": "name:\"Fletching XP (1 Hour)\",description:\"+75% fletching XP for 1 hour\",icon:\"🏹\",category:je.BOOSTS,itemType:we.XP_BOOST,cost:{gold:4200},reward:{boostType:\"xp\""
+ },
+ {
+  "text": "+8% Exploration Action Speed",
+  "count": 1,
+  "ctx": "it\",name:\"Pathfinder's Grit\",description:\"+8% Exploration Action Speed\",icon:\"🥾\",skill:l.EXPLORATION,tier:ne.TIER_4,cost:2,levelRequired:75,prerequisites:[\"ex_e"
+ },
+ {
+  "text": "🚫 Facility access refused · ",
+  "count": 1,
+  "ctx": "lor:\"rgba(252,165,165,0.95)\"},children:[\"🚫 Facility access refused · \",W]}),o.jsx(\"div\",{className:\"text-[10px]\",style:{color:\"var(--text-secondary)\"},children:"
+ },
+ {
+  "text": "10% chance +2 ore per action",
+  "count": 1,
+  "ctx": "vel:120,name:\"Earthbreaker\",description:\"10% chance +2 ore per action\",appliesTo:l.MINING,bonusType:\"other\",value:.1,implemented:!0},{id:\"combat_120\",skill:l.CO"
+ },
+ {
+  "text": "A pearl blessed by the tides",
+  "count": 1,
+  "ctx": "g_gem\",name:\"Angler's Pearl\",description:\"A pearl blessed by the tides\",icon:\"🎣\",sourceSkill:l.FISHING,fixedAttribute:{type:\"action_speed\",skill:l.FISHING},rand"
+ },
+ {
+  "text": "A refined bar of pure copper",
+  "count": 1,
+  "ctx": "opper_bar\",name:\"Copper Bar\",description:\"A refined bar of pure copper\",icon:\"🟫\",category:\"bars\"},tin_bar:{id:\"tin_bar\",name:\"Tin Bar\",description:\"A refined ba"
+ },
+ {
+  "text": "Arcane scholars and jewelers",
+  "count": 1,
+  "ctx": "nters\",name:\"The Enchanters\",description:\"Arcane scholars and jewelers\",icon:\"🔮\",skillFocus:[\"enchanting\",\"jewelry\"],factionAlignment:\"black_market\",joinRequire"
+ },
+ {
+  "text": "Basic logs from normal trees",
+  "count": 1,
+  "ctx": "mal_logs\",name:\"Normal Logs\",description:\"Basic logs from normal trees\",icon:\"🌲\",category:\"logs\"},oak_logs:{id:\"oak_logs\",name:\"Oak Logs\",description:\"Sturdy lo"
+ },
+ {
+  "text": "Click to assign (fresh bond)",
+  "count": 1,
+  "ctx": ")\"},children:x?\"✓ Currently assigned\":d?\"Click to assign (fresh bond)\":\"Click to reassign: bond preserved\"}),r&&e.jsx(\"div\",{className:\"mt-1\",style:{color:\"rgba"
+ },
+ {
+  "text": "Complete 100 Fishing actions",
+  "count": 1,
+  "ctx": "shing_10\",name:\"First Catch\",description:\"Complete 100 Fishing actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"🎣\",conditions:[{type:ge.COMPLETE_ACTIONS,targetVa"
+ },
+ {
+  "text": "Complete 100 quests in total",
+  "count": 1,
+  "ctx": "_addict\",name:\"Quest Addict\",description:\"Complete 100 quests in total\",category:he.PROGRESSION,tier:me.GOLD,icon:\"🎯\",conditions:[{type:\"quests_completed\",targe"
+ },
+ {
+  "text": "Complete 250 Agility actions",
+  "count": 1,
+  "ctx": "y_25\",name:\"Sprint Training\",description:\"Complete 250 Agility actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"🏃\",conditions:[{type:ge.COMPLETE_ACTIONS,target"
+ },
+ {
+  "text": "Complete 250 Cooking actions",
+  "count": 1,
+  "ctx": "dium_cooking_25\",name:\"Chef\",description:\"Complete 250 Cooking actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"🍳\",conditions:[{type:ge.COMPLETE_ACTIONS,target"
+ },
+ {
+  "text": "Complete 5 combat operations",
+  "count": 1,
+  "ctx": "ed_campaign\",name:\"Campaign\",description:\"Complete 5 combat operations\",type:be.WEEKLY,difficulty:ye.MEDIUM,icon:\"🏴\",conditions:[{type:ge.COMPLETE_OPERATIONS,ta"
+ },
+ {
+  "text": "Complete 5,000 total actions",
+  "count": 1,
+  "ctx": "ons_500\",name:\"Action Hero\",description:\"Complete 5,000 total actions\",type:be.WEEKLY,difficulty:ye.MEDIUM,icon:\"⚡\",conditions:[{type:ge.COMPLETE_ACTIONS,target"
+ },
+ {
+  "text": "Complete 50 Crafting actions",
+  "count": 1,
+  "ctx": "ng_5\",name:\"Artisan's Touch\",description:\"Complete 50 Crafting actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"🔨\",conditions:[{type:ge.COMPLETE_ACTIONS,targetVa"
+ },
+ {
+  "text": "Complete 50 Smithing actions",
+  "count": 1,
+  "ctx": "hing_5\",name:\"Forge Basics\",description:\"Complete 50 Smithing actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"⚒️\",conditions:[{type:ge.COMPLETE_ACTIONS,targetVa"
+ },
+ {
+  "text": "Complete 500 Fishing actions",
+  "count": 1,
+  "ctx": "um_fishing_50\",name:\"Angler\",description:\"Complete 500 Fishing actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"🎣\",conditions:[{type:ge.COMPLETE_ACTIONS,target"
+ },
+ {
+  "text": "Complete 60 Smithing actions",
+  "count": 1,
+  "ctx": "etValue:60,skill:l.SMITHING,description:\"Complete 60 Smithing actions\"}],rewards:{gold:2500,skillXp:[{skill:l.SMITHING,amount:5e3},{skill:l.COMBAT,amount:4e3}],"
+ },
+ {
+  "text": "Complete 750 Agility actions",
+  "count": 1,
+  "ctx": "ity_75\",name:\"Weekly Runner\",description:\"Complete 750 Agility actions\",type:be.WEEKLY,difficulty:ye.EASY,icon:\"🏃\",conditions:[{type:ge.COMPLETE_ACTIONS,targetV"
+ },
+ {
+  "text": "Complete 750 Cooking actions",
+  "count": 1,
+  "ctx": "oking_75\",name:\"Weekly Cook\",description:\"Complete 750 Cooking actions\",type:be.WEEKLY,difficulty:ye.EASY,icon:\"🍳\",conditions:[{type:ge.COMPLETE_ACTIONS,targetV"
+ },
+ {
+  "text": "Completed 25% of all actions",
+  "count": 1,
+  "ctx": "ercent:25,title:\"Apprentice\",description:\"Completed 25% of all actions\",icon:\"🔨\",titleTier:\"common\"},{id:\"actions_50\",category:Rt.ACTIONS,thresholdPercent:50,ti"
+ },
+ {
+  "text": "Completed 50% of all actions",
+  "count": 1,
+  "ctx": "rcent:50,title:\"Journeyman\",description:\"Completed 50% of all actions\",icon:\"⚒️\",titleTier:\"uncommon\"},{id:\"actions_75\",category:Rt.ACTIONS,thresholdPercent:75,"
+ },
+ {
+  "text": "Completed 75% of all actions",
+  "count": 1,
+  "ctx": "ent:75,title:\"Master Worker\",description:\"Completed 75% of all actions\",icon:\"🏅\",titleTier:\"rare\"},{id:\"actions_100\",category:Rt.ACTIONS,thresholdPercent:100,ti"
+ },
+ {
+  "text": "Craft 10 pieces of equipment",
+  "count": 1,
+  "ctx": "ipment_1\",name:\"First Forge\",description:\"Craft 10 pieces of equipment\",type:be.DAILY,difficulty:ye.EASY,icon:\"🛡️\",conditions:[{type:ge.CRAFT_EQUIPMENT,targetVa"
+ },
+ {
+  "text": "Craft 50 pieces of equipment",
+  "count": 1,
+  "ctx": "_5\",name:\"Equipment Crafter\",description:\"Craft 50 pieces of equipment\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"🛡️\",conditions:[{type:ge.CRAFT_EQUIPMENT,target"
+ },
+ {
+  "text": "Craft a full steel armor set",
+  "count": 1,
+  "ctx": "esolve\",name:\"Steel Resolve\",description:\"Craft a full steel armor set\",category:he.EQUIPMENT,tier:me.GOLD,icon:\"🛡️\",conditions:[{type:\"equipment_owned\",equipme"
+ },
+ {
+  "text": "Crystallized Aether Consumed",
+  "count": 1,
+  "ctx": "9:\"Mastery 99s\",totalAetherCrystallized:\"Crystallized Aether Consumed\",totalBarsSmithed:\"Bars Smithed\",totalEnemiesDefeated:\"Enemies Defeated\",totalEquipmentCra"
+ },
+ {
+  "text": "Defeat 100 enemies in combat",
+  "count": 1,
+  "ctx": "unter\",name:\"Chicken Hunter\",description:\"Defeat 100 enemies in combat\",category:he.COMBAT,tier:me.BRONZE,icon:\"🐔\",conditions:[{type:\"statistic\",statisticKey:\"t"
+ },
+ {
+  "text": "Earn 10,000 XP while offline",
+  "count": 1,
+  "ctx": "rior\",name:\"Offline Warrior\",description:\"Earn 10,000 XP while offline\",category:he.SPECIAL,tier:me.SILVER,icon:\"💤\",conditions:[{type:\"statistic\",statisticKey:\""
+ },
+ {
+  "text": "Eat Interval & Speed Bonuses",
+  "count": 1,
+  "ctx": "color:\"var(--text-secondary)\"},children:\"Eat Interval & Speed Bonuses\"}),e.jsxs(\"p\",{className:\"text-[10px] mb-1.5\",style:{color:\"var(--text-muted)\"},children:["
+ },
+ {
+  "text": "Economy statistics tracking.",
+  "count": 1,
+  "ctx": "oosts.\",\"Comprehensive tooltip system.\",\"Economy statistics tracking.\",\"Keyboard shortcuts for navigation.\",\"Action limit selector with presets.\"]}]},{version:\""
+ },
+ {
+  "text": "Error playing sound variant ",
+  "count": 1,
+  "ctx": "{r}`;this.play(a)}catch(n){console.error(`Error playing sound variant ${t}:`,n)}}stopAll(){try{co.Howler.stop(),this.activeSoundCount=0}catch(t){console.error(\""
+ },
+ {
+  "text": "Escape closes either picker.",
+  "count": 1,
+  "ctx": "/class name instead of \"Race\"/\"Class\".',\"Escape closes either picker.\"]},{type:\"changed\",title:\"Changed\",items:[\"Building Board search and category filters move"
+ },
+ {
+  "text": "Failed to load pooled sound ",
+  "count": 1,
+  "ctx": ":!0,onloaderror:(i,c)=>{r||(console.warn(`Failed to load pooled sound ${t}:`,c),r=!0),this.failedSounds.add(t)}}));this.soundPools.set(t,n),this.poolIndices.set"
+ },
+ {
+  "text": "Forged in the heat of battle",
+  "count": 1,
+  "ctx": "name:\"Warrior's Bloodstone\",description:\"Forged in the heat of battle\",icon:\"⚔️\",sourceSkill:l.COMBAT,fixedAttribute:{type:\"combat_lifesteal\"},randomAttributePo"
+ },
+ {
+  "text": "friendly processing facility",
+  "count": 1,
+  "ctx": "color:\"rgba(167,139,250,0.9)\"},children:\"friendly processing facility\"}),\" \",\"(forge / kitchen / anvil / altar / workshop) in your current area\",\" \",e.jsx(\"stro"
+ },
+ {
+  "text": "Grill sardines to perfection",
+  "count": 1,
+  "ctx": "dine\",name:\"Cooked Sardine\",description:\"Grill sardines to perfection\",skill:l.COOKING,levelRequired:10,baseInterval:2700,baseSkillXp:30,baseMasteryXp:8,costs:["
+ },
+ {
+  "text": "Grind bones into useful meal",
+  "count": 1,
+  "ctx": "bone_meal\",name:\"Bone Meal\",description:\"Grind bones into useful meal\",skill:l.CRAFTING,levelRequired:1,baseInterval:2025,baseSkillXp:10,baseMasteryXp:3,costs:["
+ },
+ {
+  "text": "Hexa, Feiticeira Tecnológica",
+  "count": 1,
+  "ctx": "restige\"}},{id:\"composiia_190361\",title:\"Hexa, Feiticeira Tecnológica\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Hexa, Feiticeira Tecnológica.ogg\",u"
+ },
+ {
+  "text": "How Prestige Evolution Works",
+  "count": 1,
+  "ctx": ":{color:\"var(--text-primary)\"},children:\"How Prestige Evolution Works\"}),e.jsx(\"span\",{className:\"text-sm select-none\",style:{color:\"var(--text-muted)\"},childre"
+ },
+ {
+  "text": "No gear drops from this foe.",
+  "count": 1,
+  "ctx": "le:{color:\"var(--text-muted)\"},children:\"No gear drops from this foe.\"}):R.map(v=>{var E,q;const A=v.guaranteedAtKc!==void 0?Math.max(1,v.guaranteedAtKc-F):void"
+ },
+ {
+  "text": "Outgoing Damage (Kill Speed)",
+  "count": 1,
+  "ctx": "color:\"var(--text-secondary)\"},children:\"Outgoing Damage (Kill Speed)\"}),e.jsxs(\"p\",{className:\"text-[10px] mb-2\",style:{color:\"var(--text-muted)\"},children:[\"C"
+ },
+ {
+  "text": "Presence Effects per Faction",
+  "count": 1,
+  "ctx": "color:\"var(--text-secondary)\"},children:\"Presence Effects per Faction\"}),e.jsx(\"div\",{className:\"overflow-x-auto\",children:e.jsxs(\"table\",{className:\"w-full tex"
+ },
+ {
+  "text": "Prestige & Assistants Polish",
+  "count": 1,
+  "ctx": "ersion:\"0.94.0\",date:\"2026-03-31\",title:\"Prestige & Assistants Polish\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Prestige panel: tier name, progre"
+ },
+ {
+  "text": "Produce bonus food (1 extra)",
+  "count": 1,
+  "ctx": "ype:\"bonus_food\",chance:.02,description:\"Produce bonus food (1 extra)\"},enchanting:{type:\"bonus_enchantment_xp\",chance:.01,description:\"1.5x Enchanting XP this "
+ },
+ {
+  "text": "Reach level 10 in all skills",
+  "count": 1,
+  "ctx": "s\",name:\"Jack of All Trades\",description:\"Reach level 10 in all skills\",category:he.SKILLS,tier:me.SILVER,icon:\"🎭\",conditions:[{type:\"multiple_skills\",targetVal"
+ },
+ {
+  "text": "Reach level 50 in all skills",
+  "count": 1,
+  "ctx": "rounded\",name:\"Well Rounded\",description:\"Reach level 50 in all skills\",category:he.SKILLS,tier:me.GOLD,icon:\"🌐\",conditions:[{type:\"multiple_skills\",targetValue"
+ },
+ {
+  "text": "Reach level 50 in Enchanting",
+  "count": 1,
+  "ctx": "\"enchanter\",name:\"Enchanter\",description:\"Reach level 50 in Enchanting\",category:he.SKILLS,tier:me.SILVER,icon:\"🔮\",conditions:[{type:\"skill_level\",skill:l.ENCHA"
+ },
+ {
+  "text": "Reach level 90 in any skill.",
+  "count": 1,
+  "ctx": "\",name:\"Approaching Mastery\",description:\"Reach level 90 in any skill.\",category:he.SKILLS,tier:me.PLATINUM,icon:\"🌟\",conditions:[{type:\"skill_level\",targetValue"
+ },
+ {
+  "text": "Reach level 95 in any skill.",
+  "count": 1,
+  "ctx": "ld\",name:\"On the Threshold\",description:\"Reach level 95 in any skill.\",category:he.SKILLS,tier:me.PLATINUM,icon:\"✨\",conditions:[{type:\"skill_level\",targetValue:"
+ },
+ {
+  "text": "Reach level 99 in all skills",
+  "count": 1,
+  "ctx": "e_master\",name:\"True Master\",description:\"Reach level 99 in all skills\",category:he.SKILLS,tier:me.DIAMOND,icon:\"👑\",conditions:[{type:\"multiple_skills\",targetVa"
+ },
+ {
+  "text": "Reach level 99 in Enchanting",
+  "count": 1,
+  "ctx": "master\",name:\"Arcane Master\",description:\"Reach level 99 in Enchanting\",category:he.SKILLS,tier:me.DIAMOND,icon:\"🌟\",conditions:[{type:\"skill_level\",skill:l.ENCH"
+ },
+ {
+  "text": "Reach mastery 99 on all bars",
+  "count": 1,
+  "ctx": "d:\"bar_none\",name:\"Bar None\",description:\"Reach mastery 99 on all bars\",category:he.MASTERY,tier:me.GOLD,icon:\"🔨\",conditions:[{type:\"action_mastery_count\",actio"
+ },
+ {
+  "text": "Smiths, miners, and builders",
+  "count": 1,
+  "ctx": "{id:\"forge\",name:\"The Forge\",description:\"Smiths, miners, and builders\",icon:\"🔨\",skillFocus:[\"smithing\",\"mining\",\"construction\"],factionAlignment:\"iron_vanguard"
+ },
+ {
+  "text": "Something answered for your ",
+  "count": 1,
+  "ctx": "ss\",title:\"🔮 Warlock's Bargain!\",message:`Something answered for your ${e.gemName}: it crystallised a tier higher (T${e.tier}).`,duration:4e3,dedupKey:\"class_ge"
+ },
+ {
+  "text": "standing in the area you own",
+  "count": 1,
+  "ctx": "color:\"var(--text-secondary)\"},children:\"standing in the area you own\"}),\". Boons do not stack across multiple owned areas, and they switch off the moment you t"
+ },
+ {
+  "text": "Systems tab → Equipment Sets",
+  "count": 1,
+  "ctx": "color:\"var(--text-secondary)\"},children:\"Systems tab → Equipment Sets\"}),\" \",\"section for full details on all 6 sets and their tier bonuses.\"]})})]}),e.jsx(\"p\","
+ },
+ {
+  "text": "T3 enchantments behave as T4",
+  "count": 1,
+  "ctx": "G,level:120,name:\"Archmage\",description:\"T3 enchantments behave as T4\",appliesTo:l.ENCHANTING,bonusType:\"other\",value:0,implemented:!0},{id:\"fletching_120\",skil"
+ },
+ {
+  "text": "Territory Changes While Away",
+  "count": 1,
+  "ctx": ":{color:\"var(--text-primary)\"},children:\"Territory Changes While Away\"}),o.jsx(\"div\",{className:\"space-y-2\",children:i.map((A,k)=>{const S=cD(A),I=N_[S.tone];re"
+ },
+ {
+  "text": "Total reduction is capped at",
+  "count": 1,
+  "ctx": "e:{color:\"var(--text-muted)\"},children:[\"Total reduction is capped at\",\" \",e.jsxs(\"strong\",{style:{color:\"rgba(250,204,21,0.9)\"},children:[Math.round(j*100),\"%\""
+ },
+ {
+  "text": "Trophy from defeated goblins",
+  "count": 1,
+  "ctx": "lin_ears\",name:\"Goblin Ears\",description:\"Trophy from defeated goblins\",icon:\"👂\",category:\"combat\"},wolf_hide:{id:\"wolf_hide\",name:\"Wolf Hide\",description:\"Toug"
+ },
+ {
+  "text": "Unlocks at Enchanting level ",
+  "count": 1,
+  "ctx": ")\",color:\"var(--text-muted)\"},children:[\"Unlocks at Enchanting level \",qi,\".\"]})]}),v=u?m?\"rgba(239,68,68,0.08)\":\"rgba(167,139,250,0.10)\":\"rgba(100,130,175,0.06"
+ },
+ {
+  "text": "Used under standard license.",
+  "count": 1,
+  "ctx": ",208,0.85)\"},children:s.licenseUrl})]}):\"Used under standard license.\"})})]})}function m({isOpen:s,onClose:e}){return r.jsx(t,{isOpen:s,onClose:e,title:\"❤️ Cred"
+ },
+ {
+  "text": "v1.6.1 — Resilience & Safety",
+  "count": 1,
+  "ctx": "version:\"1.6.1\",date:\"2026-04-07\",title:\"v1.6.1 — Resilience & Safety\",sections:[{type:\"added\",title:\"Added\",items:[\"Tick errors during the game loop are now ca"
+ },
+ {
+  "text": "v2.0.0 — Crystalline Refresh",
+  "count": 1,
+  "ctx": "version:\"2.0.0\",date:\"2026-04-22\",title:\"v2.0.0 — Crystalline Refresh\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Full visual refresh across every "
+ },
+ {
+  "text": "v2.16.1 — Faction Shop Reach",
+  "count": 1,
+  "ctx": "ersion:\"2.16.1\",date:\"2026-05-08\",title:\"v2.16.1 — Faction Shop Reach\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Area headers now show a shop butt"
+ },
+ {
+  "text": "v2.17.23 — Equip Swap Polish",
+  "count": 1,
+  "ctx": "rsion:\"2.17.23\",date:\"2026-05-12\",title:\"v2.17.23 — Equip Swap Polish\",sections:[{type:\"changed\",title:\"Changed\",items:[\"Equip swap now routes the swapped-out i"
+ },
+ {
+  "text": "v2.17.34 — Travel Discipline",
+  "count": 1,
+  "ctx": "rsion:\"2.17.34\",date:\"2026-05-12\",title:\"v2.17.34 — Travel Discipline\",sections:[{type:\"fixed\",title:\"Fixed\",items:[\"Travel now checks if a destination is in ra"
+ },
+ {
+  "text": "v2.22.0 — Stakes and Shields",
+  "count": 1,
+  "ctx": "ersion:\"2.22.0\",date:\"2026-06-12\",title:\"v2.22.0 — Stakes and Shields\",sections:[{type:\"added\",title:\"Highlights\",items:[\"Losing a territory now has stakes: pla"
+ },
+ {
+  "text": "v2.6.0 — Arcane Becomes Real",
+  "count": 1,
+  "ctx": "version:\"2.6.0\",date:\"2026-05-03\",title:\"v2.6.0 — Arcane Becomes Real\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Arcane Sanctum is now a destinati"
+ },
+ {
+  "text": "v2.7.2 — Combat Death Polish",
+  "count": 1,
+  "ctx": "version:\"2.7.2\",date:\"2026-05-04\",title:\"v2.7.2 — Combat Death Polish\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Combat now shows a clear DEFEATED"
+ },
+ {
+  "text": "v2.8.0 — Inventory Spillover",
+  "count": 1,
+  "ctx": "version:\"2.8.0\",date:\"2026-05-05\",title:\"v2.8.0 — Inventory Spillover\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"A full inventory now pauses the a"
+ },
+ {
+  "text": "v2.8.4 — Travel Cost Honesty",
+  "count": 1,
+  "ctx": "version:\"2.8.4\",date:\"2026-05-06\",title:\"v2.8.4 — Travel Cost Honesty\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Travel modal shows the real cost "
+ },
+ {
+  "text": "Was wanted the previous week",
+  "count": 1,
+  "ctx": "le:{color:\"var(--text-muted)\"},children:\"Was wanted the previous week\"})]}),e.jsxs(\"tr\",{className:\"border-b border-[#0a1222]/60\",children:[e.jsx(\"td\",{classNam"
+ },
+ {
+  "text": "weak or resistant to a style",
+  "count": 1,
+  "ctx": "color:\"var(--text-secondary)\"},children:\"weak or resistant to a style\"}),\", shown on each mob. Matching a mob's weakness speeds up kills; using a style it resis"
+ },
+ {
+  "text": "What are passive milestones?",
+  "count": 1,
+  "ctx": "r:\"rgba(100,130,175,0.4)\"},\"aria-label\":\"What are passive milestones?\",children:\"?\"})})]}),M?e.jsx(\"p\",{className:\"text-xs\",style:{color:\"var(--text-muted)\"},ch"
+ },
+ {
+  "text": "Woodcutting, Mining, Fishing",
+  "count": 1,
+  "ctx": ":[\"• \",e.jsx(\"strong\",{style:u,children:\"Woodcutting, Mining, Fishing\"}),\": tertiary drops and a pet, on top of what you gather.\"]}),e.jsxs(\"li\",{children:[\"• \""
+ },
+ {
+  "text": "  Damage: 100 × (1 - 0.444) =",
+  "count": 1,
+  "ctx": ".4% reduction\"}),e.jsxs(\"p\",{children:[\"  Damage: 100 × (1 - 0.444) =\",\" \",e.jsx(\"span\",{style:{color:\"rgba(248,113,113,0.9)\"},children:\"56 damage\"})]})]})]}),e"
+ },
+ {
+  "text": " (how fast you kill mobs) and",
+  "count": 1,
+  "ctx": "ondary)\"},children:\"outgoing damage\"}),\" (how fast you kill mobs) and\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"incoming damage\"}),\" "
+ },
+ {
+  "text": " is already socketed in slot ",
+  "count": 1,
+  "ctx": "sage:`A ${(f==null?void 0:f.name)||\"gem\"} is already socketed in slot ${d[0].toUpperCase()}. Only one gem of each type can be socketed at a time.`}),!1}const{pl"
+ },
+ {
+  "text": " Processing rent applies here",
+  "count": 1,
+  "ctx": "n:\"🏛\",iconKey:\"ui:warning\",size:\"sm\"}),\" Processing rent applies here\"]}),o.jsx(\"div\",{className:\"text-[10px]\",style:{color:\"var(--text-secondary)\"},children:\"T"
+ },
+ {
+  "text": "; dungeons do not run offline",
+  "count": 1,
+  "ctx": "},children:\"both online and offline\"}),\"; dungeons do not run offline\"]})]})]}),s.searchQuery&&u.length===0?e.jsx(T,{query:s.searchQuery}):e.jsxs(\"p\",{className"
+ },
+ {
+  "text": ": online and offline combined",
+  "count": 1,
+  "ctx": "-secondary)\"},children:\"Time played\"}),\": online and offline combined\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": "(reserved: no current action)",
+  "count": 1,
+  "ctx": "sx(\"span\",{className:\"italic\",children:\"(reserved: no current action)\"})]})]}),e.jsxs(\"tr\",{className:\"border-b border-[#0a1222]/60\",children:[e.jsx(\"td\",{class"
+ },
+ {
+  "text": "{issuer} Bounty: {enemy_name}",
+  "count": 1,
+  "ctx": "MITHING},{id:\"bounty_hunt\",namePattern:\"{issuer} Bounty: {enemy_name}\",descriptionPattern:\"Hunt down {amount} {enemy_name} for {issuer}.\",objectiveSlots:[{type:"
+ },
+ {
+  "text": "% Action Speed for ALL skills",
+  "count": 1,
+  "ctx": " +\",Math.round(U.actionSpeedBonus*100),\"% Action Speed for ALL skills\"]})]}),o.jsxs(\"div\",{className:\"relative rounded-lg overflow-hidden border p-3 md:p-4\",sty"
+ },
+ {
+  "text": "• Increased XP and mastery XP",
+  "count": 1,
+  "ctx": " action speeds\"}),e.jsx(\"li\",{children:\"• Increased XP and mastery XP\"}),e.jsx(\"li\",{children:\"• Bonus resource chances\"})]})]}),e.jsxs(\"div\",{children:[e.jsxs("
+ },
+ {
+  "text": "+10% Action Speed for 4 hours",
+  "count": 1,
+  "ctx": "me:\"Speed Boost (4 Hours)\",description:\"+10% Action Speed for 4 hours\",icon:\"⚡\",category:je.BOOSTS,itemType:we.SPEED_BOOST,cost:{gold:21e3},reward:{boostType:\"s"
+ },
+ {
+  "text": "+10% Crafting preserve inputs",
+  "count": 1,
+  "ctx": ",name:\"Material Intuition\",description:\"+10% Crafting preserve inputs\",appliesTo:l.CRAFTING,bonusType:\"preserve\",value:.1,implemented:!0},{id:\"enchanting_110\",s"
+ },
+ {
+  "text": "+10% Smithing preserve inputs",
+  "count": 1,
+  "ctx": "0,name:\"Grandmaster Smith\",description:\"+10% Smithing preserve inputs\",appliesTo:l.SMITHING,bonusType:\"preserve\",value:.1,implemented:!0},{id:\"fishing_110\",skil"
+ },
+ {
+  "text": "+12% Woodcutting Action Speed",
+  "count": 1,
+  "ctx": "d_axe\",name:\"Whirlwind Axe\",description:\"+12% Woodcutting Action Speed\",icon:\"🌪️\",skill:l.WOODCUTTING,tier:ne.TIER_3,cost:3,levelRequired:50,prerequisites:[\"wc_"
+ },
+ {
+  "text": "+20% resource gain for 1 hour",
+  "count": 1,
+  "ctx": "e:\"Resource Boost (1 Hour)\",description:\"+20% resource gain for 1 hour\",icon:\"📦\",category:je.BOOSTS,itemType:we.RESOURCE_BOOST,cost:{gold:8750},reward:{boostTyp"
+ },
+ {
+  "text": "+5% Construction action speed",
+  "count": 1,
+  "ctx": ":120,name:\"Master Builder\",description:\"+5% Construction action speed\",appliesTo:l.CONSTRUCTION,bonusType:\"speed\",value:.05,implemented:!0},{id:\"jewelry_110\",sk"
+ },
+ {
+  "text": "+5% Woodcutting resource gain",
+  "count": 1,
+  "ctx": "mberjack\",name:\"Lumberjack\",description:\"+5% Woodcutting resource gain\",icon:\"🪓\",skill:l.WOODCUTTING,tier:ne.TIER_1,cost:1,levelRequired:5,prerequisites:[],bonu"
+ },
+ {
+  "text": "+75% enchanting XP for 1 hour",
+  "count": 1,
+  "ctx": "me:\"Enchanting XP (1 Hour)\",description:\"+75% enchanting XP for 1 hour\",icon:\"🔮\",category:je.BOOSTS,itemType:we.XP_BOOST,cost:{gold:4200},reward:{boostType:\"xp\""
+ },
+ {
+  "text": "+8% Construction Action Speed",
+  "count": 1,
+  "ctx": "pace\",name:\"Builder's Pace\",description:\"+8% Construction Action Speed\",icon:\"🏗️\",skill:l.CONSTRUCTION,tier:ne.TIER_4,cost:2,levelRequired:75,prerequisites:[\"co"
+ },
+ {
+  "text": "✨ Passive Milestones Unlocked",
+  "count": 1,
+  "ctx": "{type:\"toast\",severity:\"success\",title:\"✨ Passive Milestones Unlocked\",message:`${e.count} passive ${t} unlocked from prior prestiges.`,duration:8e3}}},star_eve"
+ },
+ {
+  "text": "Achieved all skill milestones",
+  "count": 1,
+  "ctx": ",title:\"True Completionist\",description:\"Achieved all skill milestones\",icon:\"🎊\",titleTier:\"epic\"},{id:\"overall_25\",category:\"overall\",thresholdPercent:25,title"
+ },
+ {
+  "text": "Actions Requiring This Area (",
+  "count": 1,
+  "ctx": ":{color:\"var(--text-muted)\"},children:[\"Actions Requiring This Area (\",l.length,\")\"]}),e.jsx(\"div\",{className:\"flex flex-wrap gap-1\",children:l.map(c=>e.jsx(\"sp"
+ },
+ {
+  "text": "Already at maximum: no effect",
+  "count": 1,
+  "ctx": ">0?`${d} use${d!==1?\"s\":\"\"} remaining`:\"Already at maximum: no effect\"})]})]}),o.jsx(\"div\",{className:\"rounded-lg p-3 text-sm\",style:{background:\"var(--obsidian"
+ },
+ {
+  "text": "Auto-Lock (Pinned Attributes)",
+  "count": 1,
+  "ctx": "nt most merges.']})]}),o.jsxs(Fi,{title:\"Auto-Lock (Pinned Attributes)\",icon:\"📌\",collapsible:!0,defaultOpen:!1,children:[o.jsx(\"p\",{className:\"text-[10px] mb-1."
+ },
+ {
+  "text": "Basic arrows carved from wood",
+  "count": 1,
+  "ctx": "rrows\",name:\"Wooden Arrows\",description:\"Basic arrows carved from wood\",icon:\"🏹\",category:\"ranged\"},oak_shortbow:{id:\"oak_shortbow\",name:\"Oak Shortbow\",descript"
+ },
+ {
+  "text": "Caelumora — Tutorial & Polish",
+  "count": 1,
+  "ctx": "rsion:\"0.10.0\",date:\"2026-02-17\",title:\"Caelumora — Tutorial & Polish\",sections:[{type:\"highlights\",title:\"Highlights\",items:['Game renamed to \"Caelumora\" (orig"
+ },
+ {
+  "text": "Complete 1,500 Mining actions",
+  "count": 1,
+  "ctx": "g_150\",name:\"Weekly Miner\",description:\"Complete 1,500 Mining actions\",type:be.WEEKLY,difficulty:ye.EASY,icon:\"⛏️\",conditions:[{type:ge.COMPLETE_ACTIONS,targetV"
+ },
+ {
+  "text": "Complete 10,000 total actions",
+  "count": 1,
+  "ctx": "1000\",name:\"Action Legend\",description:\"Complete 10,000 total actions\",type:be.WEEKLY,difficulty:ye.HARD,icon:\"⚡\",conditions:[{type:ge.COMPLETE_ACTIONS,targetVa"
+ },
+ {
+  "text": "Complete 100 Crafting actions",
+  "count": 1,
+  "ctx": "Value:100,skill:l.CRAFTING,description:\"Complete 100 Crafting actions\"}],rewards:{gold:8e3,skillXp:[{skill:l.SMITHING,amount:1e4},{skill:l.CRAFTING,amount:8e3}]"
+ },
+ {
+  "text": "Complete 2,000 Mining actions",
+  "count": 1,
+  "ctx": "00\",name:\"Mining Marathon\",description:\"Complete 2,000 Mining actions\",type:be.DAILY,difficulty:ye.HARD,icon:\"⛏️\",conditions:[{type:ge.COMPLETE_ACTIONS,targetVa"
+ },
+ {
+  "text": "Complete 25 combat operations",
+  "count": 1,
+  "ctx": "marshal\",name:\"War Marshal\",description:\"Complete 25 combat operations\",category:he.COMBAT,tier:me.GOLD,icon:\"🎖️\",conditions:[{type:\"custom\",targetValue:25}],or"
+ },
+ {
+  "text": "Complete 250 Crafting actions",
+  "count": 1,
+  "ctx": "g_25\",name:\"Master Artisan\",description:\"Complete 250 Crafting actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"🔨\",conditions:[{type:ge.COMPLETE_ACTIONS,target"
+ },
+ {
+  "text": "Complete 250 Smithing actions",
+  "count": 1,
+  "ctx": "ng_25\",name:\"Forge Master\",description:\"Complete 250 Smithing actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"⚒️\",conditions:[{type:ge.COMPLETE_ACTIONS,target"
+ },
+ {
+  "text": "Complete 4,000 Mining actions",
+  "count": 1,
+  "ctx": "g_400\",name:\"Mining Mogul\",description:\"Complete 4,000 Mining actions\",type:be.WEEKLY,difficulty:ye.MEDIUM,icon:\"⛏️\",conditions:[{type:ge.COMPLETE_ACTIONS,targe"
+ },
+ {
+  "text": "Complete 40 Fletching actions",
+  "count": 1,
+  "ctx": "Value:40,skill:l.FLETCHING,description:\"Complete 40 Fletching actions\"},{type:\"deliver_resource\",targetValue:30,resourceId:\"cooked_swordfish\",description:\"Deliv"
+ }
+]

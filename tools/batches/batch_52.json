@@ -1,0 +1,197 @@
+[
+ {
+  "text": "v2.20.9 — Gem Labels, Aligned",
+  "count": 1,
+  "ctx": "rsion:\"2.20.9\",date:\"2026-06-11\",title:\"v2.20.9 — Gem Labels, Aligned\",sections:[{type:\"fixed\",title:\"Fixed\",items:[\"Wiki gem pages show proper attribute names;"
+ },
+ {
+  "text": "Vein bonus ore now participates in the mastery, gem, and enchant reward chain — endgame yield matches design intent.",
+  "count": 1,
+  "ctx": " gem, and enchant reward chain — endgame yield matches design intent.\"]}]},{version:\"2.20.0\",date:\"2026-05-23\",title:\"v2.20.0 — Mountain Ore Veins + Two-Pane Ar"
+ },
+ {
+  "text": "Vein Double Chance gem attribute: vein refills to half capacity on depletion instead of emptying.",
+  "count": 1,
+  "ctx": "bute: vein refills to half capacity on depletion instead of emptying.\",'\"Vein Prospector\" achievement — deplete 100 veins.',\"New AreaView layout: themed canvas "
+ },
+ {
+  "text": "Vendor Insight gem attribute correctly excluded from Jewelry and Construction gem pools.",
+  "count": 1,
+  "ctx": "attribute correctly excluded from Jewelry and Construction gem pools.\",\"Cleaned up internal codename leaks in patch notes.\"]}]},{version:\"2.17.0\",date:\"2026-05-"
+ },
+ {
+  "text": "Vendor Insight gem can now be pinned in the gem auto-rules filter.",
+  "count": 1,
+  "ctx": "\",\"Vendor Insight gem can now be pinned in the gem auto-rules filter.\",\"Wiki Currency + Auto-Sell sections updated with the new bonus layer.\"]}]},{version:\"2.17"
+ },
+ {
+  "text": "Vendor Insight gem shows its proper name in tooltips and wiki (was rendering as raw text).",
+  "count": 1,
+  "ctx": "ows its proper name in tooltips and wiki (was rendering as raw text).\",\"Wiki README cleanup: version line and Caverns area level range corrected.\"]}]},{version:"
+ },
+ {
+  "text": "video[controls]:not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "[inert]):not([inert] *)\",\"video[controls]:not([inert]):not([inert] *)\",'[contenteditable]:not([contenteditable=\"false\"]):not([inert]):not([inert] *)',\"details>s"
+ },
+ {
+  "text": "Void Signet, Astral Diadem and Primordial Infusion, three Arcane pieces past the Jewelry level cap.",
+  "count": 1,
+  "ctx": " Primordial Infusion, three Arcane pieces past the Jewelry level cap.\",\"Every gem attribute no gem could roll is now obtainable, including Triple Resource Chanc"
+ },
+ {
+  "text": "Volcanic glass formed deep underground: razor-sharp and valuable",
+  "count": 1,
+  "ctx": "ion:\"Volcanic glass formed deep underground: razor-sharp and valuable\",icon:\"⬛\",category:\"ore\"},crystal_ore:{id:\"crystal_ore\",name:\"Crystal Ore\",description:\"A "
+ },
+ {
+  "text": "Voô Livre",
+  "count": 1,
+  "ctx": "Um Vulto no Beco Escuro.ogg\"},{id:\"composiia_258647\",title:\"Voô Livre\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Voô Livre.ogg\"},{id:\"gb_10376\",titl"
+ },
+ {
+  "text": "Warm-coloured desert rock with surprising durability",
+  "count": 1,
+  "ctx": "one\",description:\"Warm-coloured desert rock with surprising durability\",icon:\"🟨\",category:\"ore\"},obsidian:{id:\"obsidian\",name:\"Obsidian\",description:\"Volcanic g"
+ },
+ {
+  "text": "Wealth removes part of the empty result on the Gem Table and Rare Drop Table. Weapon slot only.",
+  "count": 1,
+  "ctx": " empty result on the Gem Table and Rare Drop Table. Weapon slot only.\",\"Plunder is a chance of one extra drop-table roll per kill, Exploration action or dungeon"
+ },
+ {
+  "text": "Wealth: removes % of the nothing on the Gem Table and the Rare Drop Table, so more of the drops that reach them find an item. Never touches a mob's own drop table. Weapon slot only. Online only.",
+  "count": 1,
+  "ctx": " Never touches a mob's own drop table. Weapon slot only. Online only.\",dryStreakResistance:\"Tenacity: a guaranteed drop arrives % sooner, down to half its kill "
+ },
+ {
+  "text": "Weapons cannot be placed in the belt. Equip them in your main hand.",
+  "count": 1,
+  "ctx": "?\"Weapons cannot be placed in the belt. Equip them in your main hand.\":\"Only tools can be placed in the belt.\"}},belt_no_tool:{toNotification:e=>e.type!==\"belt_"
+ },
+ {
+  "text": "Welcome Back modal now shows per-skill gold gained in the offline summary.",
+  "count": 1,
+  "ctx": "me Back modal now shows per-skill gold gained in the offline summary.\"]},{type:\"changed\",title:\"Changed\",items:[\"Prestige Gold Multiplier scope: now applies to "
+ },
+ {
+  "text": "Welcome-back panel flags offline runs that filled up mid-session.",
+  "count": 1,
+  "ctx": ".',\"Welcome-back panel flags offline runs that filled up mid-session.\"]},{type:\"changed\",title:\"Changed\",items:[\"Quest claims, shop purchases, unequips, and the"
+ },
+ {
+  "text": "When a faction siege takes a territory from you, your player-built structures there are razed. This keeps them standing.",
+  "count": 1,
+  "ctx": "our player-built structures there are razed. This keeps them standing.\",icon:\"🏰\",category:gt.UNLOCKS,cost:{prestigePoints:100},reward:{featureId:\"buildingPreser"
+ },
+ {
+  "text": "Wiki gem pages show proper attribute names; no more raw lowercase keys or stray +0 prefixes.",
+  "count": 1,
+  "ctx": "per attribute names; no more raw lowercase keys or stray +0 prefixes.\",\"Gem tooltips and the wiki now agree on which gem bonuses are percentages and which are f"
+ },
+ {
+  "text": "Wiki gem-attribute panel renders Gold/action as a flat amount, not a percentage.",
+  "count": 1,
+  "ctx": "tribute panel renders Gold/action as a flat amount, not a percentage.\"]}]},{version:\"2.17.5\",date:\"2026-05-10\",title:\"v2.17.5 — Inventory Polish\",sections:[{typ"
+ },
+ {
+  "text": "Wiki now documents Combat Operations and the Loot Drop / Rare Drop Table system.",
+  "count": 1,
+  "ctx": "cuments Combat Operations and the Loot Drop / Rare Drop Table system.\",\"Momentum stacks from combat operations are now visible in the Active Buffs panel.\",\"Reso"
+ },
+ {
+  "text": "Wiki Selling-Loop Bonus descriptions now share a single source. Per-property tooltip and Currency panel stay in sync.",
+  "count": 1,
+  "ctx": " single source. Per-property tooltip and Currency panel stay in sync.\"]}]},{version:\"2.17.10\",date:\"2026-05-11\",title:\"v2.17.10 — Audit Sweep\",sections:[{type:\""
+ },
+ {
+  "text": "Wiki Systems tab now covers the full faction/guild system with roster, rep tiers, presence effects, and alliance graph.",
+  "count": 1,
+  "ctx": " system with roster, rep tiers, presence effects, and alliance graph.\"]}]},{version:\"0.98.1\",date:\"2026-04-01\",title:\"Faction Presence — Bonus Pipeline Fix\",sec"
+ },
+ {
+  "text": "Wiki: Loot Drops & Rare Drop Table section (drop tables, RDT, pity system, bonus sources).",
+  "count": 1,
+  "ctx": "re Drop Table section (drop tables, RDT, pity system, bonus sources).\",\"Active Buffs panel now shows combat operation momentum stacks.\",'Gem auto-rules: inline "
+ },
+ {
+  "text": "Willdabeast",
+  "count": 1,
+  "ctx": "\",url:\"https://game-icons.net/about.html#authors\"},{name:\"Willdabeast\",works:\"2 icons\",url:\"http://wjbstories.blogspot.com\"},{name:\"Kier Heyl\",works:\"1 icon\",ur"
+ },
+ {
+  "text": "Wipes every property from an enchanted item and resets its reroll cost to base. Each use on the same item costs more gold (1,000g, x1.5 per reset)",
+  "count": 1,
+  "ctx": "se. Each use on the same item costs more gold (1,000g, x1.5 per reset)\",icon:\"📜\",category:\"enchanted\"},enchanted_arrows:{id:\"enchanted_arrows\",name:\"Enchanted A"
+ },
+ {
+  "text": "Withdraw from Bank: new \"Withdraw to Inventory\" button per item in the Bank modal, plus \"Withdraw All\" footer button.",
+  "count": 1,
+  "ctx": "button per item in the Bank modal, plus \"Withdraw All\" footer button.']},{type:\"changed\",title:\"Changed\",items:[\"Resources gained go to Inventory first; only ov"
+ },
+ {
+  "text": "Work-in-progress items cannot be refunded: you could not buy it back",
+  "count": 1,
+  "ctx": "\"Work-in-progress items cannot be refunded: you could not buy it back\"}:a.reward.utilityType?{canRefund:!1,reason:\"Utility items cannot be refunded\"}:a.reward.f"
+ },
+ {
+  "text": "Work-in-progress items cannot be refunded: you would not be able to buy it back.",
+  "count": 1,
+  "ctx": "gress items cannot be refunded: you would not be able to buy it back.\"}),!1;if(a.reward.utilityType)return oe({type:\"prestige_error\",title:\"❌ Cannot Refund\",mes"
+ },
+ {
+  "text": "xlink:actuate xlink:arcrole xlink:role xlink:show xlink:title xlink:type",
+  "count": 1,
+  "ctx": "nk:actuate xlink:arcrole xlink:role xlink:show xlink:title xlink:type\".split(\" \").forEach(function(e){var t=e.replace(Uu,Vu);b[t]=new ie(t,1,!1,e,\"http://www.w3"
+ },
+ {
+  "text": "xMidYMid meet",
+  "count": 1,
+  "ctx": "-stage__svg\",viewBox:\"0 0 320 140\",preserveAspectRatio:\"xMidYMid meet\",children:[o.jsx(\"line\",{className:\"action-stage__ground\",x1:16,y1:lt,x2:304,y2:lt}),o.jsx"
+ },
+ {
+  "text": "xMidYMid slice",
+  "count": 1,
+  "ctx": "_layer\",viewBox:`0 0 ${_a} ${ya}`,preserveAspectRatio:\"xMidYMid slice\",focusable:!1};function l0(e){return e.map(t=>`M${t.x.toFixed(1)} ${t.y.toFixed(1)}h0`).jo"
+ },
+ {
+  "text": "XP(lv) = Σ floor((i-1 + 300 · 2^(i/7)) / 4) for i=1 to lv-1",
+  "count": 1,
+  "ctx": "children:\"XP(lv) = Σ floor((i-1 + 300 · 2^(i/7)) / 4) for i=1 to lv-1\"}),e.jsx(\"div\",{className:\"overflow-x-auto\",children:e.jsxs(\"table\",{className:\"w-full tex"
+ },
+ {
+  "text": "You don't meet the requirements for this item from ",
+  "count": 1,
+  "ctx": "Purchase\",message:`You don't meet the requirements for this item from ${e.factionName}.`,duration:3e3}:e.reason===\"storage\"?ff(e.itemName):{type:\"toast\",severit"
+ },
+ {
+  "text": "Your first copy of a guaranteed item is never auto-sold and never lost to a full bag.",
+  "count": 1,
+  "ctx": "of a guaranteed item is never auto-sold and never lost to a full bag.\",\"Offline kills now count toward kill achievements and Records.\",\"The Jewelry rings are no"
+ },
+ {
+  "text": "Your first copy of any loot drop is never auto-sold and never lost to a full bag.",
+  "count": 1,
+  "ctx": "opy of any loot drop is never auto-sold and never lost to a full bag.\",\"Guarantees, first-ever gear, Rare Drop Table hits and pets now raise a drop notice, even"
+ },
+ {
+  "text": "Your focus-trap must have at least one container with at least one tabbable node in it at all times",
+  "count": 1,
+  "ctx": "east one container with at least one tabbable node in it at all times\");if(i.containerGroups.find(function(P){return P.posTabIndexesFound})&&i.containerGroups.l"
+ },
+ {
+  "text": "Your focus-trap needs to have at least one focusable element",
+  "count": 1,
+  "ctx": "w Error(\"Your focus-trap needs to have at least one focusable element\");return P},f=function(){if(i.containerGroups=i.containers.map(function(P){var $=bx(P,a.ta"
+ },
+ {
+  "text": "Zapsplat",
+  "count": 1,
+  "ctx": "me-icons.net/about.html#authors\"}]},{source:\"zapsplat\",name:\"Zapsplat\",description:\"Sound effects obtained from https://www.zapsplat.com\",url:\"https://www.zapsp"
+ },
+ {
+  "text": "Zipper",
+  "count": 1,
+  "ctx": "ame:\"PonyStew\",soundId:\"814732\",license:\"CC BY 4.0\",soundName:\"Zipper\",profileUrl:\"https://freesound.org/people/PonyStew/\",soundUrl:\"https://freesound.org/peopl"
+ }
+]

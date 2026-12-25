@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "Jack of All Trades, Well Rounded, and Master of All achievements now require all skills (was incorrectly requiring only 6).",
+  "count": 1,
+  "ctx": "hievements now require all skills (was incorrectly requiring only 6).\"]},{type:\"changed\",title:\"UI Improvements\",items:[\"Enchanting tab bar now matches the Smit"
+ },
+ {
+  "text": "New rooftop courses (lv 5–40), mountain-area courses (lv 50–75), caverns courses (lv 80–85), and arcane courses (lv 92–95).",
+  "count": 1,
+  "ctx": "lv 50–75), caverns courses (lv 80–85), and arcane courses (lv 92–95).\",\"Prestige now requires 3 skills at level 99 (previously just 1), raising the endgame bar."
+ },
+ {
+  "text": "Offline progress now runs for ALL active skills simultaneously — no more missing XP/loot from your other skills while away.",
+  "count": 1,
+  "ctx": "aneously — no more missing XP/loot from your other skills while away.\",'Fixed food name showing incorrectly (e.g. \"trout\" instead of \"Cooked Trout\") in the Agil"
+ },
+ {
+  "text": "Race and class are chosen at total level 50 on Choose your path (Insano: at creation, and locked while you stay on Insano).",
+  "count": 1,
+  "ctx": "your path (Insano: at creation, and locked while you stay on Insano).\"}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{classNam"
+ },
+ {
+  "text": "Sell button locks correctly on hostile rep, refused rotation, or Hardcore/Insano modes (no more lying optimistic feedback).",
+  "count": 1,
+  "ctx": "tation, or Hardcore/Insano modes (no more lying optimistic feedback).\",\"Faction shop opens cleanly at Home — Buy tab now explains it sells only at faction home "
+ },
+ {
+  "text": "Tightened the Completion Passives footnote with a per-skill-maxes phrasing that closes the residual ambiguity from v2.18.9.",
+  "count": 1,
+  "ctx": "skill-maxes phrasing that closes the residual ambiguity from v2.18.9.\"]}]},{version:\"2.18.9\",date:\"2026-05-19\",title:\"v2.18.9 — Adversarial Closures\",sections:["
+ },
+ {
+  "text": "Tutorial steps for Choose your path, Combat, Dungeons, Buildings, Collection, Chronicle and Records, and Holding Territory.",
+  "count": 1,
+  "ctx": " Buildings, Collection, Chronicle and Records, and Holding Territory.\",\"Choose your path is previewed at total level 40 and hidden while you choose.\",\"The Dunge"
+ },
+ {
+  "text": "Void Bar smelting unlocks at Smithing 100 — converts 3 Void Ore into a Void Bar, the foundation of the void equipment tier.",
+  "count": 1,
+  "ctx": " Void Ore into a Void Bar, the foundation of the void equipment tier.\"]},{type:\"added\",title:\"Added\",items:[\"Mining lv100: Void Ore Seam — mines Void Ore (used "
+ },
+ {
+  "text": "Wave indicator in the top bar and dungeon rail correctly shows \"Boss\" instead of \"Wave 6/5\" when you reach the final fight.",
+  "count": 1,
+  "ctx": "ly shows \"Boss\" instead of \"Wave 6/5\" when you reach the final fight.',\"Trade feed clears when you stop combat or flee a dungeon — kill entries from the previou"
+ },
+ {
+  "text": "Wiki now spells out that fishing counts as a gathering skill. Fishing in a faction's home area costs rep with that faction.",
+  "count": 1,
+  "ctx": " skill. Fishing in a faction's home area costs rep with that faction.\"]}]},{version:\"2.17.29\",date:\"2026-05-12\",title:\"v2.17.29 — Icon + Archive\",sections:[{typ"
+ },
+ {
+  "text": " (passive + reputation + faction presence): a chance for +1 on the first resource of each action. The three sources add up; ",
+  "count": 1,
+  "ctx": "r +1 on the first resource of each action. The three sources add up; \",e.jsx(\"strong\",{style:u,children:\"Black Market presence\"}),\" gives up to +6% at 100% pres"
+ },
+ {
+  "text": " stacks share one 30-second timer that refreshes on every action, so they all drop together when you stop. Maximum 5 stacks.",
+  "count": 1,
+  "ctx": "ry action, so they all drop together when you stop. Maximum 5 stacks.\"]}),e.jsxs(\"p\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[\"• See"
+ },
+ {
+  "text": " to specific skills while you're there. Higher-tier areas require specific skill levels or quest completions to unlock. Your",
+  "count": 1,
+  "ctx": "as require specific skill levels or quest completions to unlock. Your\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Home\"}),\" area is the"
+ },
+ {
+  "text": ". Each title carries a rarity tier: rarer titles display in more striking colors. The five tiers from lowest to highest are ",
+  "count": 1,
+  "ctx": "y in more striking colors. The five tiers from lowest to highest are \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"common\"}),\", \",e.jsx(\"str"
+ },
+ {
+  "text": "Action Speed bonuses now consistently display as \"+X% Action Speed\" everywhere — no more confusing \"−X% Action Time\" labels.",
+  "count": 1,
+  "ctx": "ction Speed\" everywhere — no more confusing \"−X% Action Time\" labels.','Enchanted items in storage now appear in a dedicated \"✨ Enchanted\" filter tab in Availab"
+ },
+ {
+  "text": "Action tooltip cost lines now show treasury count when applicable: \"3x Bones (0 inv, 5 treasury)\" instead of just \"(0 inv)\".",
+  "count": 1,
+  "ctx": "applicable: \"3x Bones (0 inv, 5 treasury)\" instead of just \"(0 inv)\".']}]},{version:\"2.9.2\",date:\"2026-05-06\",title:\"v2.9.2 — Treasury Stockpile (universal)\",se"
+ },
+ {
+  "text": "Chance for an action to produce three times its output. Checked first in the priority chain, so it wins over every doubling.",
+  "count": 1,
+  "ctx": " Checked first in the priority chain, so it wins over every doubling.\",stamina_no_cost_duration:\"Length of the stamina-free window the Agility self-proc opens. "
+ },
+ {
+  "text": "Enchantment properties: 6 types (Action Speed, XP Gain, Mastery XP, Resource Gain, Gold Gain, Double Chance) across 5 tiers.",
+  "count": 1,
+  "ctx": " Mastery XP, Resource Gain, Gold Gain, Double Chance) across 5 tiers.\",\"Enchanted items are unique instances — properties persist when you unequip and re-equip "
+ },
+ {
+  "text": "Faction cards on the Reputations tab now use the proper SVG icons. Guild and area icons in faction/guild detail views match.",
+  "count": 1,
+  "ctx": " SVG icons. Guild and area icons in faction/guild detail views match.\",\"Pause warning, faction shop tile, agility food selector, dungeon completion toast and se"
+ },
+ {
+  "text": "Inventory-quantity achievements now show resource display names instead of raw IDs (\"Collect 100 Oak Logs\", not \"oak_logs\").",
+  "count": 1,
+  "ctx": "ay names instead of raw IDs (\"Collect 100 Oak Logs\", not \"oak_logs\").']}]},{version:\"2.18.6\",date:\"2026-05-19\",title:\"v2.18.6 — Visible Bonuses\",sections:[{type"
+ },
+ {
+  "text": "Loadout edit pencil is visible at half opacity when not hovered, so you can find it on touch devices without first hovering.",
+  "count": 1,
+  "ctx": " hovered, so you can find it on touch devices without first hovering.\",\"Equipped slot cards hide their slot name on smaller screens — the equipped icon already "
+ },
+ {
+  "text": "Offline progress no longer awards Mine Star completions after the star event has expired (was awarding unlimited fragments).",
+  "count": 1,
+  "ctx": " after the star event has expired (was awarding unlimited fragments).\",\"Area resource bonus now appears in the Bonus Breakdown tooltip resource section (was mis"
+ },
+ {
+  "text": "Prestige tier thresholds now reflect number of individually prestiged skills (T1: 1–2, T2: 3–4, T3: 5–6, T4: 7–8, T5: 9–10).",
+  "count": 1,
+  "ctx": "ally prestiged skills (T1: 1–2, T2: 3–4, T3: 5–6, T4: 7–8, T5: 9–10).\",\"Areas modal structure purchase button now shows the CP icon alongside the cost; travel b"
+ },
+ {
+  "text": "Processing skill cost checks now use Inventory only — Bank items are not counted. Use 📥 Fetch to move items before starting.",
+  "count": 1,
+  "ctx": "ank items are not counted. Use 📥 Fetch to move items before starting.\",\"Enchantment Reset Scroll gold cost is now tracked per enchanted item instead of globally"
+ },
+ {
+  "text": "Sidebar button renamed from \"📈 Statistics\" to \"📜 Chronicle\". Completion Log tab renamed to \"Discovery Log\" inside the modal.",
+  "count": 1,
+  "ctx": "cle\". Completion Log tab renamed to \"Discovery Log\" inside the modal.']}]},{version:\"0.66.0\",date:\"2026-03-23\",title:\"Skill-Bonded Companions & Prestige Evoluti"
+ },
+ {
+  "text": "This game uses sound effects from talented creators. Thank you to everyone who makes their work available for others to use!",
+  "count": 1,
+  "ctx": "ank you to everyone who makes their work available for others to use!\"})}),r.jsx(\"div\",{className:\"space-y-4\",children:n.map(o=>r.jsx(d,{section:o},o.source))})"
+ },
+ {
+  "text": "• Every roll is independent. A long dry run doesn't make the next kill likelier; a few items have a guarantee instead, below.",
+  "count": 1,
+  "ctx": " the next kill likelier; a few items have a guarantee instead, below.\"})]})]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{cl"
+ },
+ {
+  "text": "Area headers now show a shop button for every faction with a Trade Post here — Coastal/Desert/Caverns get two, Home gets one.",
+  "count": 1,
+  "ctx": "th a Trade Post here — Coastal/Desert/Caverns get two, Home gets one.\",'Buying or selling flashes the row green and floats a \"+Yg / +Z rep\" ticker — no more won"
+ },
+ {
+  "text": "Cooking: Cooked Crab (lv15), Cooked Pike (lv35), Cooked Anglerfish (lv50), Cooked Sea Turtle (lv65), Cooked Manta Ray (lv90).",
+  "count": 1,
+  "ctx": "Anglerfish (lv50), Cooked Sea Turtle (lv65), Cooked Manta Ray (lv90).\",\"Combat: Skeleton (lv15), Giant Spider (lv35, Forest), Desert Scorpion (lv38, Desert), Sh"
+ },
+ {
+  "text": "Duplicate \"Master Smith\" achievement cards caused by an ID collision — renamed cross-skill variant to \"Master Smith & Miner\".",
+  "count": 1,
+  "ctx": "ID collision — renamed cross-skill variant to \"Master Smith & Miner\".',\"Prestige tier can no longer regress after a weaker prestige.\",'\"Next Purchase Bonus\" on "
+ },
+ {
+  "text": "Exploration is now a full playable skill — venture to 8 locations from Coastal Shores (level 1) to the Lost Realm (level 99).",
+  "count": 1,
+  "ctx": "locations from Coastal Shores (level 1) to the Lost Realm (level 99).\",\"Fortune passive: your Exploration level grants a 1–5% chance to find +1 of the first res"
+ },
+ {
+  "text": "Prestige now unlocks correctly when any single skill reaches level 99 (and stays unlocked forever after your first prestige).",
+  "count": 1,
+  "ctx": "ches level 99 (and stays unlocked forever after your first prestige).\",'\"Dual Mastery\" prestige upgrade renamed to \"Extended Mastery\" to better reflect its purp"
+ },
+ {
+  "text": "The tutorial teaches Choose your path, Combat, Dungeons, Buildings, Collection, Chronicle and Records, and Holding Territory.",
+  "count": 1,
+  "ctx": " Buildings, Collection, Chronicle and Records, and Holding Territory.\",\"Much more of the game works by keyboard and screen reader, with focus kept where you lef"
+ },
+ {
+  "text": "Tutorial: Resetting the tutorial now retroactively marks level milestones so it can advance past step 2 for existing players.",
+  "count": 1,
+  "ctx": " level milestones so it can advance past step 2 for existing players.\",\"Achievements: After a full reset, no achievements pop up since all-time statistics are n"
+ },
+ {
+  "text": "4 new equipment items: Bronze Gauntlets, Bronze Boots, Iron Gauntlets, Iron Boots — completing the bronze and iron armor sets.",
+  "count": 1,
+  "ctx": "on Gauntlets, Iron Boots — completing the bronze and iron armor sets.\",\"24 new tasks: Fletching, Crafting, Agility, and Enchanting each now have Easy, Medium, a"
+ },
+ {
+  "text": "Building Board: resource cost validation now checks both bank and player inventory (items in backpack slots were not counted).",
+  "count": 1,
+  "ctx": "bank and player inventory (items in backpack slots were not counted).\",'Construction and Agility grids now show area lock indicator when \"filter by area\" is dis"
+ },
+ {
+  "text": "Faction Shop button always opens for any faction-owned area; Wanted This Week countdown shows even without a Trade Post built.",
+  "count": 1,
+  "ctx": "ea; Wanted This Week countdown shows even without a Trade Post built.\",'Processing actions in non-friendly areas show a \"Rent: 5g/cast · Iron Vanguard\" chip wit"
+ },
+ {
+  "text": "Faction shop catalog: purchase rep-gated items from factions (Known, Trusted, Honored, Exalted tiers) with daily stock limits.",
+  "count": 1,
+  "ctx": "ons (Known, Trusted, Honored, Exalted tiers) with daily stock limits.\",\"Prestige rep gain multiplier now applies to faction sell transactions.\",\"New Vendor Barg"
+ },
+ {
+  "text": "Faction Target Selector in the Combat grid — pick which faction to fight; wave completion reduces their area presence by 1.5%.",
+  "count": 1,
+  "ctx": "action to fight; wave completion reduces their area presence by 1.5%.\",\"Presence-driven area bonuses: Merchants +XP, Iron Vanguard speed penalty, Verdant Accord"
+ },
+ {
+  "text": "Mining: Limestone Rock (lv15), Sandstone Rock (lv35, Desert), Obsidian Seam (lv60, Caverns), Crystal Formation (lv92, Arcane).",
+  "count": 1,
+  "ctx": "rt), Obsidian Seam (lv60, Caverns), Crystal Formation (lv92, Arcane).\",\"Fishing: Crab Spot (lv15, Coastal), Pike Spot (lv35, Forest), Anglerfish Depths (lv50, M"
+ },
+ {
+  "text": "Prestige Gold Multiplier scope: now applies to all three per-action gold sources (action, skill tree, gems), not just selling.",
+  "count": 1,
+  "ctx": "per-action gold sources (action, skill tree, gems), not just selling.\",\"Gem Gold-on-Action attribute pool extended to all 13 skill gems.\"]},{type:\"fixed\",title:"
+ },
+ {
+  "text": "Restores health every second while you are out of combat. Nothing during a fight, and nothing for 15 seconds after a knockout.",
+  "count": 1,
+  "ctx": " Nothing during a fight, and nothing for 15 seconds after a knockout.\",combat_lifesteal:\"Heals you for a share of the damage you deal in combat, capped at 75% t"
+ },
+ {
+  "text": "Settings button is now icon-only (cog) on all non-mobile breakpoints, consistent with the icon-only layout on smaller screens.",
+  "count": 1,
+  "ctx": "breakpoints, consistent with the icon-only layout on smaller screens.\"]},{type:\"removed\",title:\"Removed\",items:[\"Orphaned About modal removed (content already m"
+ },
+ {
+  "text": "Unique Bonuses: double resource chance, preserve input chance, combat damage reduction, lifesteal, rest speed, gold on action.",
+  "count": 1,
+  "ctx": "ance, combat damage reduction, lifesteal, rest speed, gold on action.\",\"Skill Point System: earn 1 point every 5 levels (max 19 at level 95).\",\"Reset Tree Featu"
+ },
+ {
+  "text": "v2.16.0 unified-shop migration finally fires — saves with leftover legacy entries from before the patch get cleanly converted.",
+  "count": 1,
+  "ctx": " leftover legacy entries from before the patch get cleanly converted.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"v2.16.0 unified-shop migration was sleeping; leftov"
+ },
+ {
+  "text": " on a weekly UTC rotation. The previous week's set goes on cooldown; the rest sits at a base discount until they cycle back in.",
+  "count": 1,
+  "ctx": " cooldown; the rest sits at a base discount until they cycle back in.\"]}),e.jsx(\"div\",{className:\"overflow-x-auto\",children:e.jsxs(\"table\",{className:\"w-full te"
+ },
+ {
+  "text": " unlock is its own multi-step quest (Star Fragments + Enchanting level + focus actions). See the Assistants section for details",
+  "count": 1,
+  "ctx": "anting level + focus actions). See the Assistants section for details\"]})]})]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{c"
+ },
+ {
+  "text": "[DEPRECATED] Passing a vanilla store will be unsupported in a future version. Instead use `import { useStore } from 'zustand'`.",
+  "count": 1,
+  "ctx": "n a future version. Instead use `import { useStore } from 'zustand'`.\");const t=typeof e==\"function\"?V(e):e,r=(o,n)=>ee(t,o,n);return Object.assign(r,t),r},ne=e"
+ },
+ {
+  "text": "Collection filter bar (All / Unlocked / Locked) on Resources, Actions, Equipment, Enemies, Gems, Skills, and Achievements tabs.",
+  "count": 1,
+  "ctx": "es, Actions, Equipment, Enemies, Gems, Skills, and Achievements tabs.\",\"Collection items are now clickable — opens the Wiki directly to that item's detail page."
+ },
+ {
+  "text": "Combat reward rolling now uses per-entry independent probability (weight %) instead of fixed min/max ranges for optional drops.",
+  "count": 1,
+  "ctx": "bility (weight %) instead of fixed min/max ranges for optional drops.\",\"All existing swords are tagged Melee; bows/crossbows tagged Ranged. Staves are the first"
+ },
+ {
+  "text": "Defense is an investment, not a sprint: build presence and structures ahead of time rather than racing back at the last second.",
+  "count": 1,
+  "ctx": " structures ahead of time rather than racing back at the last second.\"})]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{class"
+ },
+ {
+  "text": "Equipped food name in the Agility food panel now displays the correct full name (e.g. \"Cooked Trout\") instead of a stripped ID.",
+  "count": 1,
+  "ctx": "the correct full name (e.g. \"Cooked Trout\") instead of a stripped ID.',\"Welcome Back modal now shows one activity card per active skill so you can see exactly w"
+ },
+ {
+  "text": "is your larger long-term store: each distinct resource stacks into one slot (the quantity per stack is unlimited), starting at ",
+  "count": 1,
+  "ctx": "cks into one slot (the quantity per stack is unlimited), starting at \",ye,\" slots.\"]}),e.jsxs(\"div\",{className:\"grid grid-cols-2 gap-1.5\",children:[e.jsxs(\"div\""
+ },
+ {
+  "text": "Mining + Smithing affinity. Mine bonus ore from the tier above where one is reachable, and gather faster at high Mining levels.",
+  "count": 1,
+  "ctx": "above where one is reachable, and gather faster at high Mining levels.\"},{name:\"Triton\",icon:\"🌊\",theme:\"Fishing + Cooking affinity. Catch bonus fish from the ti"
+ },
+ {
+  "text": "The \"3× construction points\" class proc now correctly triples build progress (was silently doing nothing after CP was removed).",
+  "count": 1,
+  "ctx": "les build progress (was silently doing nothing after CP was removed).']}]},{version:\"1.0.3\",date:\"2026-04-05\",title:\"v1.0.3 — UI Quick Wins\",sections:[{type:\"hi"
+ },
+ {
+  "text": "Tooltips on action cards and the Active Bonuses panel now show the gold you actually receive, not a stale pre-rebalance number.",
+  "count": 1,
+  "ctx": "show the gold you actually receive, not a stale pre-rebalance number.\",\"Wiki gem-attribute panel renders Gold/action as a flat amount, not a percentage.\"]}]},{v"
+ },
+ {
+  "text": ": Primordial Fury (+40% dmg, +15% special) + Celestial Guard (+20% armor/evasion/accuracy): costs 32 BP/action, bring lots of BP",
+  "count": 1,
+  "ctx": "d (+20% armor/evasion/accuracy): costs 32 BP/action, bring lots of BP\"]})]})]})]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-xs font-semibold mb-1\",sty"
+ },
+ {
+  "text": "\"Convert Equipment\" picker inside the Enchant workbench, listing plain inventory and bank items eligible for first-time enchant.",
+  "count": 1,
+  "ctx": "sting plain inventory and bank items eligible for first-time enchant.',\"Equipment panel polish pass — small visual and accessibility tweaks across the inventory"
+ },
+ {
+  "text": "(Merchants' or Faction Trade Post) that accepts the resource, the sale routes through it at the building's sell-rate multiplier.",
+  "count": 1,
+  "ctx": "e, the sale routes through it at the building's sell-rate multiplier.\"]}),e.jsxs(\"li\",{children:[\"• Otherwise, sales fall back to the\",\" \",e.jsx(\"strong\",{style"
+ },
+ {
+  "text": "💰 Out of gold for rent mid-session: actions stopped early. Earn or sell for gold, or travel to an area with a friendly facility.",
+  "count": 1,
+  "ctx": "Earn or sell for gold, or travel to an area with a friendly facility.\"}),A.pausedDueToInsufficientEnchantGold&&o.jsx(\"div\",{className:\"text-xs rounded px-2 py-1"
+ },
+ {
+  "text": "Assistant Slot 2 quest step 3 now advances from offline enchanting actions — the per-skill offline counter was not incrementing.",
+  "count": 1,
+  "ctx": "hanting actions — the per-skill offline counter was not incrementing.\"]},{type:\"changed\",title:\"Changed\",items:[\"Chronicle filter bar now includes Reputation an"
+ },
+ {
+  "text": "Combat UI shows 12 stat tiles with detailed breakdown tooltips (Penetration, Crit Damage, Attack Speed, Damage Reduction added).",
+  "count": 1,
+  "ctx": "ips (Penetration, Crit Damage, Attack Speed, Damage Reduction added).\",\"Enemy attack loop optimized for better performance.\"]},{type:\"added\",title:\"Added\",items"
+ },
+ {
+  "text": "Cost escalates ×1.6 per reroll. Property tier cap scales with enchanting level (see below, separate from the Action Tier above).",
+  "count": 1,
+  "ctx": "th enchanting level (see below, separate from the Action Tier above).\"}),e.jsx(\"hr\",{className:\"my-3 border-t border-[var(--border-subtle)]/50\"}),e.jsxs(\"div\",{"
+ },
+ {
+  "text": "Each exploration action now yields contextual loot (resources from skills active in that area) via a weighted random loot table.",
+  "count": 1,
+  "ctx": "es from skills active in that area) via a weighted random loot table.\",\"First travel to a newly discovered area requires a one-time resource cost (supplies for "
+ },
+ {
+  "text": "Fortune (Exploration passive) now synergizes with Combat — bonus to accuracy, crit chance, lifesteal, and special attack chance.",
+  "count": 1,
+  "ctx": "bonus to accuracy, crit chance, lifesteal, and special attack chance.\",\"New Bonus Crit Damage gem attribute makes crit damage an itemization choice (T1: 5–10%, "
+ },
+ {
+  "text": "Fortune passive: your Exploration level grants a 1–5% chance to find +1 of the first resource from any action across all skills.",
+  "count": 1,
+  "ctx": "e to find +1 of the first resource from any action across all skills.\",`Skill tree capstone \"Wanderer's Luck\" lets you push Fortune even higher (+1% extra).`,\"E"
+ },
+ {
+  "text": "Internal cleanup — conflict panel combat wave button and conflict speed penalty wiring tightened up (no player-visible changes).",
+  "count": 1,
+  "ctx": "nflict speed penalty wiring tightened up (no player-visible changes).\"]}]},{version:\"0.84.0\",date:\"2026-03-30\",title:\"Sidebar Consolidation\",sections:[{type:\"ch"
+ },
+ {
+  "text": "Offline resources were missing achievement, skill tree, discovery, area resource chance, and skill tree double resource bonuses.",
+  "count": 1,
+  "ctx": "covery, area resource chance, and skill tree double resource bonuses.\"]},{type:\"changed\",title:\"Changed\",items:[\"Offline progress now uses the same reward calcu"
+ },
+ {
+  "text": "Owning an area always grants the +3% speed/XP/resources floor — per-area signatures now stack on top of it instead of replacing.",
+  "count": 1,
+  "ctx": "or — per-area signatures now stack on top of it instead of replacing.\",\"Bonus breakdown modal shows an Area Signatures entry when an owned-area boon applies to "
+ },
+ {
+  "text": "Per-action gold field on actions — intrinsic gold reward per action completion, calibrated lv 25–99 across all skill categories.",
+  "count": 1,
+  "ctx": "r action completion, calibrated lv 25–99 across all skill categories.\",'Bonus Breakdown panel: new \"Gold per Action\" row showing intrinsic, skill-tree, and gem "
+ },
+ {
+  "text": "Player Chronicle modal — replaces the old Statistics modal with a 4-tab hub (Timeline, Achievements, Discovery Log, Statistics).",
+  "count": 1,
+  "ctx": "with a 4-tab hub (Timeline, Achievements, Discovery Log, Statistics).\",\"Timeline tab with event log, category filter bar (All / Skills / Prestige / Achievements"
+ },
+ {
+  "text": "Reduces the out-of-Arcane Aether cost penalty (max −40% off the 2.0× multiplier; never below 1.0×). Accessory slot. Online only.",
+  "count": 1,
+  "ctx": " the 2.0× multiplier; never below 1.0×). Accessory slot. Online only.\",chainReward:os.chainReward,logisticsMastery:os.logisticsMastery,vein_richness:\"+X bonus o"
+ },
+ {
+  "text": "Replaced seven broken placeholder audio files — tab, purchase, sell, and prestige sounds now play correctly across all browsers.",
+  "count": 1,
+  "ctx": "se, sell, and prestige sounds now play correctly across all browsers.\"]},{type:\"added\",title:\"Added\",items:['\"Convert Equipment\" picker inside the Enchant workb"
+ },
+ {
+  "text": "Shop: Bronze Hatchet, Bronze Pickaxe, Fishing Rod, and Combat Sword available for 50g each (one-time purchases, level 1 usable).",
+  "count": 1,
+  "ctx": "bat Sword available for 50g each (one-time purchases, level 1 usable).\",\"🔧 badge on skill action cards when the required tool is missing.\",\"Actions auto-pause w"
+ },
+ {
+  "text": "Territory sections (Advantages, Trade Post, Structures) moved up into the Area header in a two-column layout for quicker access.",
+  "count": 1,
+  "ctx": "ed up into the Area header in a two-column layout for quicker access.\",\"Reputation changes now appear in action reward notifications with the faction icon and a"
+ },
+ {
+  "text": "Try Mining or Fishing next. Your Pickaxe and Fishing Rod are in the Treasury: equip one from the Equipment menu (press E) first.",
+  "count": 1,
+  "ctx": "e in the Treasury: equip one from the Equipment menu (press E) first.\",targetElement:'[data-tutorial-target=\"sidebar\"]',position:\"right\",completionTrigger:\"auto"
+ },
+ {
+  "text": "Tutorial: Resetting the tutorial no longer floods the screen with feature unlock banners for features that are already unlocked.",
+  "count": 1,
+  "ctx": "n with feature unlock banners for features that are already unlocked.\",\"Tutorial: Feature unlock banners for Bank, Equipment, Shop, Tasks, Skill Tree, and Maste"
+ },
+ {
+  "text": "Wiki systems reference now documents selling-loop bonuses (Chain Reward, Vendor Insight, Logistics Mastery) and processing rent.",
+  "count": 1,
+  "ctx": "Chain Reward, Vendor Insight, Logistics Mastery) and processing rent.\",\"Wiki now spells out that fishing counts as a gathering skill. Fishing in a faction's hom"
+ },
+ {
+  "text": "Building Board section explains placement, in-area tier advance, the one-per-line cap, and which buildings waive processing rent.",
+  "count": 1,
+  "ctx": "nce, the one-per-line cap, and which buildings waive processing rent.\",\"Loot Drops section splits yield multipliers (gem triple → mastery 99 → skill tree → gem "
+ },
+ {
+  "text": "Click ticks to reduce. Full commit earns completion gold; momentum speeds the op only with the Operation Momentum weapon enchant.",
+  "count": 1,
+  "ctx": "mentum speeds the op only with the Operation Momentum weapon enchant.\"}),o.jsxs(\"div\",{className:\"grid grid-cols-3 gap-3 px-3 py-2 rounded-md\",style:{background"
+ },
+ {
+  "text": "Combat: Skeleton (lv15), Giant Spider (lv35, Forest), Desert Scorpion (lv38, Desert), Shade (lv65, Caverns), Lich (lv90, Arcane).",
+  "count": 1,
+  "ctx": " Scorpion (lv38, Desert), Shade (lv65, Caverns), Lich (lv90, Arcane).\",\"Fletching: Birch Shortbow (lv15), Teak Longbow (lv30), Redwood Shortbow (lv48), Elder Lo"
+ },
+ {
+  "text": "Equipment achievements (e.g. \"Bronze Knight\", \"Iron Knight\") now correctly detect enchanted equipment in all slots and inventory.",
+  "count": 1,
+  "ctx": " now correctly detect enchanted equipment in all slots and inventory.','Duplicate \"Master Smith\" achievement cards caused by an ID collision — renamed cross-ski"
+ },
+ {
+  "text": "Forms passively while you're in the Sanctum, regardless of what skill you're training. Stockpiles in your bank like any resource.",
+  "count": 1,
+  "ctx": "hat skill you're training. Stockpiles in your bank like any resource.\"}),o.jsxs(\"div\",{className:\"mt-1.5\",style:{color:\"rgba(134,239,172,0.9)\"},children:[\"+\",s,"
+ },
+ {
+  "text": "Saving a loadout never moves items between bank and inventory. It just records the configuration. Items move only when you apply.",
+  "count": 1,
+  "ctx": "y. It just records the configuration. Items move only when you apply.\"})]})]})}function vr(){const s=ps(),r={xp_gain:\"XP\",resource_gain:\"Resource\",action_speed:"
+ },
+ {
+  "text": "Trade feed clears when you stop combat or flee a dungeon — kill entries from the previous fight no longer leak into the next one.",
+  "count": 1,
+  "ctx": "ill entries from the previous fight no longer leak into the next one.\",\"When both fighters swing at the same time, both damage numbers float up. Used to be only"
+ },
+ {
+  "text": " of real play time, a star falls in a random area you have opened. Star events are a special timed encounter that rewards valuable",
+  "count": 1,
+  "ctx": "ened. Star events are a special timed encounter that rewards valuable\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(250,204,21,0.9)\"},children:\"Star Fragments\"}),\".\"]"
+ },
+ {
+  "text": "At the edge of the forest where light still reaches, fallen branches, abandoned camps, and shallow burrows yield surprising finds.",
+  "count": 1,
+  "ctx": "ranches, abandoned camps, and shallow burrows yield surprising finds.\",skill:l.EXPLORATION,levelRequired:15,areaRequired:\"forest\",baseInterval:4e3,baseSkillXp:4"
+ },
+ {
+  "text": "Combat capstones reworked: Warlord +10% speed and +6% attack power; Bulwark 25% damage reduction; Treasure Hunter 30% double loot.",
+  "count": 1,
+  "ctx": "power; Bulwark 25% damage reduction; Treasure Hunter 30% double loot.\",\"Seventeen weapons retuned so every weapon family holds its own within its tier.\",\"Every "
+ },
+ {
+  "text": "Completion milestone titles now have 5 visual tiers (Common → Uncommon → Rare → Epic → Legendary) with matching colour animations.",
+  "count": 1,
+  "ctx": " Uncommon → Rare → Epic → Legendary) with matching colour animations.\",\"Audio overhaul: pooled sound instances prevent stuttering on rapid procs, modal/tab/pres"
+ },
+ {
+  "text": "Dungeon mastery XP now goes through the full bonus pipeline — equipment, prestige, skill trees, gems, and all other sources apply.",
+  "count": 1,
+  "ctx": " equipment, prestige, skill trees, gems, and all other sources apply.\",\"Mob tooltips show the real tiered loot table (common → very rare) instead of stale place"
+ },
+ {
+  "text": "Earned through combat mastery, not from weapons. These proc alongside weapon specials: both can trigger on the same player attack.",
+  "count": 1,
+  "ctx": "longside weapon specials: both can trigger on the same player attack.\"}),e.jsx(\"div\",{className:\"space-y-1.5\",children:c.map(t=>e.jsxs(\"div\",{className:\"bg-obsi"
+ },
+ {
+  "text": "Mastery milestones now include guaranteed flat extra resources — making high-mastery gathering viable alongside processing chains.",
+  "count": 1,
+  "ctx": "s — making high-mastery gathering viable alongside processing chains.\"]},{type:\"changed\",title:\"Changed\",items:['Mastery level 10: now grants +2% XP gain (repla"
+ },
+ {
+  "text": "Per-area activity timestamps now persist across reloads. Unvisited-area conflict decay no longer freezes when you reopen the game.",
+  "count": 1,
+  "ctx": "sited-area conflict decay no longer freezes when you reopen the game.\",\"Save loading now preserves default seeds for areas or factions added by future updates.\""
+ },
+ {
+  "text": "Prestige panel: tier name, progress toward next tier, collapsible explainer, passive milestones section, visual confirm countdown.",
+  "count": 1,
+  "ctx": "ible explainer, passive milestones section, visual confirm countdown.\",\"Assistants panel: specialty confirmation step, quest progress quantities, downstream ski"
+ },
+ {
+  "text": "Quest difficulty now requires reputation: Medium needs Stranger (−200+), Hard needs Known (500+), Very Hard needs Trusted (2000+).",
+  "count": 1,
+  "ctx": "er (−200+), Hard needs Known (500+), Very Hard needs Trusted (2000+).\",\"Gathering in faction-owned areas now costs reputation; processing in those areas earns i"
+ },
+ {
+  "text": "Significantly reduced CPU usage per game tick for late-game players with many discoveries, enchanted items, and concurrent skills.",
+  "count": 1,
+  "ctx": "layers with many discoveries, enchanted items, and concurrent skills.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Game loop sluggishness when 2–3 skills run simultan"
+ },
+ {
+  "text": "Smithing lv100: Void Bar — smelts 3 Void Ore into 1 Void Bar (used by Fletching 115, Crafting 100, Construction 99, Smithing 115).",
+  "count": 1,
+  "ctx": "(used by Fletching 115, Crafting 100, Construction 99, Smithing 115).\"]}]},{version:\"0.58.0\",date:\"2026-03-21\",title:\"Prestige Evolution Phase 2a — Agility Exte"
+ },
+ {
+  "text": "Statistics, Achievements, and Completion Log tabs no longer show double scrollbars — each tab has its own contained scroll region.",
+  "count": 1,
+  "ctx": "how double scrollbars — each tab has its own contained scroll region.\",'Completion Log no longer shows impossible counts like \"208/196\" — discovered count is no"
+ },
+ {
+  "text": "Weekly hard \"boost\" tasks now also pay 4,500g (up from ~1,300g) so their total reward is comparable to the gold-only weekly hards.",
+  "count": 1,
+  "ctx": "g) so their total reward is comparable to the gold-only weekly hards.',\"New Prestige unlock: Dual Mastery (Tier 5, 250 PP) — removes the forced choice between T"
+ },
+ {
+  "text": "Welcome Back modal now shows one activity card per active skill so you can see exactly what each skill earned while you were away.",
+  "count": 1,
+  "ctx": "ll so you can see exactly what each skill earned while you were away.\"]}]},{version:\"0.20.0\",date:\"2026-02-24\",title:\"Bug Fixes\",sections:[{type:\"highlights\",ti"
+ },
+ {
+  "text": "📦 No backpack room for what this action makes, so nothing was processed and no materials were used. Deposit or sell to free a slot.",
+  "count": 1,
+  "ctx": "processed and no materials were used. Deposit or sell to free a slot.\"}),A.pausedDueToInsufficientRent&&o.jsx(\"div\",{className:\"text-xs rounded px-2 py-1\",style"
+ },
+ {
+  "text": "Added missing sell prices for elder logs, mithril arrows, ancient shortbow, enchanted ring, enchanted shield, and enchanted weapon.",
+  "count": 1,
+  "ctx": "ent shortbow, enchanted ring, enchanted shield, and enchanted weapon.\"]}]},{version:\"0.26.1\",date:\"2026-02-28\",title:\"Enchanting Polish\",sections:[{type:\"highli"
+ },
+ {
+  "text": "Bank now opens as a full main-content panel (like Chronicle and Prestige) instead of a modal overlay — keyboard shortcut B updated.",
+  "count": 1,
+  "ctx": "d Prestige) instead of a modal overlay — keyboard shortcut B updated.\",\"Arcane Assistants now opens as a full main-content panel instead of a modal overlay.\",'\""
+ },
+ {
+  "text": "Combat stats on all mobs (accuracy, penetration, attack speed) and equipment (evasion, armor, accuracy, penetration, attack power).",
+  "count": 1,
+  "ctx": " and equipment (evasion, armor, accuracy, penetration, attack power).\",\"Auto-eat tiers: 4 levels (30 / 50 / 70 / 85% HP threshold), purchasable from Shop.\",\"Com"
+ },
+ {
+  "text": "Construction Point (CP) currency: produced by construction actions, displayed as a balance bar at the top of the Construction grid.",
+  "count": 1,
+  "ctx": "ions, displayed as a balance bar at the top of the Construction grid.\",\"Building Board: 10 purchasable permanent structures (Tool Rack, Stone Foundation, Armour"
+ },
+ {
+  "text": "Each action has its own mastery level. Higher mastery = faster actions and better rewards! Track your progress in each action card.",
+  "count": 1,
+  "ctx": " actions and better rewards! Track your progress in each action card.\",targetElement:'[data-tutorial-target=\"mastery-bar\"]',position:\"bottom\",completionTrigger:"
+ },
+ {
+  "text": "Each Faction Trade Post now uses its home area's canonical construction action (e.g., Verdant Accord uses Lay Stonework in Forest).",
+  "count": 1,
+  "ctx": "struction action (e.g., Verdant Accord uses Lay Stonework in Forest).\"]}]},{version:\"2.11.3\",date:\"2026-05-07\",title:\"v2.11.3 — Faction Trade Posts\",sections:[{"
+ },
+ {
+  "text": "Exiled faction had zero gameplay effect — its bonus was being calculated but never applied anywhere. Now properly speeds up combat.",
+  "count": 1,
+  "ctx": "calculated but never applied anywhere. Now properly speeds up combat.\",\"Bonus Breakdown tooltip showed no faction presence entries; Iron Vanguard, Exiled, Merch"
+ },
+ {
+  "text": "Fixed prestige tier regression — your tier now correctly never decreases, even when prestiging with fewer skills at 99 than before.",
+  "count": 1,
+  "ctx": " decreases, even when prestiging with fewer skills at 99 than before.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Action timers now have a 100ms minimum — stacked sp"
+ },
+ {
+  "text": "Internal cleanup — Agility passives and faction reputation rules audited and confirmed correctly wired (no player-visible changes).",
+  "count": 1,
+  "ctx": "es audited and confirmed correctly wired (no player-visible changes).\"]}]},{version:\"0.86.0\",date:\"2026-03-30\",title:\"v0.86.0 — Internal Cleanup\",sections:[{typ"
+ },
+ {
+  "text": "Saved for this session. Your browser is blocking local storage, so the game can't remember the choice and will ask again next time.",
+  "count": 1,
+  "ctx": ", so the game can't remember the choice and will ask again next time.\"}),o.jsx(\"div\",{className:\"flex justify-end\",children:o.jsx(\"button\",{type:\"button\",classN"
+ },
+ {
+  "text": "Sidebar alerts panel: conflict warnings and ownership-at-risk notices now appear in the sidebar when area contest levels exceed 50.",
+  "count": 1,
+  "ctx": "notices now appear in the sidebar when area contest levels exceed 50.\",\"Chronicle and Prestige now open as full main-content panels instead of modal overlays (k"
+ },
+ {
+  "text": "Auto-Sell automatically converts excess resources into gold as they are collected, keeping your inventory and bank from overflowing.",
+  "count": 1,
+  "ctx": "they are collected, keeping your inventory and bank from overflowing.\"}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{classNam"
+ },
+ {
+  "text": "automatically when no commerce building is built in your current area; resources flow to inventory and you must explicitly re-enable",
+  "count": 1,
+  "ctx": "t area; resources flow to inventory and you must explicitly re-enable\"]}),e.jsxs(\"p\",{children:[\"• Auto-Sell works during\",\" \",e.jsx(\"strong\",{style:{color:\"var"
+ },
+ {
+  "text": "children dangerouslySetInnerHTML defaultValue defaultChecked innerHTML suppressContentEditableWarning suppressHydrationWarning style",
+  "count": 1,
+  "ctx": "nerHTML suppressContentEditableWarning suppressHydrationWarning style\".split(\" \").forEach(function(e){b[e]=new ie(e,0,!1,e,null,!1,!1)});[[\"acceptCharset\",\"acce"
+ },
+ {
+  "text": "Chronicle timeline renders reputation, area ownership, territory, and operation events as readable sentences (was showing raw JSON).",
+  "count": 1,
+  "ctx": "y, and operation events as readable sentences (was showing raw JSON).\",\"Assistant Slot 2 quest step 3 now advances from offline enchanting actions — the per-ski"
+ },
+ {
+  "text": "First-visit toast on arriving at a newly discovered area for the first time — shows area name and controlling faction if applicable.",
+  "count": 1,
+  "ctx": "e first time — shows area name and controlling faction if applicable.\"]},{type:\"changed\",title:\"Changed\",items:[\"Clicking a skill in the sidebar now always retu"
+ },
+ {
+  "text": "Frame Walls construction action required stone but no Mining action produced it — fixed by adding stone drops to early Mining rocks.",
+  "count": 1,
+  "ctx": "tion produced it — fixed by adding stone drops to early Mining rocks.\"]}]},{version:\"0.56.0\",date:\"2026-03-20\",title:\"Construction Skill\",sections:[{type:\"highl"
+ },
+ {
+  "text": "Internal cleanup — bonus pipeline split into smaller modules and notification routing centralized (no other player-visible changes).",
+  "count": 1,
+  "ctx": "d notification routing centralized (no other player-visible changes).\"]}]},{version:\"1.6.1\",date:\"2026-04-07\",title:\"v1.6.1 — Resilience & Safety\",sections:[{ty"
+ },
+ {
+  "text": "Mecha Overclocking tracks consecutive same-skill actions — +1% speed per 100 actions (max +10%), resets on skill switch or 60s idle.",
+  "count": 1,
+  "ctx": "speed per 100 actions (max +10%), resets on skill switch or 60s idle.\",\"All three passive bonuses appear in the Bonus Breakdown tooltip under Race.\"]},{type:\"fi"
+ },
+ {
+  "text": "New Character modal: click your class/race badge in the sidebar to see live passive values, active shop boosts, and per-skill rates.",
+  "count": 1,
+  "ctx": " to see live passive values, active shop boosts, and per-skill rates.\",\"Live passive indicators: Dwarf shows current Earthblood bonus at your Mining level; Mech"
+ },
+ {
+  "text": "Per-action gold now exists on actions: combat, exploration, gathering, and processing intrinsically pay gold, scaled by skill level.",
+  "count": 1,
+  "ctx": "hering, and processing intrinsically pay gold, scaled by skill level.\",\"Prestige's Golden Touch (gold multiplier) now boosts skill-tree and gem Gold-on-Action s"
+ },
+ {
+  "text": "Players who purchased the Multitasking prestige upgrade before this update automatically receive equivalent pre-unlocked assistants.",
+  "count": 1,
+  "ctx": "this update automatically receive equivalent pre-unlocked assistants.\"]},{type:\"changed\",title:\"Changed\",items:[\"Multitasking prestige item hidden from the pres"
+ },
+ {
+  "text": "Repeated completions of the same action now update a single notification (XP and resources are summed) instead of pushing new cards.",
+  "count": 1,
+  "ctx": "ification (XP and resources are summed) instead of pushing new cards.\",\"The dismiss timer resets on each merge so accumulated totals stay visible.\",\"Max simulta"
+ },
+ {
+  "text": "Settings: en-dash corrected to a hyphen in keyboard-shortcut labels, and the M/J shortcut docs now show the correct Jewelry binding.",
+  "count": 1,
+  "ctx": "bels, and the M/J shortcut docs now show the correct Jewelry binding.\"]}]},{version:\"1.0.1\",date:\"2026-04-02\",title:\"v1.0.1 — Character Panel UI Rework\",section"
+ },
+ {
+  "text": "Skill Tree Tier 5 (gated at lv100, prestige-only): 5 nodes per skill including rankable nodes and the new Cross-Skill XP bonus type.",
+  "count": 1,
+  "ctx": "skill including rankable nodes and the new Cross-Skill XP bonus type.\",\"Rankable nodes: select power nodes have a max rank up to 5. Each rank stacks the bonus a"
+ },
+ {
+  "text": "Statistics modal now has 3 tabs: Statistics (S), Achievements (A), and Completion Log (L) — same keyboard shortcuts, smarter layout.",
+  "count": 1,
+  "ctx": "A), and Completion Log (L) — same keyboard shortcuts, smarter layout.\",\"About modal combines What's New (C) and How to Play (?) into a single button.\",\"Equipmen"
+ },
+ {
+  "text": "Wiki systems reference now covers Guilds, Classes, Races, Game Modes, Goblin Encounter, Quests, and Faction Shops + Wanted rotation.",
+  "count": 1,
+  "ctx": "Modes, Goblin Encounter, Quests, and Faction Shops + Wanted rotation.\",\"Processing Rent reference now covers the very-hostile refusal band and the player-built "
+ },
+ {
+  "text": "• The gear below is only found as loot, so each has a guarantee. If it hasn't dropped for you by the listed kill, that kill gives it.",
+  "count": 1,
+  "ctx": " If it hasn't dropped for you by the listed kill, that kill gives it.\"}),e.jsx(\"li\",{children:\"• Your kill count on each mob is kept for good, and kills while y"
+ },
+ {
+  "text": "6 unique dungeon equipment rewards (Goblin Crown, Venomfang Dagger, Dragonfire Shield, Lich's Phylactery, Void Blade, Titan's Grasp).",
+  "count": 1,
+  "ctx": "er, Dragonfire Shield, Lich's Phylactery, Void Blade, Titan's Grasp).\",\"Hard Mode toggle: +50% XP / loot with enrage timer on regular combat.\",\"Tiered loot tabl"
+ },
+ {
+  "text": "9 new void and primordial equipment items drop from enemies, get forged at the Smithing bench, or crafted via Fletching and Crafting.",
+  "count": 1,
+  "ctx": " forged at the Smithing bench, or crafted via Fletching and Crafting.\",\"3 new void-tier enemies — Void Shade (lv100), Primordial Beast (lv108), and Void Warlord"
+ },
+ {
+  "text": "Completion Log now tracks skill milestones at levels 100, 105, 110, 115, and 120 — giving endgame players 50 new entries to discover.",
+  "count": 1,
+  "ctx": "10, 115, and 120 — giving endgame players 50 new entries to discover.\"]},{type:\"added\",title:\"Added\",items:[\"Agility passive bonus at lv108: +18% global action "
+ },
+ {
+  "text": "Existing saves auto-heal on load: any prestiged skill at-or-above the threshold gets its milestone applied during the v104 migration.",
+  "count": 1,
+  "ctx": "e the threshold gets its milestone applied during the v104 migration.\"]}]},{version:\"2.20.1\",date:\"2026-05-23\",title:\"v2.20.1 — Vein Strikes + Place-First Polis"
+ },
+ {
+  "text": "Increases reputation gained from actions and faction-shop sales. Accelerates faction and guild tier progression. Accessory slot only.",
+  "count": 1,
+  "ctx": " Accelerates faction and guild tier progression. Accessory slot only.\",factionResonance:\"Amplifies the speed, XP, mastery, resource, and fortune bonuses your fa"
+ },
+ {
+  "text": "Internal cleanup — added drift-detection tests so faction simulation and on-screen displays stay in sync (no player-visible changes).",
+  "count": 1,
+  "ctx": "tion and on-screen displays stay in sync (no player-visible changes).\"]}]},{version:\"1.8.3\",date:\"2026-04-20\",title:\"v1.8.3 — Internal Cleanup\",sections:[{type:"
+ },
+ {
+  "text": "Loadout name picker and bonus-type glyphs (⚡ ⏱️ ✨ 💎 👑 🎯) intentionally remain Unicode — they are abstract vocabulary, not entity art.",
+  "count": 1,
+  "ctx": "onally remain Unicode — they are abstract vocabulary, not entity art.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Mountain Golem and Frost Giant rendering as the moa"
+ },
+ {
+  "text": "Offline mastery XP was always the bare base value (no bonuses applied). Now applies prestige flat, skill tree, and discovery bonuses.",
+  "count": 1,
+  "ctx": "plied). Now applies prestige flat, skill tree, and discovery bonuses.\",\"Offline skill XP was missing achievement, skill tree, discovery, and area bonuses.\",\"Off"
+ },
+ {
+  "text": "Resume gates after a paused action read combined inventory + bank, so resuming after a deposit no longer waits for a manual withdraw.",
+  "count": 1,
+  "ctx": "k, so resuming after a deposit no longer waits for a manual withdraw.\"]}]},{version:\"2.9.1\",date:\"2026-05-06\",title:\"v2.9.1 — Treasury Stockpile\",sections:[{typ"
+ },
+ {
+  "text": "Save data is now compressed, reducing browser storage usage by ~60–80%. Existing saves are migrated transparently — no action needed.",
+  "count": 1,
+  "ctx": "60–80%. Existing saves are migrated transparently — no action needed.\",\"8 new achievements: 6 gem-focused (Gem Hoarder, Master Merger, Reroll Addict, Perfect Ge"
+ },
+ {
+  "text": "Silver now has a proper production chain — mine Silver Ore, smelt Silver Bars, and craft Silver Amulets and Rings from actual silver.",
+  "count": 1,
+  "ctx": "t Silver Bars, and craft Silver Amulets and Rings from actual silver.\",\"Woodcutting extended to level 99 — Ancient Tree (lv 85) and Dragon Tree (lv 99) fill the"
+ },
+ {
+  "text": "Structure cards in Areas now show per-tier buff values on hover (T1: +3% / T2: +6% / … / T5: +24%), with the active tier highlighted.",
+  "count": 1,
+  "ctx": "(T1: +3% / T2: +6% / … / T5: +24%), with the active tier highlighted.\",\"Wiki shortcut on the Skill Tree panel now jumps directly to the Skill Trees section inst"
+ },
+ {
+  "text": "The Collection tracks your discoveries and awards milestone titles. Open it from the Collection tab of the Character panel (press L).",
+  "count": 1,
+  "ctx": "es. Open it from the Collection tab of the Character panel (press L).\",position:\"center\",completionTrigger:\"manual\",requiredFeature:\"completionLog\",order:8.1},{"
+ },
+ {
+  "text": "The rotation is deterministic: every player at the same UTC week sees the same Wanted set per faction. Reloading does not re-roll it.",
+  "count": 1,
+  "ctx": " sees the same Wanted set per faction. Reloading does not re-roll it.\"})]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{class"
+ },
+ {
+  "text": "Toast deduplication: toasts sharing a deduplication key collapse into one with a ×N badge that resets the dismiss timer on each proc.",
+  "count": 1,
+  "ctx": " into one with a ×N badge that resets the dismiss timer on each proc.\",\"Gem Synergy and Void Echo toasts use deduplication keys so repeated procs from multiple "
+ },
+ {
+  "text": ", a Mountain Mining mechanic open to anyone mining there at the right level, not an ownership reward. See its own section for details.",
+  "count": 1,
+  "ctx": "ight level, not an ownership reward. See its own section for details.\"]})]})]})}function Ut(){return e.jsxs(\"div\",{className:\"space-y-3\",children:[e.jsxs(\"p\",{c"
+ },
+ {
+  "text": "Action reward notifications display in stable insertion-order slots — no more position jumping when actions complete at similar times.",
+  "count": 1,
+  "ctx": "ts — no more position jumping when actions complete at similar times.\",\"Toast stack cap reduced from 5 to 3.\"]},{type:\"added\",title:\"Added\",items:[\"Quiet Mode t"
+ },
+ {
+  "text": "Active action \"Costs\" panel now shows your inventory count instead of your bank count, matching the actual resource consumption order.",
+  "count": 1,
+  "ctx": "d of your bank count, matching the actual resource consumption order.']}]},{version:\"0.46.1\",date:\"2026-03-16\",title:\"Performance Fix: Late-Game Smoothness\",sec"
+ },
+ {
+  "text": "Active operations no longer get orphaned when the bracket cools out of Warzone mid-fight — the panel keeps the retreat button mounted.",
+  "count": 1,
+  "ctx": "ut of Warzone mid-fight — the panel keeps the retreat button mounted.\",`When you own an area, the right-column ownership label now shows the rival's name correc"
+ },
+ {
+  "text": "All enchantment focus weights redistributed across the full 10-property pool — each focus type now has broader but still biased rolls.",
+  "count": 1,
+  "ctx": "operty pool — each focus type now has broader but still biased rolls.\",\"Combat and Agility characters now have dedicated enchantment synergies: faster combat ac"
+ },
+ {
+  "text": "Auto-play area music on arrival: randomly picks from an area's recommended track pool when enabled. Setting persisted across sessions.",
+  "count": 1,
+  "ctx": "commended track pool when enabled. Setting persisted across sessions.\",\"Recommended music arrays added to all 7 areas (home, coastal, forest, mountain, desert, "
+ },
+ {
+  "text": "Berserker Stance, Chef’s Instinct, and Operation Momentum now appear in the bonus breakdown tooltip where they were previously silent.",
+  "count": 1,
+  "ctx": "ear in the bonus breakdown tooltip where they were previously silent.\",\"Ogre Pristine Gathering now shows its double-resource chance per gathering action.\"]}]},"
+ },
+ {
+  "text": "border-blue-500 bg-obsidian-base hover:bg-obsidian-raised hover:border-blue-400 shadow-lg shadow-blue-500/30 motion-safe:animate-pulse",
+  "count": 1,
+  "ctx": "order-blue-400 shadow-lg shadow-blue-500/30 motion-safe:animate-pulse\",unlocked:\"border-green-500 bg-green-900/30 shadow-lg shadow-green-500/20\",exclusive_block"
+ },
+ {
+  "text": "Dwarf Earthblood passive now grants +1% speed to all gathering skills per 10 Mining levels (max +10%) — was defined but never applied.",
+  "count": 1,
+  "ctx": "ills per 10 Mining levels (max +10%) — was defined but never applied.\",\"Mecha Overclocking passive now tracks consecutive same-skill action streaks and applies "
+ },
+ {
+  "text": "Equipment panel polish pass — small visual and accessibility tweaks across the inventory, set bonuses, slot, stats, and loadout views.",
+  "count": 1,
+  "ctx": "ks across the inventory, set bonuses, slot, stats, and loadout views.\"]}]},{version:\"1.7.4\",date:\"2026-04-19\",title:\"v1.7.4 — Insano Gold Rebalance, Part 2\",sec"
+ },
+ {
+  "text": "Mastery tasks now correctly track \"actions reaching mastery 99\" with achievable targets (1–6) instead of impossible values of 150–500.",
+  "count": 1,
+  "ctx": "ith achievable targets (1–6) instead of impossible values of 150–500.',\"Swordfish items now have sell prices: raw swordfish 20g, cooked swordfish 25g.\",\"Removed"
+ },
+ {
+  "text": "Modal backdrop is now denser (90% black plus a subtle blur) — reduces game-UI bleed-through behind content-heavy modals like the Wiki.",
+  "count": 1,
+  "ctx": "uces game-UI bleed-through behind content-heavy modals like the Wiki.\",\"Wiki entry cards use a darker base layer for clearer separation from the modal shell.\"]}"
+ },
+ {
+  "text": "New Prestige unlock: Dual Mastery (Tier 5, 250 PP) — removes the forced choice between Tier 3 capstone nodes, letting you unlock both.",
+  "count": 1,
+  "ctx": "forced choice between Tier 3 capstone nodes, letting you unlock both.\"]},{type:\"added\",title:\"Added\",items:[\"Prestige unlock: Dual Mastery — unlock both Tier 3 "
+ },
+ {
+  "text": "Offline progress now correctly accumulates area presence. Farming Iron Peaks for hours offline no longer returns zero presence gained.",
+  "count": 1,
+  "ctx": " Iron Peaks for hours offline no longer returns zero presence gained.\",\"Offline NPC simulation now runs with the player's actual area, not hardcoded as Home.\",\""
+ },
+ {
+  "text": "Shop boost expiry is now detected within ~100ms, so the Next Rewards display updates immediately and always matches actual XP awarded.",
+  "count": 1,
+  "ctx": "rds display updates immediately and always matches actual XP awarded.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Action card tooltip showed the wrong XP and Mastery"
+ },
+ {
+  "text": " a building into an open slot (costs gold + resources). Each area unlocks more slots as your Construction and Exploration levels climb.",
+  "count": 1,
+  "ctx": "unlocks more slots as your Construction and Exploration levels climb.\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": " improve travel speed, extend your range, and reduce food costs. Mount range limits how many area tiers you can cross in a single trip.",
+  "count": 1,
+  "ctx": "ount range limits how many area tiers you can cross in a single trip.\"]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-xs font-semibold mb-2\",style:{color"
+ },
+ {
+  "text": "+% sell price multiplier when sale routes through a player-built (non-default) shop. Multiplicative on top of Chain Reward. Armor slot.",
+  "count": 1,
+  "ctx": "non-default) shop. Multiplicative on top of Chain Reward. Armor slot.\"}],hr=\"route price × (1 + chain + vendor + trade) × (1 + logistics) × conflict\",mr=\"Bonuse"
+ },
+ {
+  "text": "Border colors across the equipment surface unified to the canonical obsidian token. No more four-different-spellings of the same color.",
+  "count": 1,
+  "ctx": "l obsidian token. No more four-different-spellings of the same color.\"]}]},{version:\"2.7.0\",date:\"2026-05-03\",title:\"v2.7.0 — Sky in Your Pack\",sections:[{type:"
+ },
+ {
+  "text": "Chronicle \"operation ended\" entries now break out the rep changes by faction: target, allies who also lost rep, and enemies who gained.",
+  "count": 1,
+  "ctx": "by faction: target, allies who also lost rep, and enemies who gained.',\"Death-penalty rep changes are recorded too, including spillover to allied and enemy fact"
+ },
+ {
+  "text": "Cross-skill synergies: 30+ unique proc-based effects (triple resources, instant actions, temporary buffs, double XP, gold multipliers).",
+  "count": 1,
+  "ctx": "ources, instant actions, temporary buffs, double XP, gold multipliers).\",\"Completion Log integration: Gems category with 4 milestone titles (💠 Gem Seeker, 💎 Gem"
+ },
+ {
+  "text": "Each area now has a living faction presence map — five factions compete for territory, and your combat choices shape who controls what.",
+  "count": 1,
+  "ctx": "mpete for territory, and your combat choices shape who controls what.\",\"Target a specific faction during combat to reduce their presence; areas with high presen"
+ },
+ {
+  "text": "Exploration gold lv 8–60: coastal tidepools seeded at 1g, forest grove 9→16g, ancient ruins 13→23g, desert expanse 50→82g (~1.8× bump).",
+  "count": 1,
+  "ctx": "rove 9→16g, ancient ruins 13→23g, desert expanse 50→82g (~1.8× bump).\",\"Woodcutting / Mining / Fishing lv 25–60: ~1.8× bump (e.g. willow 7→13g, iron ore 7→13g, "
+ },
+ {
+  "text": "First travel to a newly discovered area requires a one-time resource cost (supplies for establishing camp) — shown in the Travel modal.",
+  "count": 1,
+  "ctx": "ce cost (supplies for establishing camp) — shown in the Travel modal.\",\"Each exploration action unlocks a unique music track — if music is enabled it starts pla"
+ },
+ {
+  "text": "Returning home from a distant area now takes the same travel time as the outbound journey (symmetric travel), instead of being instant.",
+  "count": 1,
+  "ctx": "as the outbound journey (symmetric travel), instead of being instant.\"]},{type:\"fixed\",title:\"Fixed\",items:['Active action \"Costs\" panel now shows your inventor"
+ },
+ {
+  "text": "Skills and actions now display custom game icons instead of emoji where available — 30+ icons for skills, woodcutting trees, and tools.",
+  "count": 1,
+  "ctx": "where available — 30+ icons for skills, woodcutting trees, and tools.\",\"Arcane Assistants now cost gold upkeep (10g/min per active assistant). Run out of gold a"
+ },
+ {
+  "text": "The Active Buffs panel now shows your always-on passive procs: Earthbreaker, Berserker Stance, Chef's Instinct, and Pristine Gathering.",
+  "count": 1,
+  "ctx": "thbreaker, Berserker Stance, Chef's Instinct, and Pristine Gathering.\",\"You no longer need to open a matching action to confirm a passive proc is active.\"]}]},{"
+ },
+ {
+  "text": "Trade Post tier progress now advances when you complete construction actions (was silently broken in v2.11.3 due to an action-id typo).",
+  "count": 1,
+  "ctx": "on actions (was silently broken in v2.11.3 due to an action-id typo).\",\"Each Faction Trade Post now uses its home area's canonical construction action (e.g., Ve"
+ },
+ {
+  "text": "+% action speed per consecutive army kill during combat operations. Stacks up to 10 times, resets when operation ends. Weapon slot only.",
+  "count": 1,
+  "ctx": " Stacks up to 10 times, resets when operation ends. Weapon slot only.\",siegeBreaker:\"+% presence removed per army unit killed during combat operations. Does not"
+ },
+ {
+  "text": "Caelumora features a soundtrack of 57 original tracks composed by two artists, plus sound effects for skill actions and UI interactions.",
+  "count": 1,
+  "ctx": "wo artists, plus sound effects for skill actions and UI interactions.\"}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{classNam"
+ },
+ {
+  "text": "Combat surface icons are now sharp SVGs across the board — no more emoji glyphs leaking through where the registry was missing an entry.",
+  "count": 1,
+  "ctx": "emoji glyphs leaking through where the registry was missing an entry.\"]},{type:\"changed\",title:\"Changed\",items:[\"The Combat surface no longer shares the side-by"
+ },
+ {
+  "text": "Faction presence now shows as points with trend arrows (rising / falling / stable). Sidebar bars get compact green/amber/red trend dots.",
+  "count": 1,
+  "ctx": "lling / stable). Sidebar bars get compact green/amber/red trend dots.\",\"Auto-eat interval now picks up every speed bonus (mastery, equipment, prestige, gems, …)"
+ },
+ {
+  "text": "Faction rep bar in the area header — shows your standing with the dominant faction in each area (tier name + progress toward next tier).",
+  "count": 1,
+  "ctx": "ominant faction in each area (tier name + progress toward next tier).\"]},{type:\"changed\",title:\"Changed\",items:[\"Exalted faction shop items redesigned — each is"
+ },
+ {
+  "text": "Looks like you have a radio button with a name attribute containing invalid CSS selector characters and need the CSS.escape polyfill: %s",
+  "count": 1,
+  "ctx": " invalid CSS selector characters and need the CSS.escape polyfill: %s\",i.message),!1}var a=n6(r,t.form);return!a||a===t},r6=function(t){return yx(t)&&t.type===\""
+ },
+ {
+  "text": "Mastery-level and enemy-kill-count achievements now show display names (\"Reach mastery level 99 for Oak Tree\", \"Kill Goblin 500 times\").",
+  "count": 1,
+  "ctx": "mes (\"Reach mastery level 99 for Oak Tree\", \"Kill Goblin 500 times\").','Completion Passives table marks per-skill bonuses with a footnote so the aggregate \"Max "
+ },
+ {
+  "text": "New prestige upgrades — Multitasking (extra action slots), Potion Belt (extra boost slots), and Slow Metabolism (longer boost duration).",
+  "count": 1,
+  "ctx": "elt (extra boost slots), and Slow Metabolism (longer boost duration).\",\"Action slots now start at 1 (was 3). Buy up to 2 more via the Multitasking prestige upgr"
+ },
+ {
+  "text": "Prestige Shop: \"Loyal Companions\" (100 PP, Tier 2) — Assistants retain their unlock status after prestige, skipping the re-unlock grind.",
+  "count": 1,
+  "ctx": "ain their unlock status after prestige, skipping the re-unlock grind.','Prestige redistribution — a \"↩ Refund\" button appears on owned multiplier and stackable "
+ },
+ {
+  "text": "Using an Enchantment Reset Scroll from the bank now redirects you to the Enchanted tab instead of a confusing no-op confirmation dialog.",
+  "count": 1,
+  "ctx": "o the Enchanted tab instead of a confusing no-op confirmation dialog.\"]},{type:\"added\",title:\"Added\",items:['Achievement: \"Touched by the Void\" (Gold) — consume"
+ },
+ {
+  "text": "All skill grids now partition actions by area — current-area actions appear first, others in a collapsible \"Available Elsewhere\" section.",
+  "count": 1,
+  "ctx": " appear first, others in a collapsible \"Available Elsewhere\" section.','Settings: new \"Filter Actions by Area\" toggle (on by default) to restore the original fl"
+ },
+ {
+  "text": "AreaView Ore Veins widget removed. Strike status now appears next to the skill name where you already watch for tool / resource warnings.",
+  "count": 1,
+  "ctx": " the skill name where you already watch for tool / resource warnings.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Passive milestones now unlock retroactively when yo"
+ },
+ {
+  "text": "Fishing in a faction's home area shouldn't read like you're starting a war. Only the words shift; the underlying mechanics stay the same.",
+  "count": 1,
+  "ctx": " a war. Only the words shift; the underlying mechanics stay the same.\"]}]},{version:\"2.17.40\",date:\"2026-05-13\",title:\"v2.17.40 — Exploration Dilution\",sections"
+ },
+ {
+  "text": "Music tracks now unlock from five sources: exploration, skill milestones, area visits, achievements, and a 0.5% random chance per action.",
+  "count": 1,
+  "ctx": "ones, area visits, achievements, and a 0.5% random chance per action.\",`Exploration loot rebalanced — now 1 roll per action instead of 3, so it's a \"nice side i"
+ },
+ {
+  "text": "Prestige Evolution passives — reaching lv110 or lv120 in a prestiged skill now grants a unique permanent effect. All 9 passives are live:",
+  "count": 1,
+  "ctx": " skill now grants a unique permanent effect. All 9 passives are live:\",\"Fletching 120: +8% XP to all Fletching actions.\",\"Crafting 120: +8% XP to all Crafting a"
+ },
+ {
+  "text": "Skill-specific bonuses (mastery, gems, per-skill enchantments, per-skill skill tree) are visible in each skill's bonus breakdown tooltip.",
+  "count": 1,
+  "ctx": "kill skill tree) are visible in each skill's bonus breakdown tooltip.\"})]})}const qt=[\"helmet\",\"body\",\"mainHand\",\"offHand\",\"legs\",\"boots\",\"gloves\",\"ring\",\"ring2"
+ },
+ {
+  "text": "Travel now checks if a destination is in range before charging first-visit costs. No more losing gold ore to an out-of-range desert trip.",
+  "count": 1,
+  "ctx": "-visit costs. No more losing gold ore to an out-of-range desert trip.\",\"Travel time preview no longer counts expired travel boosts. Modal and action now match.\""
+ },
+ {
+  "text": "XP bonus % shown in \"Next Rewards\" panel now accurately reflects the actual multiplier rather than summing individual bonuses additively.",
+  "count": 1,
+  "ctx": " actual multiplier rather than summing individual bonuses additively.','Mastery XP bonus % in \"Next Rewards\" panel corrected with the same fix.',\"Lightning Feet"
+ },
+ {
+  "text": " tracks all items, actions, equipment, enemies, gems, milestones, and achievements you've discovered throughout your journey in Caelumora.",
+  "count": 1,
+  "ctx": " achievements you've discovered throughout your journey in Caelumora.\"]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{classNa"
+ },
+ {
+  "text": ". They cannot be stacked: each takes its own inventory or bank slot. Lock enchanted items in your inventory to prevent accidental selling.",
+  "count": 1,
+  "ctx": "Lock enchanted items in your inventory to prevent accidental selling.\"]})]})]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-[10px] font-semibold uppercas"
+ },
+ {
+  "text": "10 unique gems: Woodcutting 🌲, Mining ⛏️, Fishing 🎣, Combat ⚔️, Smithing 🔥, Cooking 👨‍🍳, Fletching 🏹, Crafting 🎨, Agility 🏃, Enchanting 🔮.",
+  "count": 1,
+  "ctx": "ing 🔥, Cooking 👨‍🍳, Fletching 🏹, Crafting 🎨, Agility 🏃, Enchanting 🔮.\",\"4-tier attribute system: T1 Common (50%), T2 Uncommon (30%), T3 Rare (15%), T4 Legendary"
+ },
+ {
+  "text": "3 new void-tier enemies — Void Shade (lv100), Primordial Beast (lv108), and Void Warlord (lv115) — each requiring Combat prestige to face.",
+  "count": 1,
+  "ctx": "), and Void Warlord (lv115) — each requiring Combat prestige to face.\",\"3 new prestige foods (Cooked Void Fish, Grand Feast, Leviathan Steak) restore significan"
+ },
+ {
+  "text": "A taller spire crowned with relay beacons. Your scouts watch the armies massing in territories up to two steps away on the World Overview.",
+  "count": 1,
+  "ctx": "ies massing in territories up to two steps away on the World Overview.\",icon:\"🔭\",category:\"defensive\",tier:2,allowedAreas:lo,goldCost:25e3,resourceCosts:[{id:\"s"
+ },
+ {
+  "text": "Area button now glows yellow and shows a pulsing dot when a star event is active — no more missing meteor landings with notifications off.",
+  "count": 1,
+  "ctx": "t is active — no more missing meteor landings with notifications off.\"]},{type:\"changed\",title:\"Changed\",items:[\"Action completion now computes all randomized o"
+ },
+ {
+  "text": "Area headers, the Areas modal, and Travel modal now show three-state area status: undiscovered → discovered (first-visit cost) → unlocked.",
+  "count": 1,
+  "ctx": "area status: undiscovered → discovered (first-visit cost) → unlocked.\",\"Existing unlocked areas in older saves are backfilled as already-discovered with first-t"
+ },
+ {
+  "text": "Auto-eat is now a passive top-bar chip showing your current threshold; the threshold scales with your auto-eat tier (upgrade in the Shop).",
+  "count": 1,
+  "ctx": "; the threshold scales with your auto-eat tier (upgrade in the Shop).\",\"When idle, the spec sheet collapses to a single Loadout column instead of three half-emp"
+ },
+ {
+  "text": "Berserker Stance (Combat 110 milestone) was defined in code but had no in-game effect. It now applies its +5% combat damage as documented.",
+  "count": 1,
+  "ctx": "o in-game effect. It now applies its +5% combat damage as documented.\",\"Construction, Jewelry, and Exploration each had at least one missing capstone milestone."
+ },
+ {
+  "text": "Combat is unlocked. Fight monsters in the Combat panel to train it. They hurt you, so watch your HP and eat food to heal. Kills drop loot.",
+  "count": 1,
+  "ctx": "hey hurt you, so watch your HP and eat food to heal. Kills drop loot.\",position:\"center\",completionTrigger:\"manual\",requiredSkill:l.COMBAT,wikiLink:\"combat\",ord"
+ },
+ {
+  "text": "Each action has its own mastery level. As you perform an action, you'll gain mastery XP alongside skill XP. Higher mastery levels provide:",
+  "count": 1,
+  "ctx": "ll gain mastery XP alongside skill XP. Higher mastery levels provide:\"}),e.jsxs(\"ul\",{className:\"mt-2 space-y-1 ml-4\",children:[e.jsx(\"li\",{children:\"• Faster a"
+ },
+ {
+  "text": "Magic Staves: Apprentice Staff (lv20, Crafting), Mystic Staff (lv45, Crafting), Arcane Staff (lv70, Crafting), Elder Staff (lv90, Arcane).",
+  "count": 1,
+  "ctx": "Crafting), Arcane Staff (lv70, Crafting), Elder Staff (lv90, Arcane).\",\"Weighted drop tables for all 14 enemies — rare drops (equipment, special items) now show"
+ },
+ {
+  "text": "Retroactive chronicle population: existing skill levels, achievements, and discovered actions are seeded into the event log on first load.",
+  "count": 1,
+  "ctx": ", and discovered actions are seeded into the event log on first load.\"]},{type:\"changed\",title:\"Changed\",items:[\"Keyboard shortcut H now opens the Player Chroni"
+ },
+ {
+  "text": "Your loot now lands in a 28-slot quick-access Inventory before overflowing to the Bank — keep your most-used materials at your fingertips.",
+  "count": 1,
+  "ctx": "owing to the Bank — keep your most-used materials at your fingertips.\",\"Deposit and withdraw items between Inventory and Bank at any time, individually or all a"
+ },
+ {
+  "text": ": lv60 Enchanting action in the Arcane Sanctum. 1-3 Aether per cast, with chance for 2× / 3× via your standard Enchanting resource bonuses.",
+  "count": 1,
+  "ctx": "ith chance for 2× / 3× via your standard Enchanting resource bonuses.\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": "A new Travel modal shows estimated travel time, cost reduction details, and lets you toggle auto-play of recommended music when you arrive.",
+  "count": 1,
+  "ctx": ", and lets you toggle auto-play of recommended music when you arrive.\"]},{type:\"added\",title:\"Added\",items:[\"Structure build timers: each structure now has a bu"
+ },
+ {
+  "text": "A spire crowned with far-seeing glasses. From here your scouts watch the armies massing across every known territory on the World Overview.",
+  "count": 1,
+  "ctx": "the armies massing across every known territory on the World Overview.\",icon:\"🔭\",category:\"defensive\",tier:3,allowedAreas:lo,goldCost:6e4,resourceCosts:[{id:\"st"
+ },
+ {
+  "text": "Action display was showing an incorrect effective interval (missing prestige, achievements, skill trees, agility, shop permanent upgrades).",
+  "count": 1,
+  "ctx": "estige, achievements, skill trees, agility, shop permanent upgrades).\",\"Players can now see why actions are faster/slower than expected.\"]}]},{version:\"0.7.0\",d"
+ },
+ {
+  "text": "Bank Expansion is now a single repeatable shop upgrade (up to 10 purchases, +10 slots each) with exponential pricing starting at just 500g.",
+  "count": 1,
+  "ctx": "ases, +10 slots each) with exponential pricing starting at just 500g.\"]},{type:\"added\",title:\"Added\",items:[\"Enchanted items in player Inventory — when you ench"
+ },
+ {
+  "text": "Bond XP persists per skill: reassigning an assistant freezes the old skill's bond and resumes wherever you left off if you come back to it.",
+  "count": 1,
+  "ctx": "kill's bond and resumes wherever you left off if you come back to it.\"})]})})]})}function D({slotNumber:s,copy:t,dimmed:r}){return e.jsxs(\"div\",{className:\"rela"
+ },
+ {
+  "text": "Duration-based bonuses (15–60 min). One active per type. Stack multiplicatively with other bonus sources. Expire on timer, not on prestige.",
+  "count": 1,
+  "ctx": "icatively with other bonus sources. Expire on timer, not on prestige.\"})]}),e.jsxs(\"div\",{className:\"bg-green-900/20 border border-green-700/30 rounded p-2\",chi"
+ },
+ {
+  "text": "Internal cleanup — bonus breakdown display restructured to stay in lockstep with the actual bonus calculations (no player-visible changes).",
+  "count": 1,
+  "ctx": "kstep with the actual bonus calculations (no player-visible changes).\"]}]},{version:\"0.50.0\",date:\"2026-03-20\",title:\"Offline Progress Parity\",sections:[{type:\""
+ },
+ {
+  "text": "Mastery task description text now reads correctly (e.g. \"Reach mastery level 99 on 1 action\" instead of \"Reach mastery level 1 on action\").",
+  "count": 1,
+  "ctx": " level 99 on 1 action\" instead of \"Reach mastery level 1 on action\").']},{type:\"added\",title:\"Added\",items:['Equipment panel: \"Enchanted Items in Storage\" secti"
+ },
+ {
+  "text": "Offline progress previously only processed your first active skill; it now calculates gains for every non-paused active skill concurrently.",
+  "count": 1,
+  "ctx": " now calculates gains for every non-paused active skill concurrently.\",'Equipped food name in the Agility food panel now displays the correct full name (e.g. \"C"
+ },
+ {
+  "text": "Race passives now actually apply: Dwarf Earthblood, Mecha Overclocking, and Triton Pressure Acclimation are all live in the bonus pipeline.",
+  "count": 1,
+  "ctx": ", and Triton Pressure Acclimation are all live in the bonus pipeline.\",\"Mecha Overclocking tracks consecutive same-skill actions — +1% speed per 100 actions (ma"
+ },
+ {
+  "text": "Rankable nodes: select power nodes can be purchased up to 5× — each rank stacks the bonus and requires the previous rank as a prerequisite.",
+  "count": 1,
+  "ctx": "nk stacks the bonus and requires the previous rank as a prerequisite.\",\"Cross-Skill XP: new node type that grants a fraction of XP earned to a partner skill (e."
+ },
+ {
+  "text": "Retroactive achievement check now runs on every save load — any achievement you already earned but never received is automatically awarded.",
+  "count": 1,
+  "ctx": "ement you already earned but never received is automatically awarded.\",\"Completion milestone titles now have 5 visual tiers (Common → Uncommon → Rare → Epic → L"
+ },
+ {
+  "text": "Skill Tree Tier 4 (gated at lv75): 4 nodes per skill using existing node bonus types, designed to spend the SP surplus created by prestige.",
+  "count": 1,
+  "ctx": "de bonus types, designed to spend the SP surplus created by prestige.\",\"Skill Tree Tier 5 (gated at lv100, prestige-only): 5 nodes per skill including rankable "
+ },
+ {
+  "text": "The flat generalist ownership floor (above) stacks on top of every per-area signature listed here. Separately, mining the Mountain triggers",
+  "count": 1,
+  "ctx": "-area signature listed here. Separately, mining the Mountain triggers\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Ore Vein Strikes\"}),\""
+ },
+ {
+  "text": "Treasury Ledger renders clean labels (RENT, COMBAT, SKILL TREE) and annotates per-action gold entries with the income-rebalance multiplier.",
+  "count": 1,
+  "ctx": "notates per-action gold entries with the income-rebalance multiplier.\"]}]},{version:\"2.14.2\",date:\"2026-05-07\",title:\"v2.14.2 — Building Board Wiki Section\",sec"
+ }
+]

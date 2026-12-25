@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "A compact shortbow carved from aurora wood with exceptional draw weight",
+  "count": 2,
+  "ctx": " compact shortbow carved from aurora wood with exceptional draw weight\",icon:\"🌳\",slot:\"mainHand\",levelRequired:80,skillRequired:l.FLETCHING,toolFor:l.COMBAT,com"
+ },
+ {
+  "text": "The Pale Archon's soul vessel: wearing it channels the power of undeath",
+  "count": 2,
+  "ctx": "he Pale Archon's soul vessel: wearing it channels the power of undeath\",icon:\"💀\",slot:\"amulet\",levelRequired:85,skillRequired:l.COMBAT,combatStats:{evasion:10,a"
+ },
+ {
+  "text": "A towering spire channelling arcane energy, amplifying enchanting power.",
+  "count": 2,
+  "ctx": "towering spire channelling arcane energy, amplifying enchanting power.\",icon:\"🔮\",areaId:\"arcane\",skill:l.ENCHANTING,benefitType:\"xp_bonus\",baseValue:.05,process"
+ },
+ {
+  "text": "A fearsome helm claimed from the Void Warlord. Radiates commanding power.",
+  "count": 2,
+  "ctx": "arsome helm claimed from the Void Warlord. Radiates commanding power.\",icon:\"⛑️\",slot:\"helmet\",levelRequired:115,skillRequired:l.COMBAT,combatStats:{evasion:20,"
+ },
+ {
+  "text": "A primordial dragon of immeasurable power, guardian of forgotten knowledge",
+  "count": 2,
+  "ctx": "imordial dragon of immeasurable power, guardian of forgotten knowledge\",icon:\"🔥\",levelRequired:99,areaRequired:\"arcane\",baseInterval:13500,baseSkillXp:500,baseM"
+ },
+ {
+  "text": "A reinforced mine entrance with tunnels, supports, and ventilation shafts.",
+  "count": 2,
+  "ctx": "nforced mine entrance with tunnels, supports, and ventilation shafts.\",icon:\"⛏️\",areaId:\"mountain\",skill:l.MINING,benefitType:\"xp_bonus\",baseValue:.05}),Ts({id:"
+ },
+ {
+  "text": "Forged from elder dragon scales: radiates intense heat that deflects blows",
+  "count": 2,
+  "ctx": "ed from elder dragon scales: radiates intense heat that deflects blows\",icon:\"🛡️\",slot:\"offHand\",levelRequired:70,skillRequired:l.COMBAT,combatStats:{evasion:15"
+ },
+ {
+  "text": "A wand of shadowed crystal that channels void energy into devastating bolts",
+  "count": 2,
+  "ctx": "d of shadowed crystal that channels void energy into devastating bolts\",icon:\"🪄\",slot:\"mainHand\",levelRequired:50,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "Dedicated training grounds with obstacles, balance beams, and climbing walls.",
+  "count": 2,
+  "ctx": "ed training grounds with obstacles, balance beams, and climbing walls.\",icon:\"🏃\",areaId:\"caverns\",skill:l.AGILITY,benefitType:\"token_bonus\",baseValue:.1}),Ts({i"
+ },
+ {
+  "text": "The supreme commander of the void armies: wielding weapons that unmake reality",
+  "count": 2,
+  "ctx": "me commander of the void armies: wielding weapons that unmake reality\",icon:\"⚔️\",levelRequired:115,areaRequired:\"arcane\",baseInterval:18900,baseSkillXp:1100,bas"
+ },
+ {
+  "text": "A well-organised armoury with weapon racks, armour stands, and polishing tools.",
+  "count": 2,
+  "ctx": "ganised armoury with weapon racks, armour stands, and polishing tools.\",icon:\"🛡️\",areaId:\"desert\",skill:l.COMBAT,benefitType:\"resource_bonus\",baseValue:.05}),Ts"
+ },
+ {
+  "text": "Gauntlets torn from the Primordial Titan itself: amplify all combat capabilities",
+  "count": 2,
+  "ctx": "torn from the Primordial Titan itself: amplify all combat capabilities\",icon:\"🦾\",slot:\"gloves\",levelRequired:115,skillRequired:l.COMBAT,combatStats:{evasion:20,"
+ },
+ {
+  "text": " at",
+  "count": 1,
+  "ctx": ",{children:[\"Selling via \",e.jsx(\"strong\",{children:k.shopName}),\" at\",\" \",k.sellRateMultiplier===1?\"baseline rate\":`${Math.round((k.sellRateMultiplier-1)*100)}"
+ },
+ {
+  "text": " Lv",
+  "count": 1,
+  "ctx": "rounded\",style:{color:\"rgba(196,167,255,0.9)\"},children:[ve[C]??C,\" Lv\",B]},C))})]})]})]},m)})})}),e.jsxs(U,{title:\"Construction\",icon:e.jsx(M,{icon:\"🏗️\",iconKe"
+ },
+ {
+  "text": " of",
+  "count": 1,
+  "ctx": "lor:\"var(--text-muted)\"},children:[\"Showing the most recent \",Ee,\" of\",\" \",f(c.length),\" events.\"]})]})})]})}function yr(){const{openModal:s}=Oe(),r=p(l=>l.char"
+ },
+ {
+  "text": " to",
+  "count": 1,
+  "ctx": "&j&&e.jsxs(\"span\",{style:{color:\"var(--text-muted)\"},children:[b,\" to\",\" \",e.jsx(\"span\",{className:\"font-medium\",style:{color:\"var(--text-secondary)\"},children:"
+ },
+ {
+  "text": " xp",
+  "count": 1,
+  "ctx": "xt-[10px] text-[var(--text-muted)] leading-none\",children:[it(n),\" xp\"]})]})]}),c&&o.jsx(rt,{content:`${No(c)} is following you. Pets are cosmetic.`,position:\"b"
+ },
+ {
+  "text": "Alt",
+  "count": 1,
+  "ctx": "kspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\","
+ },
+ {
+  "text": "at ",
+  "count": 1,
+  "ctx": "\"text-[10px] mt-0.5\",style:{color:\"var(--text-muted)\"},children:[\"at \",i.thresholdPercent,\"%\"]})]})})]},i.id)})]})}function zr(s,r){var d;const n=[];for(const[t"
+ },
+ {
+  "text": "Atk",
+  "count": 1,
+  "ctx": "ance:\"Crit\",lifesteal:\"Life\",damage_reduction:\"Def\",attack_speed:\"Atk\"};function _r(s){if(s.type===\"stamina_max\")return`+${s.value} Stam`;const r=Math.round(s.v"
+ },
+ {
+  "text": "by ",
+  "count": 1,
+  "ctx": "ext-[10px] truncate\",style:{color:\"var(--text-muted)\"},children:[\"by \",E.artist]})}),o.jsx(\"button\",{onClick:()=>u(!0),className:\"p-1 transition-colors rounded "
+ },
+ {
+  "text": "Def",
+  "count": 1,
+  "ctx": "ency:\"Stam\",crit_chance:\"Crit\",lifesteal:\"Life\",damage_reduction:\"Def\",attack_speed:\"Atk\"};function _r(s){if(s.type===\"stamina_max\")return`+${s.value} Stam`;con"
+ },
+ {
+  "text": "End",
+  "count": 1,
+  "ctx": "e\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowUp\",39:\"ArrowRight\",40:\"ArrowDown\",45:\"Insert\",46:\"Dele"
+ },
+ {
+  "text": "Hit",
+  "count": 1,
+  "ctx": "alue:d((r==null?void 0:r.dps)??0),color:\"var(--crystal)\"},{label:\"Hit\",value:`${((r==null?void 0:r.hitChance)??0).toFixed(2)}%`,color:\"var(--status-success)\",br"
+ },
+ {
+  "text": "Hub",
+  "count": 1,
+  "ctx": "ime:0,discoversArea:\"coastal\",bonuses:[],renownedFor:{customText:\"Hub\"},backgroundImages:[\"bgs/Home Village.webp\"],recommendedMusic:[\"composiia_171836\",\"composi"
+ },
+ {
+  "text": "Log",
+  "count": 1,
+  "ctx": "Coming Soon\",children:\"Baking\"})]})})}const rD={[l.WOODCUTTING]:[\"Log\",\"Logs\"],[l.MINING]:[\"Ore\",\"Ores\"],[l.FISHING]:[\"Fish\",\"Fish\"],[l.COMBAT]:[\"Drop\",\"Drops\"]"
+ },
+ {
+  "text": "Mst",
+  "count": 1,
+  "ctx": "={action_speed:\"Spd\",xp_gain:\"XP\",resource_gain:\"Res\",mastery_xp:\"Mst\",skill_speed:\"Spd\",stamina_efficiency:\"Stam\",crit_chance:\"Crit\",lifesteal:\"Life\",damage_re"
+ },
+ {
+  "text": "No ",
+  "count": 1,
+  "ctx": "mb-2\",children:\"—\"}),r.jsxs(\"div\",{className:\"text-sm\",children:[\"No \",c,\" items owned\"]}),r.jsx(\"div\",{className:\"text-xs mt-1\",children:\"Craft or buy one, the"
+ },
+ {
+  "text": "Off",
+  "count": 1,
+  "ctx": "yle:{color:\"var(--text-muted)\"},children:[o.jsx(\"span\",{children:\"Off\"}),o.jsx(\"span\",{children:\"50%\"}),o.jsx(\"span\",{children:\"100%\"})]})]})]})]}),o.jsx(Tn,{ti"
+ },
+ {
+  "text": "Orc",
+  "count": 1,
+  "ctx": "H=qs();w.armor.entries.push(P(\"race\",H,`+${(H*100).toFixed(0)}%`,\"Orc\"));const ie=Os(b.current,b.max),Z=Fs();w.lifesteal.entries.push(P(\"race\",Z,`+${(Z*100).toF"
+ },
+ {
+  "text": "Res",
+  "count": 1,
+  "ctx": ",0.4)\"}}}const Cr={action_speed:\"Spd\",xp_gain:\"XP\",resource_gain:\"Res\",mastery_xp:\"Mst\",skill_speed:\"Spd\",stamina_efficiency:\"Stam\",crit_chance:\"Crit\",lifesteal"
+ },
+ {
+  "text": "Set",
+  "count": 1,
+  "ctx": "dim text-crystal border border-crystal/20 leading-none\",children:\"Set\"}),n&&e.jsx(\"span\",{className:\"text-[9px] font-mono tabular-nums leading-none ml-auto\",sty"
+ },
+ {
+  "text": "Tab",
+  "count": 1,
+  "ctx": "\"ScrollLock\",MozPrintableKey:\"Unidentified\"},tc={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escap"
+ },
+ {
+  "text": "Tip",
+  "count": 1,
+  "ctx": "-muted)] flex-shrink-0\",\"aria-hidden\":\"true\",children:i?\"Paused\":\"Tip\"}),u?o.jsx(\"span\",{\"aria-hidden\":\"true\",className:\"px-1 text-xs text-[var(--text-secondary"
+ },
+ {
+  "text": "Use",
+  "count": 1,
+  "ctx": "tion Ov(e){return e.consumeEffect.type===\"open_container\"?\"Open\":\"Use\"}const Rf=(e,t)=>e===t?`${e}`:`${e}–${t}`;function LC(e){return[{label:\"Gold\",amount:Rf(e."
+ },
+ {
+  "text": " day",
+  "count": 1,
+  "ctx": "floor(n/60),a=Math.floor(r/60),i=Math.floor(a/24);return i>0?`${i} day${i===1?\"\":\"s\"} ago`:a>0?`${a} hour${a===1?\"\":\"s\"} ago`:r>0?`${r} minute${r===1?\"\":\"s\"} ag"
+ },
+ {
+  "text": " lv ",
+  "count": 1,
+  "ctx": "Name:\"text-xs\",style:{color:\"var(--text-muted)\"},children:[R[i],\" lv \",C.level,\" →\",\" \",e.jsx(\"span\",{style:{color:\"var(--text-muted)\"},children:C.name})]},C.id"
+ },
+ {
+  "text": " MAX",
+  "count": 1,
+  "ctx": "\"text-xs font-bold\",style:{color:f},children:[\"Level \",x,x>=120?\" MAX\":\"\"]})]}),p?x>=99&&x<120?e.jsxs(\"div\",{className:\"text-right flex-shrink-0\",children:[e.js"
+ },
+ {
+  "text": " min",
+  "count": 1,
+  "ctx": "nding\":\"\"}`,style:{marginLeft:s.timeDx},children:[t.minutesLeft,\" min\"]})]})}const _8=41,y8=30,ki={x:570,y:300,w:290,h:200},ql={x:606,y:480},v8=[[-6,-8],[4,-4]]"
+ },
+ {
+  "text": " or ",
+  "count": 1,
+  "ctx": "]).map(H=>{var O;return((O=Y(H))==null?void 0:O.name)??H}).join(\" or \");return e.jsxs(\"div\",{className:\"px-3 py-6 text-center\",style:{color:\"var(--text-secondar"
+ },
+ {
+  "text": " pc)",
+  "count": 1,
+  "ctx": "(\"span\",{className:\"font-medium\",children:[\"(\",y.piecesRequired,\" pc)\"]}),e.jsx(\"span\",{children:x?\"✓\":\"○\"}),e.jsx(\"span\",{children:ne(y.bonus)})]},v)})})]},g)}"
+ },
+ {
+  "text": " Rep",
+  "count": 1,
+  "ctx": "{className:\"font-semibold\",children:[\"+\",S(e.reputation.amount),\" Rep\"]})]}),(a=e.resources)==null?void 0:a.map(n=>{const l=X(n.id);return s.jsxs(\"span\",{classN"
+ },
+ {
+  "text": " The",
+  "count": 1,
+  "ctx": ",204,21,0.9)\"},children:[e.jsx(\"strong\",{children:\"Requires:\"}),\" The\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Auto-Merchant\"}),\" pr"
+ },
+ {
+  "text": " use",
+  "count": 1,
+  "ctx": "ame:\"text-xs\",style:{color:\"var(--text-muted)\"},children:d>0?`${d} use${d!==1?\"s\":\"\"} remaining`:\"Already at maximum: no effect\"})]})]}),o.jsx(\"div\",{className:"
+ },
+ {
+  "text": ", or",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"luxury\"}),\", or\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"other\"}),\". The confl"
+ },
+ {
+  "text": "?id=",
+  "count": 1,
+  "ctx": "fig\",Cm);const s=e.createElement(\"script\");s.async=!0,s.src=`${Vk}?id=${Cm}`,e.head.appendChild(s)}function Nm(e,t=window){t[GH]=e}const Rm=new Set;let zk=null;"
+ },
+ {
+  "text": "% xp",
+  "count": 1,
+  "ctx": "2,132,252,0.9)\":\"rgba(248,113,113,0.9)\"},children:[q>0?\"+\":\"\",q,\"% xp\"]})]},h)})})]}),n&&d&&e.jsxs(\"section\",{className:\"space-y-2\",children:[e.jsx(te,{label:`R"
+ },
+ {
+  "text": "% XP",
+  "count": 1,
+  "ctx": ":{color:\"rgba(34,211,238,0.9)\"},children:[\"+\",Math.round(d*100),\"% XP\"]},\"area\")),m){const p=r9[m.effectType];g.push(o.jsxs(\"span\",{style:{color:\"rgba(167,139,2"
+ },
+ {
+  "text": "🟢 ON",
+  "count": 1,
+  "ctx": "Enabled\":\"Disabled\"}),e.jsx(\"span\",{\"aria-hidden\":!0,children:h?\"🟢 ON\":\"⚪ OFF\"})]}),r>0&&(y?e.jsxs(\"div\",{className:\"mt-2 flex flex-col gap-1.5\",children:[e.jsx"
+ },
+ {
+  "text": "Add ",
+  "count": 1,
+  "ctx": "-900/30\",style:{borderColor:\"var(--border-subtle)\"},\"aria-label\":`Add ${i.name} to belt`,children:e.jsx(M,{icon:i.icon,iconKey:c,size:\"md\"})})},c))})]})]})}func"
+ },
+ {
+  "text": "and ",
+  "count": 1,
+  "ctx": "\",{style:{color:\"var(--text-secondary)\"},children:\"ring2\"}),\" \",\"and \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"necklace\"}),\" slots for t"
+ },
+ {
+  "text": "Any ",
+  "count": 1,
+  "ctx": ";if(r.source.kind===\"skill\")return{...c,kind:\"skill\",sourceLabel:`Any ${HN(r.source.skill)} action`};const d=Hn(r.source.dungeonId),u=d==null?void 0:d.dropConfi"
+ },
+ {
+  "text": "ARM ",
+  "count": 1,
+  "ctx": " ${x.levelRequired??1}`),_.push(`${x.damage??0} DMG`),q&&(_.push(`ARM ${q.armor}`),_.push(`EVA ${q.evasion}`)),H.isAdvantage?_.push(\"⚔ +50%\"):H.isDisadvantage&&"
+ },
+ {
+  "text": "avg ",
+  "count": 1,
+  "ctx": "sName:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[\"avg \",_e.warSpoilsGoldPerKill,\"g/unit\"]})]})]}),g>=1&&E>0&&o.jsxs(\"div\",{className:\"px-3 py-2 r"
+ },
+ {
+  "text": "Calm",
+  "count": 1,
+  "ctx": "filter(s=>s.category!==\"legacy\")}const gT=[{id:\"peaceful\",label:\"Calm\",min:0,max:25,priceModifiers:{war_materials:1,food:1,luxury:1,other:1},speedPenalty:0,loot"
+ },
+ {
+  "text": "Done",
+  "count": 1,
+  "ctx": "(134,239,172,0.9)\",background:\"rgba(74,222,128,0.12)\"},children:\"Done\"}),c===\"active\"&&s.jsx(\"span\",{className:\"text-[10px] px-1.5 py-0.5 rounded\",style:{color:"
+ },
+ {
+  "text": "Earn",
+  "count": 1,
+  "ctx": "e:st[He]})]})}const pr=[{id:\"all\",label:\"All\"},{id:\"earn\",label:\"Earn\"},{id:\"spend\",label:\"Spend\"}],gr={faction_rent:\"RENT\",skill_tree:\"SKILL TREE\",mob_loot:\"CO"
+ },
+ {
+  "text": "ETA ",
+  "count": 1,
+  "ctx": "x(0,v-x),fe=tt>0&&ut>0?Math.ceil(ut/(tt*12)):0,Pe=fe>0&&fe<=1440?`ETA ${fe<60?`${fe}m`:`${Math.ceil(fe/60)}h`}`:null;return o.jsxs(\"div\",{className:\"space-y-3 t"
+ },
+ {
+  "text": "EVA ",
+  "count": 1,
+  "ctx": "_.push(`${x.damage??0} DMG`),q&&(_.push(`ARM ${q.armor}`),_.push(`EVA ${q.evasion}`)),H.isAdvantage?_.push(\"⚔ +50%\"):H.isDisadvantage&&_.push(\"⚔ -25%\"));const U"
+ },
+ {
+  "text": "Flee",
+  "count": 1,
+  "ctx": "rap\",maxWidth:120,textAlign:\"center\",lineHeight:1.3},children:c?\"Flee\":w?B:\"Enter\"})]},a.id)})})]})}const _t={always:\"rgba(74,222,128,0.9)\",unique:\"var(--status"
+ },
+ {
+  "text": "Kiik",
+  "count": 1,
+  "ctx": "nd support!\",url:\"\",testers:[\"ErMaK\",\"Stangmouse\",\"superxoke23\",\"Kiik\",\"maxmini0214\"]}];function l({creator:s}){return r.jsx(\"div\",{className:\"rounded-lg p-3 tr"
+ },
+ {
+  "text": "Lazy",
+  "count": 1,
+  "ctx": " wf(e){switch(e.tag){case 5:return hn(e.type);case 16:return hn(\"Lazy\");case 13:return hn(\"Suspense\");case 19:return hn(\"SuspenseList\");case 0:case 2:case 15:re"
+ },
+ {
+  "text": "Life",
+  "count": 1,
+  "ctx": "ed:\"Spd\",stamina_efficiency:\"Stam\",crit_chance:\"Crit\",lifesteal:\"Life\",damage_reduction:\"Def\",attack_speed:\"Atk\"};function _r(s){if(s.type===\"stamina_max\")retur"
+ },
+ {
+  "text": "Lv 1",
+  "count": 1,
+  "ctx": "r\",{}),e.jsx(\"span\",{style:{color:\"var(--text-muted)\"},children:\"Lv 1\"})]}),e.jsxs(\"div\",{className:\"bg-obsidian-raised/40 rounded px-1 py-0.5\",children:[e.jsx("
+ },
+ {
+  "text": "Memo",
+  "count": 1,
+  "ctx": "),e;case $u:return t=e.displayName||null,t!==null?t:Kl(e.type)||\"Memo\";case Ge:t=e._payload,e=e._init;try{return Kl(e(t))}catch{}}return null}function kf(e){var"
+ },
+ {
+  "text": "Meta",
+  "count": 1,
+  "ctx": "21:\"F10\",122:\"F11\",123:\"F12\",144:\"NumLock\",145:\"ScrollLock\",224:\"Meta\"},nc={Alt:\"altKey\",Control:\"ctrlKey\",Meta:\"metaKey\",Shift:\"shiftKey\"};function rc(e){var t"
+ },
+ {
+  "text": "Misc",
+  "count": 1,
+  "ctx": "\"Combat\"},{key:\"equipment\",label:\"Equipment\"},{key:\"misc\",label:\"Misc\"}];function E(e){var i;return((i=pe.find(t=>t.key===e))==null?void 0:i.label)??e}const ge="
+ },
+ {
+  "text": "Mobs",
+  "count": 1,
+  "ctx": "ssing:r,entry:d,onBack:()=>x(\"tab\")})}const o=[{id:\"mobs\",label:\"Mobs\"},{id:\"dungeons\",label:\"Dungeons\"},{id:\"blessings\",label:\"Blessings\"},{id:\"guide\",label:\"C"
+ },
+ {
+  "text": "Next",
+  "count": 1,
+  "ctx": "text-primary)\"},children:_.completionTrigger===\"auto\"?\"Got it!\":\"Next\"}),o.jsx(\"button\",{onClick:b,className:\"px-4 py-2.5 transition-colors text-sm font-medium\""
+ },
+ {
+  "text": "Ogre",
+  "count": 1,
+  "ctx": "w.attackPower.entries.push(P(\"race\",H,`+${(H*100).toFixed(0)}%`,\"Ogre\"))}if(d===\"orc\"){const H=qs();w.armor.entries.push(P(\"race\",H,`+${(H*100).toFixed(0)}%`,\"O"
+ },
+ {
+  "text": "Root",
+  "count": 1,
+  "ctx": "rn\"Fragment\";case 5:return t;case 4:return\"Portal\";case 3:return\"Root\";case 6:return\"Text\";case 16:return Kl(t);case 8:return t===Bu?\"StrictMode\":\"Mode\";case 22"
+ },
+ {
+  "text": "Run ",
+  "count": 1,
+  "ctx": "r(--text-secondary)\",fontSize:\"10px\",marginTop:\"2px\"},children:[\"Run \",o.jsx(\"strong\",{children:\"Attune Skyglass\"}),\" in Arcane for faster gathering.\"]})]}),o.j"
+ },
+ {
+  "text": "Seek",
+  "count": 1,
+  "ctx": "tion-100 group\",onClick:j,role:\"slider\",tabIndex:0,\"aria-label\":\"Seek\",\"aria-valuemin\":0,\"aria-valuemax\":Math.round(i),\"aria-valuenow\":Math.round(r),\"aria-value"
+ },
+ {
+  "text": "Sets",
+  "count": 1,
+  "ctx": " select-none mb-0.5\",style:{color:\"var(--text-muted)\"},children:\"Sets\"}),s.map((x,I)=>e.jsx(Kt,{loadout:x,defaultIcon:Le[I%Le.length],applied:a===x.id,onApply:y"
+ },
+ {
+  "text": "Sina",
+  "count": 1,
+  "ctx": "t/Composiia/Relva Misteriosa.ogg\"},{id:\"composiia_181876\",title:\"Sina\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Sina.ogg\"},{id:\"composiia_195663\",t"
+ },
+ {
+  "text": "Skin",
+  "count": 1,
+  "ctx": "xt-left py-1.5 pr-3\",style:{color:\"var(--text-muted)\"},children:\"Skin\"}),e.jsx(\"th\",{className:\"text-left py-1.5 pr-3\",style:{color:\"var(--text-muted)\"},childre"
+ },
+ {
+  "text": "Slot",
+  "count": 1,
+  "ctx": "if(r){const l=j().find(n=>n.id===t.detailId);if(l){if(d=[{label:\"Slot\",value:w[l.slot]},...l.levelRequired?[{label:\"Level Required\",value:String(l.levelRequired"
+ },
+ {
+  "text": "Stam",
+  "count": 1,
+  "ctx": "ain:\"Res\",mastery_xp:\"Mst\",skill_speed:\"Spd\",stamina_efficiency:\"Stam\",crit_chance:\"Crit\",lifesteal:\"Life\",damage_reduction:\"Def\",attack_speed:\"Atk\"};function _"
+ },
+ {
+  "text": "Text",
+  "count": 1,
+  "ctx": "return t;case 4:return\"Portal\";case 3:return\"Root\";case 6:return\"Text\";case 16:return Kl(t);case 8:return t===Bu?\"StrictMode\":\"Mode\";case 22:return\"Offscreen\";c"
+ },
+ {
+  "text": "Time",
+  "count": 1,
+  "ctx": "ources\"}),e.jsx(\"th\",{className:\"text-right py-2 pl-2\",children:\"Time\"})]})}),e.jsx(\"tbody\",{children:Jr.filter(S=>g==null?void 0:g[S]).map(S=>{const m=g[S];ret"
+ },
+ {
+  "text": "Wave",
+  "count": 1,
+  "ctx": "orm:\"uppercase\"},children:\"Boss\"}):e.jsxs(e.Fragment,{children:[\"Wave\",\" \",e.jsx(\"span\",{style:{color:\"var(--crystal)\"},children:(c.currentWave??0)+1}),e.jsxs(\""
+ },
+ {
+  "text": "XP: ",
+  "count": 1,
+  "ctx": "&&e.jsxs(\"div\",{style:{color:\"rgba(74,222,128,0.85)\"},children:[\"XP: \",r.xpMultiplier,\"× · Mastery: \",r.masteryXpMultiplier,\"×\"]}),r.fortuneBonus>0&&e.jsxs(\"div"
+ },
+ {
+  "text": " -3ZM",
+  "count": 1,
+  "ctx": "+24}V-3H${ds-24}Z`,w3=`M${ds-18} -3L${ds-3} 15L${ds-3} 9L${ds-13} -3ZM${ds+18} -3L${ds+3} 15L${ds+3} 9L${ds+13} -3Z`,U3=`M${ds-14} 58H${ds+14}V64H${ds-14}Z`,W3="
+ },
+ {
+  "text": " (lv ",
+  "count": 1,
+  "ctx": "de mb-1\",style:{color:\"var(--text-muted)\"},children:[\"Tier \",m,\" (lv \",Ur[m],\"+)\"]}),e.jsx(\"div\",{className:\"space-y-1\",children:k.map(n=>e.jsxs(\"div\",{classNam"
+ },
+ {
+  "text": " (Lv.",
+  "count": 1,
+  "ctx": "100).toFixed(2)}%`,`Level perk · ${X} ${Y===\"speed\"?\"speed\":\"XP\"} (Lv.${z})`))}}const u=((L=e.shop.permanentUpgrades)==null?void 0:L.action_speed)??0;u>0&&t.pus"
+ },
+ {
+  "text": " (max",
+  "count": 1,
+  "ctx": ":{color:\"rgba(251,191,36,0.9)\"},children:\"+1 momentum stack\"}),\" (max\",\" \",ie.momentumMaxStacks,\")\"]}),e.jsxs(\"li\",{children:[\"• Each stack grants\",\" \",e.jsx(\"s"
+ },
+ {
+  "text": " 69ZM",
+  "count": 1,
+  "ctx": "6 35.8\",Gn=(s,t)=>`M${s-11} 69L${s+3} ${t-4}L${s+7} ${t-3}L${s-6} 69ZM${s+11} 69L${s-3} ${t-4}L${s-7} ${t-3}L${s+6} 69Z`,Si=Gn(-329,41)+Gn(-207,39),Ri=\"M-336.5 "
+ },
+ {
+  "text": " area",
+  "count": 1,
+  "ctx": "lor:\"rgba(252,165,165,0.75)\"},children:[\"Max \",te===1/0?\"∞\":te,\" area\",te!==1?\"s\":\"\",\" away\"]})]},F)})})]}),o.jsxs(\"div\",{className:\"rounded-lg p-3 space-y-1.5\""
+ },
+ {
+  "text": " away",
+  "count": 1,
+  "ctx": "0.75)\"},children:[\"Max \",te===1/0?\"∞\":te,\" area\",te!==1?\"s\":\"\",\" away\"]})]},F)})})]}),o.jsxs(\"div\",{className:\"rounded-lg p-3 space-y-1.5\",style:{background:\"va"
+ },
+ {
+  "text": " base",
+  "count": 1,
+  "ctx": "an\",{style:{color:\"var(--text-secondary)\"},children:[B(s.base),\" base\",s.bondExtra>0&&` + ${B(s.bondExtra)} bond`,s.isPrestiged&&` × ${s.prestigeAmplifier.toFix"
+ },
+ {
+  "text": " buys",
+  "count": 1,
+  "ctx": ",o.jsx(\"span\",{className:\"font-semibold\",children:e.areaName}),\" buys\",\" \",e.resourceName,\". Build a Trade Post or travel to a shop, then re-enable it.\"]})};cas"
+ },
+ {
+  "text": " each",
+  "count": 1,
+  "ctx": "(\"span\",{className:\"font-mono tabular-nums\",children:[n,\"g\"]}),\" each\"]}),t.route===\"treasury_fallback\"&&e.jsxs(\"div\",{className:\"text-[9px] italic\",style:{colo"
+ },
+ {
+  "text": " free",
+  "count": 1,
+  "ctx": "jsxs(\"span\",{style:{color:\"var(--text-secondary)\"},children:[V,\" free\"]})]}),w.category!==\"enchanted\"&&w.category!==\"gems\"&&ee>0&&V>0&&e.jsxs(e.Fragment,{childr"
+ },
+ {
+  "text": " gold",
+  "count": 1,
+  "ctx": "k Complete! ${e.emoji}`,message:`${e.taskName}\n💰 +${e.goldReward} gold${e.boostLabel}`,duration:e.duration}}},prestige_error:{toNotification:e=>e.type!==\"presti"
+ },
+ {
+  "text": " is a",
+  "count": 1,
+  "ctx": "ng\",{style:{color:\"var(--text-primary)\"},children:\"Prestige\"}),\" is a\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(167,139,250,0.9)\"},children:\"per-skill evolution\"}"
+ },
+ {
+  "text": " play",
+  "count": 1,
+  "ctx": "color:\"var(--text-secondary)\"},children:\"online and offline\"}),\" play\"]}),e.jsxs(\"p\",{children:[\"• v2.17.1: Selling-Loop bonuses (\",e.jsx(\"strong\",{style:{color"
+ },
+ {
+  "text": " plus",
+  "count": 1,
+  "ctx": "e:{color:\"rgba(74,222,128,0.9)\"},children:\"guaranteed drops\"}),\" plus\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(147,197,253,0.9)\"},children:\"random loot rolls\"}),"
+ },
+ {
+  "text": " rep)",
+  "count": 1,
+  "ctx": "\"text-xs\",style:{color:\"var(--text-muted)\"},children:[\"(\",A(N),\" rep)\"]})]}),v!==\"home\"&&x>0&&(()=>{const s=ce(x),n=s.priceModifiers,r=[];for(const[l,m]of Objec"
+ },
+ {
+  "text": " Shop",
+  "count": 1,
+  "ctx": "10\"},children:[o.jsx(ue,{icon:\"\",iconKey:\"ui:shop\",size:\"sm\"}),\" Shop\"]})]},u)})}),e!==\"home\"&&!r.hasShop&&o.jsxs(\"div\",{className:\"mt-1.5 flex items-center gap"
+ },
+ {
+  "text": " slot",
+  "count": 1,
+  "ctx": "warning\",\"Loadout Applied\",`Loadout '${a.name}' applied, but ${u} slot${u>1?\"s\":\"\"} stayed as ${u>1?\"they were\":\"it was\"}: no room in your backpack or bank.`+(c"
+ },
+ {
+  "text": " Tier",
+  "count": 1,
+  "ctx": "se tracking-widest\",style:{color:i.textColor},children:[s.tier,\" Tier\"]})]}),o.jsx(\"div\",{className:\"flex justify-center mb-4\",children:o.jsx(\"div\",{className:\""
+ },
+ {
+  "text": " wave",
+  "count": 1,
+  "ctx": "t t=F(r);return t?`${t.dungeonName} cleared: ${f(t.wavesCleared)} wave${t.wavesCleared!==1?\"s\":\"\"}, ${f(Math.round(t.xp))} XP`:r}case\"pet_found\":{const t=F(r);r"
+ },
+ {
+  "text": ", and",
+  "count": 1,
+  "ctx": "rong\",{style:{color:\"rgba(167,139,250,0.9)\"},children:\"epic\"}),\", and\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(252,211,77,0.9)\"},children:\"legendary\"}),\".\"]}),e."
+ },
+ {
+  "text": ", so ",
+  "count": 1,
+  "ctx": "&(Y?` You have already prestiged ${r==null?void 0:r.primarySkill}, so ${r==null?void 0:r.name} evolves immediately and you keep your evolution bonuses.`:` You w"
+ },
+ {
+  "text": ": The",
+  "count": 1,
+  "ctx": ":{color:\"var(--text-secondary)\"},children:\"Upkeep Reduction\"}),\": The\",\" \",e.jsx(\"em\",{children:\"Efficient Management\"}),\" Prestige Shop upgrade shaves 1 percen"
+ },
+ {
+  "text": ") in ",
+  "count": 1,
+  "ctx": " Infused!\",message:`Created ${e.gemIcon} ${e.gemName} (T${e.tier}) in ${e.location}`,duration:4e3}},area_arrived:{toNotification:e=>e.type!==\"area_arrived\"?null"
+ },
+ {
+  "text": "% spd",
+  "count": 1,
+  "ctx": ",217,208,0.9)\":\"rgba(248,113,113,0.9)\"},children:[T>0?\"+\":\"\",T,\"% spd\"]}),q!==0&&e.jsxs(\"span\",{className:\"font-mono\",style:{color:q>0?\"rgba(192,132,252,0.9)\":\""
+ },
+ {
+  "text": "<svg>",
+  "count": 1,
+  "ctx": "L=t;else{for(nr=nr||document.createElement(\"div\"),nr.innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=nr.firstChild;e.firstChild;)e.removeChild(e.firstChild)"
+ },
+ {
+  "text": "★ MAX",
+  "count": 1,
+  "ctx": "d\";case\"need-materials\":return\"need materials\";case\"max\":return\"★ MAX\";default:return e.upgrade}}function Y3(e){return{stage:Math.min(5,Math.max(1,Math.floor(e)"
+ },
+ {
+  "text": "⚪ OFF",
+  "count": 1,
+  "ctx": ":\"Disabled\"}),e.jsx(\"span\",{\"aria-hidden\":!0,children:h?\"🟢 ON\":\"⚪ OFF\"})]}),r>0&&(y?e.jsxs(\"div\",{className:\"mt-2 flex flex-col gap-1.5\",children:[e.jsxs(\"span\""
+ },
+ {
+  "text": "🍖 Eat",
+  "count": 1,
+  "ctx": "ubtle)\"}})]}),tt&&o.jsxs(o.Fragment,{children:[o.jsx(is,{label:\"🍖 Eat\",color:\"rgba(74,222,128,0.85)\",hoverBg:\"rgba(74,222,128,0.06)\",onClick:()=>{k(ee),le()}}),"
+ },
+ {
+  "text": "🛒 Buy",
+  "count": 1,
+  "ctx": "me:`panel-tabs-item${i===s?\" is-active\":\"\"}`,children:s===\"buy\"?\"🛒 Buy\":\"💰 Sell\"},s))}),i===\"buy\"&&(()=>{var n;const s=ie(V.CONSTRUCTION,w,v);if(!s.hasShop){if("
+ },
+ {
+  "text": "Alert",
+  "count": 1,
+  "ctx": "eturn`Fallen star in ${e.name}`;const s=`${t===\"siege\"?\"Siege\":\"Alert\"} in ${e.name}`;return e.star?`${s}, with a fallen star`:s}function tG({side:e}){return o."
+ },
+ {
+  "text": "All (",
+  "count": 1,
+  "ctx": "s===\"all\"?\"var(--text-primary)\":\"var(--text-muted)\"},children:[\"All (\",D.length,\")\"]}),l.map(t=>{const d=D.filter(c=>c.category===t).length;return e.jsxs(\"butto"
+ },
+ {
+  "text": "Ally ",
+  "count": 1,
+  "ctx": "nId)}: ${o(g.delta)}`);for(const x of y)x.delta!==0&&l.push(`${u}Ally ${a(x.factionId)}: ${o(x.delta)}`);for(const x of v)x.delta!==0&&l.push(`${u}Enemy ${a(x.f"
+ },
+ {
+  "text": "Area ",
+  "count": 1,
+  "ctx": ":\"toast\",severity:\"info\",title:\"Area Ownership Changed\",message:`Area ${t} is now controlled by ${s}!`,duration:5e3}}},territory_under_threat:{toNotification:e="
+ },
+ {
+  "text": "Basic",
+  "count": 1,
+  "ctx": "ame:\"py-1 pr-2\",style:{color:\"var(--text-secondary)\"},children:\"Basic\"}),e.jsx(\"td\",{className:\"py-1 pr-2\",style:{color:\"var(--text-secondary)\"},children:\"1\"}),"
+ },
+ {
+  "text": "Bleed",
+  "count": 1,
+  "ctx": "m\",\"enemy\",s)),P.push(Fo({kind:\"special\",damage:de,specialName:\"Bleed\"},s,ce)),E<=0&&(F=!0)}for(;!F&&T>=r.effectiveAttackSpeed;){T-=r.effectiveAttackSpeed;const"
+ },
+ {
+  "text": "Built",
+  "count": 1,
+  "ctx": "ntTarget.style.background=\"rgba(13,148,136,0.9)\")},children:Xe?\"Built\":\"Build\"})]})},[E,e,v,I,p,f,_,ie,j,y]),ve=O.useMemo(()=>Object.keys(Wi).filter(pe=>E.some("
+ },
+ {
+  "text": "Cache",
+  "count": 1,
+  "ctx": "n null}function kf(e){var t=e.type;switch(e.tag){case 24:return\"Cache\";case 9:return(t.displayName||\"Context\")+\".Consumer\";case 10:return(t._context.displayName"
+ },
+ {
+  "text": "Camel",
+  "count": 1,
+  "ctx": "Name:\"sr-only\"})]})}const $h={foot:\"On Foot\",horse:\"Horse\",camel:\"Camel\",carriage:\"Royal Carriage\"},ji={foot:{icon:\"🚶\",iconKey:\"ui:mount_foot\"},horse:{icon:\"🐎\","
+ },
+ {
+  "text": "Clear",
+  "count": 1,
+  "ctx": "\",MozPrintableKey:\"Unidentified\"},tc={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",3"
+ },
+ {
+  "text": "Edit ",
+  "count": 1,
+  "ctx": "le.color=\"var(--text-muted)\"},title:\"Edit loadout\",\"aria-label\":`Edit ${s.name} loadout`,children:\"✏\"}),o&&e.jsx(Dt,{loadout:s,triggerRef:i,onSelectIcon:y=>t(s."
+ },
+ {
+  "text": "Elder",
+  "count": 1,
+  "ctx": "ll,R=[Ek((t==null?void 0:t.rerollCount)??0),t!=null&&t.isElder?\"Elder\":\"\",t!=null&&t.voidEnchanted?\"Void\":\"\"].filter(Boolean).join(\" · \"),j=v?\"Regular · ready t"
+ },
+ {
+  "text": "Empty",
+  "count": 1,
+  "ctx": "Size:11,color:\"var(--text-muted)\",fontStyle:\"italic\"},children:\"Empty\"})]})}function Wt(t,n,o,l){var r;return t.prestigeRequired&&!o?\"Prestige Combat - Lv \"+t.l"
+ },
+ {
+  "text": "Ermos",
+  "count": 1,
+  "ctx": "/Composiia/Deziro Kaj Pereo.ogg\"},{id:\"composiia_177053\",title:\"Ermos\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Ermos.ogg\"},{id:\"composiia_164520\","
+ },
+ {
+  "text": "Fam. ",
+  "count": 1,
+  "ctx": "[e.jsxs(\"span\",{style:{color:\"rgba(34,211,238,0.9)\"},children:[\"Fam. \",g,\"/10\"]}),e.jsxs(\"span\",{style:{color:\"var(--text-muted)\"},children:[\"+\",g*2,\"%\"]})]}),e"
+ },
+ {
+  "text": "from ",
+  "count": 1,
+  "ctx": "Name:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[\"from \",R,\" (\",V,\"/unit)\"]})]}),o.jsxs(\"div\",{className:\"space-y-0.5\",children:[o.jsx(\"div\",{clas"
+ },
+ {
+  "text": "From ",
+  "count": 1,
+  "ctx": "\",severity:\"success\",title:`✅ Purchased: ${e.itemName}`,message:`From ${e.factionName} for ${e.cost}g.`,duration:3e3}},skill_point_earned:{toNotification:e=>e.t"
+ },
+ {
+  "text": "Geada",
+  "count": 1,
+  "ctx": "siia/Espíritos do Desespero.ogg\"},{id:\"composiia_181872\",title:\"Geada\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Geada.ogg\",unlockCondition:{type:\"a"
+ },
+ {
+  "text": "Heal ",
+  "count": 1,
+  "ctx": "\":return`${s.multiplier}x damage on proc`;case\"lifesteal\":return`Heal ${Math.round(s.percent*100)}% of damage dealt`;case\"armor_break\":return`Reduce enemy armor"
+ },
+ {
+  "text": "Horse",
+  "count": 1,
+  "ctx": "hecked),className:\"sr-only\"})]})}const $h={foot:\"On Foot\",horse:\"Horse\",camel:\"Camel\",carriage:\"Royal Carriage\"},ji={foot:{icon:\"🚶\",iconKey:\"ui:mount_foot\"},hor"
+ },
+ {
+  "text": "Jaime",
+  "count": 1,
+  "ctx": "yn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.filter(s=>s!==e):Og;return t[Math.floor(Math.random()*t.leng"
+ },
+ {
+  "text": "Kill ",
+  "count": 1,
+  "ctx": "n ${a} actions`;case\"enemy_kill_count\":if(i){const r=m(i);return`Kill ${(r==null?void 0:r.name)??i} ${a} times`}return`Kill enemies ${a} times`;case\"skill_prest"
+ },
+ {
+  "text": "Label",
+  "count": 1,
+  "ctx": ":\"Tier\"}),e.jsx(\"th\",{className:\"text-left py-1 pr-2\",children:\"Label\"}),e.jsx(\"th\",{className:\"text-left py-1 pr-2\",children:\"Lv Req\"}),e.jsx(\"th\",{className:\""
+ },
+ {
+  "text": "Limit",
+  "count": 1,
+  "ctx": "0.12em] shrink-0\",style:{color:\"rgba(122,152,196,1)\"},children:\"Limit\"}),o.jsx(\"button\",{onClick:()=>r(-1),className:\"w-6 h-6 flex items-center justify-center r"
+ },
+ {
+  "text": "Lv 25",
+  "count": 1,
+  "ctx": "\",{}),e.jsx(\"span\",{style:{color:\"var(--text-muted)\"},children:\"Lv 25\"})]}),e.jsxs(\"div\",{className:\"bg-obsidian-raised/40 rounded px-1 py-0.5\",children:[e.jsx("
+ },
+ {
+  "text": "Lv 5+",
+  "count": 1,
+  "ctx": "1(s,t,a){return Math.max(t,Math.min(a,s))}const Up={[Q.TIER_1]:\"Lv 5+\",[Q.TIER_2]:\"Lv 25+\",[Q.TIER_3]:\"Lv 50+\",[Q.TIER_4]:\"Lv 75+\",[Q.TIER_5]:\"Lv 100+\"},Wp=[Q.T"
+ },
+ {
+  "text": "Lv 50",
+  "count": 1,
+  "ctx": "\",{}),e.jsx(\"span\",{style:{color:\"var(--text-muted)\"},children:\"Lv 50\"})]}),e.jsxs(\"div\",{className:\"bg-obsidian-raised/40 rounded px-1 py-0.5\",children:[e.jsx("
+ },
+ {
+  "text": "Lv 70",
+  "count": 1,
+  "ctx": "\",{}),e.jsx(\"span\",{style:{color:\"var(--text-muted)\"},children:\"Lv 70\"})]}),e.jsxs(\"div\",{className:\"bg-obsidian-raised/40 rounded px-1 py-0.5\",children:[e.jsx("
+ },
+ {
+  "text": "Lv 90",
+  "count": 1,
+  "ctx": "\",{}),e.jsx(\"span\",{style:{color:\"var(--text-muted)\"},children:\"Lv 90\"})]})]})]})]}),e.jsxs(\"div\",{children:[e.jsxs(\"p\",{className:\"text-xs font-semibold mb-2\","
+ },
+ {
+  "text": "lv90+",
+  "count": 1,
+  "ctx": "assName:\"py-1 pr-2\",style:{color:\"var(--text-muted)\"},children:\"lv90+\"}),e.jsx(\"td\",{className:\"py-1\",style:{color:\"rgba(250,204,21,0.9)\"},children:\"5\"})]})]})]"
+ },
+ {
+  "text": "Merge",
+  "count": 1,
+  "ctx": "e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Merge\"}),\": Combine 2 gems of the same type into one fully re-rolled gem, with a 20% chance one "
+ },
+ {
+  "text": "Mixed",
+  "count": 1,
+  "ctx": " K_={speed:\"Speed\",xp:\"XP\",resources:\"Resources\",gold:\"Gold\",mixed:\"Mixed\"},z_={speed:\"⚡\",xp:\"📚\",resources:\"📦\",gold:\"💰\",mixed:\"🌀\"},Sa={actionSpeed:\"Action Speed"
+ },
+ {
+  "text": "Mount",
+  "count": 1,
+  "ctx": "t-left py-1.5 pr-2\",style:{color:\"var(--text-muted)\"},children:\"Mount\"}),e.jsx(\"th\",{className:\"text-left py-1.5 pr-2\",style:{color:\"var(--text-muted)\"},childre"
+ },
+ {
+  "text": "need ",
+  "count": 1,
+  "ctx": "52,165,165,0.95)\"},title:`Need ${re} more ${F.name}`,children:[\"need \",re,\" more\"]})]})]},F.id)})})]}),L&&M&&o.jsxs(\"div\",{className:\"rounded-lg p-3\",style:{bac"
+ },
+ {
+  "text": "Notes",
+  "count": 1,
+  "ctx": ":\"text-left py-1.5\",style:{color:\"var(--text-muted)\"},children:\"Notes\"})]})}),e.jsx(\"tbody\",{children:s.map(l=>e.jsxs(\"tr\",{className:\"border-b border-[#0a1222]"
+ },
+ {
+  "text": "Only ",
+  "count": 1,
+  "ctx": "===\"both\"?`${F.invCount} in inventory + ${F.bankCount} in bank`:`Only ${F.invCount+F.bankCount} available, need ${F.amount}`,className:\"text-xs px-1.5 py-0.5 ro"
+ },
+ {
+  "text": "Other",
+  "count": 1,
+  "ctx": "ren:\"Luxury\"}),e.jsx(\"th\",{className:\"text-left py-1\",children:\"Other\"})]})}),e.jsx(\"tbody\",{children:me.map((s,r)=>e.jsxs(\"tr\",{className:r<me.length-1?\"border"
+ },
+ {
+  "text": "Place",
+  "count": 1,
+  "ctx": "e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Place\"}),\" a building into an open slot (costs gold + resources). Each area unlocks more slots a"
+ },
+ {
+  "text": "Price",
+  "count": 1,
+  "ctx": "t-left py-1.5 pr-2\",style:{color:\"var(--text-muted)\"},children:\"Price\"}),e.jsx(\"th\",{className:\"text-left py-1.5\",style:{color:\"var(--text-muted)\"},children:\"Ex"
+ },
+ {
+  "text": "Procs",
+  "count": 1,
+  "ctx": "Primary Skill\",value:_[a.primarySkill]??a.primarySkill},{label:\"Procs\",value:String(j)},{label:\"Primary-Skill Buildings\",value:String(w.length)},{label:\"Primary"
+ },
+ {
+  "text": "Qty: ",
+  "count": 1,
+  "ctx": "&o.jsxs(\"div\",{style:{color:\"var(--text-secondary)\"},children:[\"Qty: \",it(v)]}),P&&o.jsxs(o.Fragment,{children:[o.jsxs(\"div\",{style:{color:\"var(--text-muted)\"},"
+ },
+ {
+  "text": "Rank ",
+  "count": 1,
+  "ctx": "ame:\"text-xs\",style:{color:\"rgba(167,139,250,0.95)\"},children:[\"Rank \",a,\"/\",s.maxRank,\" · stackable\"]}),o.length>0&&e.jsxs(\"div\",{className:\"mt-1\",children:[e."
+ },
+ {
+  "text": "Rates",
+  "count": 1,
+  "ctx": ":\"Familiarity\"},{id:\"status\",label:\"Status\"},{id:\"rates\",label:\"Rates\"},{id:\"chronicle\",label:\"Chronicle\"},{id:\"collection\",label:\"Collection\"},{id:\"records\",la"
+ },
+ {
+  "text": "Reach",
+  "count": 1,
+  "ctx": "e to compete.\"}}const X=T.name,le=o.jsxs(o.Fragment,{children:[\"Reach\",\" \",o.jsx(\"span\",{className:\"font-semibold\",style:{color:\"rgba(218,232,255,0.95)\"},childr"
+ },
+ {
+  "text": "Ready",
+  "count": 1,
+  "ctx": "ssName:\"text-xs\",style:{color:\"rgba(74,222,128,0.9)\"},children:\"Ready\"}):s.jsxs(\"span\",{className:\"text-xs flex items-center gap-1\",style:{color:\"var(--text-mut"
+ },
+ {
+  "text": "Req: ",
+  "count": 1,
+  "ctx": "ext-[10px] mt-0.5\",style:{color:\"var(--text-muted)\"},children:[\"Req: \",n.prerequisites.join(\", \")]})]},n.id))})]},m)})})]},t)})]})}function Qr(){return e.jsxs(\""
+ },
+ {
+  "text": "Rings",
+  "count": 1,
+  "ctx": "body:\"Body Armor\",mainHand:\"Main Hand\",offHand:\"Off Hand\",ring:\"Rings\",ring2:\"Rings (Jewelry)\",necklace:\"Necklaces\",legs:\"Legs\",gloves:\"Gloves\",boots:\"Boots\"};r"
+ },
+ {
+  "text": "Scope",
+  "count": 1,
+  "ctx": "se 22:return\"Offscreen\";case 12:return\"Profiler\";case 21:return\"Scope\";case 13:return\"Suspense\";case 19:return\"SuspenseList\";case 25:return\"TracingMarker\";case "
+ },
+ {
+  "text": "Sell ",
+  "count": 1,
+  "ctx": "{s.currentTarget.style.color=\"rgba(253,211,77,0.8)\"},children:[\"Sell \",ut,\"…\"]})]}),ht&&!o&&e.jsxs(e.Fragment,{children:[e.jsx(\"div\",{className:\"ctx-menu-divide"
+ },
+ {
+  "text": "Shift",
+  "count": 1,
+  "ctx": "dentified\"},tc={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDow"
+ },
+ {
+  "text": "Siege",
+  "count": 1,
+  "ctx": "\"star\")return`Fallen star in ${e.name}`;const s=`${t===\"siege\"?\"Siege\":\"Alert\"} in ${e.name}`;return e.star?`${s}, with a fallen star`:s}function tG({side:e}){r"
+ },
+ {
+  "text": "Skip ",
+  "count": 1,
+  "ctx": "amagePerTick} dmg a tick for ${s.ticks} ticks`;case\"stun\":return`Skip ${s.skipMobAttacks} enemy attack(s)`;case\"double_loot\":return`${Math.round(s.chance*100)}%"
+ },
+ {
+  "text": "Slots",
+  "count": 1,
+  "ctx": "t-[10px] uppercase\",style:{color:\"var(--text-muted)\"},children:\"Slots\"}),e.jsx(\"p\",{className:\"text-xs\",style:{color:\"var(--text-secondary)\"},children:\"3 max\"})"
+ },
+ {
+  "text": "Spend",
+  "count": 1,
+  "ctx": ":\"all\",label:\"All\"},{id:\"earn\",label:\"Earn\"},{id:\"spend\",label:\"Spend\"}],gr={faction_rent:\"RENT\",skill_tree:\"SKILL TREE\",mob_loot:\"COMBAT\",action_reward:\"ACTION"
+ },
+ {
+  "text": "Style",
+  "count": 1,
+  "ctx": "ance,format:\"percent\"}]}:null,y={title:\"Loadout\",items:[{label:\"Style\",value:c?\"Active\":\"—\",color:\"var(--text-primary)\"},{label:\"Weapon\",value:k,color:\"var(--st"
+ },
+ {
+  "text": "Swift",
+  "count": 1,
+  "ctx": "span\",{children:N(n)})]})},n))})}const w=[{value:\"speed\",label:\"Swift\",description:\"+3% action speed for assigned skill (+8% at Bond 5)\",borderColor:\"rgba(77,21"
+ },
+ {
+  "text": "Theme",
+  "count": 1,
+  "ctx": ":\"Pool Size\"}),e.jsx(\"th\",{className:\"text-left py-1\",children:\"Theme\"})]})}),e.jsx(\"tbody\",{children:fs.map((r,l,o)=>{const t=K[r],d=us[r]??[];return e.jsxs(\"t"
+ },
+ {
+  "text": "Then ",
+  "count": 1,
+  "ctx": "ame:\"text-xs mb-2\",style:{color:\"var(--text-muted)\"},children:[\"Then \",C(s.priceTiers[a+1]),\"g\"]}),y&&x&&e.jsxs(\"div\",{className:\"text-xs mb-2 px-2 py-1 rounded"
+ },
+ {
+  "text": "Token",
+  "count": 1,
+  "ctx": ",\"Output\"],[l.CRAFTING]:[\"Crafted Item\",\"Output\"],[l.AGILITY]:[\"Token\",\"Tokens\"],[l.ENCHANTING]:[\"Enchanted Item\",\"Enchanted Items\"],[l.EXPLORATION]:[\"Common Fi"
+ },
+ {
+  "text": "Tools",
+  "count": 1,
+  "ctx": "el:`Gear that needs ${n.label}`,value:String(u.length)},{label:\"Tools\",value:String(y)},{label:\"Skill Tree Nodes\",value:String(C)},{label:\"Max Level\",value:\"120"
+ },
+ {
+  "text": "Unit ",
+  "count": 1,
+  "ctx": "Transform:\"uppercase\",color:\"var(--text-secondary)\"},children:[\"Unit \",m+1,\" / \",B]}),e.jsxs(\"span\",{style:{fontSize:10,color:\"var(--text-muted)\"},children:[m,\""
+ },
+ {
+  "text": "Uses ",
+  "count": 1,
+  "ctx": "xt-xs mt-0.5\",style:{color:\"rgba(253,186,116,0.85)\"},children:[\"Uses \",ce,\"% less food and materials\"]}),!re&&o.jsxs(\"div\",{className:\"text-xs mt-0.5\",style:{co"
+ },
+ {
+  "text": "You: ",
+  "count": 1,
+  "ctx": "[],s=qF(e);s&&t.push(s);const n=FF(e);return n.length>0&&t.push(`You: ${n.join(\", \")}`),t}function HF(){const e=C(n=>n.gameMode);if(e===\"normal\")return null;con"
+ },
+ {
+  "text": " -19ZM",
+  "count": 1,
+  "ctx": "-34)} -10.4 ${S(-37)} -2H${S(-33.6)}Q${S(-32)} -10.4 ${S(-33.6)} -19ZM${S(-52)} -12.4H${S(-35.6)}V-8.4H${S(-52)}Z`+as(S(-54.6),-10.4,3.4,3.4),Dh=`M${S(-49)} -12"
+ },
+ {
+  "text": " -28ZM",
+  "count": 1,
+  "ctx": "34a4 5 0 0 1 8 0`,Sh=`M${_s-8} -28L${_s-3} -34.5H${_s+3}L${_s+8} -28ZM${_s-6.4} -28H${_s+6.4}L${_s+5.4} -9H${_s-5.4}ZM${_s-7.4} -9H${_s+7.4}V-6H${_s-7.4}Z`,Rh=`"
+ },
+ {
+  "text": " (max ",
+  "count": 1,
+  "ctx": "xt-xs mb-3\",style:{color:\"var(--text-secondary)\"},children:[s,\" (max \",r.toLocaleString(),\")\"]}),o.jsx(\"input\",{ref:m,type:\"number\",min:1,max:r,value:d,onChange"
+ },
+ {
+  "text": " / min",
+  "count": 1,
+  "ctx": "0.85)\"},children:[\"× \",(1+a).toFixed(2),\" gems\"]}),\" \",\"= \",_,\" / min\"]})]}):o.jsx(\"div\",{style:{color:\"rgba(248,180,128,0.85)\"},children:\"Currently 0 / min: tr"
+ },
+ {
+  "text": " avail",
+  "count": 1,
+  "ctx": "0px] ml-1\",style:{color:\"var(--text-muted)\"},children:[\"/ \",E,\" avail\"]})]})]}),o.jsx(\"div\",{className:\"flex-1 flex gap-1 flex-wrap\",children:Array.from({length"
+ },
+ {
+  "text": " Boost",
+  "count": 1,
+  "ctx": "or:\"rgba(147,197,253,0.9)\"},children:[\"+\",t.boostValue,\"% \",m,\" Boost\"]}),o.jsx(\"div\",{className:\"text-xs\",style:{color:\"var(--text-muted)\"},children:\"30 minute"
+ },
+ {
+  "text": " clear",
+  "count": 1,
+  "ctx": "(s.guaranteedAtKc)}`);const n=s.clears??0;return r.push(`${f(n)} clear${n!==1?\"s\":\"\"} so far`),r.join(\" · \")}function Xr({pets:s}){const r=s.filter(n=>n.owned)."
+ },
+ {
+  "text": " event",
+  "count": 1,
+  "ctx": "-center\",style:{color:\"var(--text-muted)\"},children:[c.length,\" event\",c.length!==1?\"s\":\"\"]})]}),e.jsx(\"div\",{className:\"flex-1 overflow-y-auto\",children:c.leng"
+ },
+ {
+  "text": " first",
+  "count": 1,
+  "ctx": ")\"},children:[\"🔒 Level \",v,\" Required · Prestige \",zs(e.skill),\" first\"]});const A=a>=b,k=A?\"rgba(74,222,128,0.85)\":\"rgba(251,191,36,0.95)\",S=A?\"✓\":\"🔒\",I=b-a,T="
+ },
+ {
+  "text": " for +",
+  "count": 1,
+  "ctx": "tle:`💰 Sale to ${e.factionName}`,message:`Sold ${e.resourceName} for +${e.goldGained}g${t}`,duration:3e3}}},gem_operation_success:{toNotification:e=>e.type!==\"g"
+ },
+ {
+  "text": " found",
+  "count": 1,
+  "ctx": "le:{color:\"var(--text-secondary)\"},children:[r,\" / \",s.length,\" found\"]})]}),e.jsx(\"p\",{className:\"text-xs mb-2\",style:{color:\"var(--text-muted)\"},children:\"Pet"
+ },
+ {
+  "text": " into:",
+  "count": 1,
+  "ctx": "children:[\"Reach Bond \",a,\" to bleed +\",U(.005),\" \",o?M[o]:\"\",\" into:\"]}),e.jsx(X,{downstreams:n,accent:u,dim:!0})]});const g=r===\"maxed\";return e.jsxs(\"div\",{c"
+ },
+ {
+  "text": " items",
+  "count": 1,
+  "ctx": "text-xs\",style:{color:\"var(--text-muted)\"},children:[x.length,\" items\"]}),e.jsx(\"div\",{className:\"grid grid-cols-1 sm:grid-cols-2 gap-1.5\",children:x.map(r=>e.j"
+ },
+ {
+  "text": " need ",
+  "count": 1,
+  "ctx": "V.icon,iconKey:V.iconKey,size:\"sm\"})})(),F.source===\"missing\"&&` need ${F.missing} more`]})]})]})},F.id)})}),x>0&&o.jsxs(\"div\",{className:\"pt-2 space-y-0.5\",sty"
+ },
+ {
+  "text": " nodes",
+  "count": 1,
+  "ctx": "]\",style:{color:\"var(--text-muted)\"},children:[d.nodes.length,\" nodes\"]}),e.jsx(\"span\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:c?\"▲\""
+ },
+ {
+  "text": " owned",
+  "count": 1,
+  "ctx": "0?\"rgba(74,222,128,0.9)\":\"rgba(248,113,113,0.9)\"},children:[s,\" owned\"]})]}),o.jsx(\"p\",{className:\"text-[10px] mt-0.5\",style:{color:\"var(--text-muted)\"},childre"
+ },
+ {
+  "text": " rep (",
+  "count": 1,
+  "ctx": "`Open unless your rep with the issuer is below ${e}`:`Needs ${r} rep (${e}+) with the issuer`}const fe={easy:{background:\"rgba(74,222,128,0.05)\",borderColor:\"rg"
+ },
+ {
+  "text": " skull",
+  "count": 1,
+  "ctx": "jsx(\"span\",{style:{fontSize:9,letterSpacing:0},title:`${t.skulls} skull${t.skulls>1?\"s\":\"\"}`,children:\"💀\".repeat(t.skulls)})]})}const k_={background:\"#0f1a28\",b"
+ },
+ {
+  "text": " slots",
+  "count": 1,
+  "ctx": "e:\"text-xs\",style:{color:\"var(--text-muted)\"},children:[\"+\",t,\" slots\"]})]}),s.actionSpeedBonus>0&&e.jsxs(\"div\",{className:\"rounded p-2\",style:a,children:[e.jsx"
+ },
+ {
+  "text": " sound",
+  "count": 1,
+  "ctx": "style:{color:\"var(--text-muted)\"},children:[s.creators.length,\" sound\",s.creators.length!==1?\"s\":\"\",\" used:\"]}),r.jsx(\"div\",{className:\"grid grid-cols-1 sm:grid"
+ },
+ {
+  "text": " spent",
+  "count": 1,
+  "ctx": ")]}),e.jsx(\"span\",{style:{color:\"var(--text-muted)\"},children:\" spent\"})]})]}),e.jsxs(\"div\",{className:\"ml-auto text-[10px] font-display uppercase tracking-[0.1"
+ },
+ {
+  "text": " took ",
+  "count": 1,
+  "ctx": "e(t.newOwner)||\"unknown\",i=re(t.oldOwner)||\"unknown\";return`${c} took ${a} from ${i}`}case\"territory_under_threat\":{const t=F(r);if(!t)return r;const l=X(t.area"
+ },
+ {
+  "text": " total",
+  "count": 1,
+  "ctx": "e:{fontSize:10,color:\"var(--text-muted)\"},children:[fe.length,\" total\"]})]}),e.jsxs(\"div\",{style:{fontSize:10,color:\"var(--text-muted)\",marginBottom:10,lineHeig"
+ },
+ {
+  "text": " used:",
+  "count": 1,
+  "ctx": "dren:[s.creators.length,\" sound\",s.creators.length!==1?\"s\":\"\",\" used:\"]}),r.jsx(\"div\",{className:\"grid grid-cols-1 sm:grid-cols-2 gap-2\",children:s.creators.map"
+ },
+ {
+  "text": " XP → ",
+  "count": 1,
+  "ctx": ".skill_tree))} Gold/action`;case\"cross_skill_xp\":return`+${n(t)} XP → ${c(l)}`;case\"combat_damage_reduction\":return`+${n(t)} Damage Reduction`;case\"combat_lifes"
+ },
+ {
+  "text": " Your ",
+  "count": 1,
+  "ctx": "g])==null?void 0:F.baseItemId)??g]:void 0,p=i!=null&&i.toolFor?` Your ${i.name} is a tool, not a weapon.`:\"\",d=!Ue(g,M.COMBAT,f,h),w=be(M.COMBAT)??\"required too"
+ },
+ {
+  "text": ", got ",
+  "count": 1,
+  "ctx": "(t!==e)throw new Error(`ALL_ACTIONS size mismatch: expected ${e}, got ${t}. Cross-skill action ID collision detected.`)}function ft(e){return as[e]}function Cr("
+ },
+ {
+  "text": ". In a",
+  "count": 1,
+  "ctx": ":{color:\"var(--text-secondary)\"},children:\"cooldown period\"}),\". In a\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(251,146,60,0.9)\"},children:\"dungeon\"}),\", reaching"
+ },
+ {
+  "text": "· you ",
+  "count": 1,
+  "ctx": "\"&&o.jsxs(\"span\",{style:{color:\"var(--text-muted)\"},children:[\"· you \",t]})]}):I===\"compact\"?o.jsxs(\"span\",{className:\"text-[10px] leading-none flex items-cente"
+ },
+ {
+  "text": "(need ",
+  "count": 1,
+  "ctx": "leString(),\"g\",u<S&&o.jsxs(\"span\",{className:\"ml-1\",children:[\"(need \",(S-u).toLocaleString(),\"g more)\"]})]}),I&&o.jsxs(\"div\",{className:\"text-[10px]\",style:{co"
+ },
+ {
+  "text": "← Gems",
+  "count": 1,
+  "ctx": "a=>{a.currentTarget.style.color=\"var(--text-muted)\"},children:\"← Gems\"}),(()=>{const a=Object.values(be).find(x=>x.id===m);return a?e.jsx(is,{gem:a}):null})()]}"
+ },
+ {
+  "text": "← Shop",
+  "count": 1,
+  "ctx": "d=>{d.currentTarget.style.color=\"var(--text-muted)\"},children:\"← Shop\"}),e.jsxs(\"div\",{className:\"flex items-center gap-2\",children:[e.jsx(X,{icon:l.icon,iconKe"
+ },
+ {
+  "text": "→ View",
+  "count": 1,
+  "ctx": "-auto text-xs\",style:{color:\"rgba(147,197,253,0.9)\"},children:\"→ View\"})]},n):null})})})]}),e.jsx(M,{label:\"Reputation Tiers\"}),e.jsx(\"div\",{className:\"grid gri"
+ },
+ {
+  "text": "+10 BP",
+  "count": 1,
+  "ctx": "e.jsx(\"strong\",{style:{color:\"rgba(74,222,128,0.9)\"},children:\"+10 BP\"}),\" \",\"per cast, online or offline, the steady way to refill\"]}),e.jsx(\"li\",{children:\"• "
+ },
+ {
+  "text": "+Speed",
+  "count": 1,
+  "ctx": "GainBonus,count:s.resources,perSkill:!0},{cat:\"Actions\",bonus:\"+Speed\",rateVal:F.action.actionSpeedBonus,count:s.actions,perSkill:!0},{cat:\"Equipment\",bonus:\"+R"
+ },
+ {
+  "text": "</svg>",
+  "count": 1,
+  "ctx": "ateElement(\"div\"),nr.innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=nr.firstChild;e.firstChild;)e.removeChild(e.firstChild);for(;t.firstChild;)e.appendChil"
+ },
+ {
+  "text": "● Live",
+  "count": 1,
+  "ctx": "textTransform:\"uppercase\",color:\"var(--text-muted)\"},children:\"● Live\"})]}),e.jsx(ve,{side:\"enemy\",name:t.name,sub:t.sub??`Lv ${t.level} · ${t.damage} DMG`,atkS"
+ },
+ {
+  "text": "🏪 Shop",
+  "count": 1,
+  "ctx": "egory]++}),r},[p]);return e.jsxs(_,{isOpen:!0,onClose:s,title:\"🏪 Shop\",maxWidth:\"7xl\",titleRight:e.jsxs(\"div\",{className:\"flex items-center gap-2 bg-obsidian-ra"
+ },
+ {
+  "text": "💎 Earn",
+  "count": 1,
+  "ctx": "08,0.9)\"},children:\"level 120\"}),\".\"]}),e.jsxs(\"p\",{children:[\"💎 Earn\",\" \",e.jsx(\"span\",{className:\"font-semibold\",style:{color:\"rgba(77,217,208,0.9)\"},children"
+ },
+ {
+  "text": "💰 Sell",
+  "count": 1,
+  "ctx": "tabs-item${i===s?\" is-active\":\"\"}`,children:s===\"buy\"?\"🛒 Buy\":\"💰 Sell\"},s))}),i===\"buy\"&&(()=>{var n;const s=ie(V.CONSTRUCTION,w,v);if(!s.hasShop){if(v===\"home\""
+ },
+ {
+  "text": "a tool",
+  "count": 1,
+  "ctx": "}return e.toolMissing?{kind:\"tool\",label:`Needs ${e.toolName??\"a tool\"}`,title:`Requires ${e.toolName??\"required tool\"} equipped. ${e.toolSource}`}:null}const H"
+ },
+ {
+  "text": "About ",
+  "count": 1,
+  "ctx": "ocaleCompare(l.name))}function Ur(s){if(s.kind===\"skill\")return`About ${f(s.hoursPerPet)} h of actions at base speed`;const r=[];s.oneIn!==void 0&&r.push(`1 in "
+ },
+ {
+  "text": "Accept",
+  "count": 1,
+  "ctx": "rentTarget.style.background=\"rgba(59,130,246,0.12)\"},children:\"Accept\"}),c&&!I&&r&&s.jsx(\"button\",{onClick:r,className:\"px-3 py-1.5 rounded-lg text-xs font-medi"
+ },
+ {
+  "text": "Alerts",
+  "count": 1,
+  "ctx": "r:u?\"rgba(252,165,165,0.8)\":\"rgba(253,230,138,0.8)\"},children:\"Alerts\"}),o.jsx(\"span\",{className:\"text-[9px] font-bold px-1.5 py-0.5 rounded-full\",style:u?{back"
+ },
+ {
+  "text": "Attack",
+  "count": 1,
+  "ctx": "2)}%`,d=T=>T.toFixed(2),w=c&&i?{title:\"Offense\",items:[{label:\"Attack\",value:d(c.attackPower??0),color:\"var(--crystal)\",breakdown:i.attackPower,format:\"number\"}"
+ }
+]

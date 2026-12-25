@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "Composiia",
+  "count": 52,
+  "ctx": "y.com/service/license-summary/\",musicArtists:[{displayName:\"Composiia\",realName:\"Tell Costa\",profileUrl:\"https://pixabay.com/users/composiia-38203768/\",youtubeU"
+ },
+ {
+  "text": "Guilherme Bernardes",
+  "count": 11,
+  "ctx": "cloud.com/composiia\",trackCount:49},{displayName:\"Guilherme Bernardes\",realName:\"Guilherme Bernardes William\",profileUrl:\"https://pixabay.com/users/guilhermeber"
+ },
+ {
+  "text": " PP",
+  "count": 9,
+  "ctx": "3,0.9)\"},children:[S.type===\"earn\"?\"+\":\"-\",f(Math.abs(S.amount)),\" PP\"]})]},S.id))})]}),v.length===0&&e.jsx(\"p\",{className:\"text-xs\",style:{color:\"var(--text-mu"
+ },
+ {
+  "text": "CC BY 4.0",
+  "count": 7,
+  "ctx": "org\",creators:[{username:\"BBoz87\",soundId:\"816447\",license:\"CC BY 4.0\",soundName:\"Spike Strike\",profileUrl:\"https://freesound.org/people/BBoz87/\",soundUrl:\"http"
+ },
+ {
+  "text": "xMidYMax meet",
+  "count": 5,
+  "ctx": "ement__figure\",viewBox:\"0 0 64 60\",preserveAspectRatio:\"xMidYMax meet\",\"aria-hidden\":\"true\",focusable:\"false\",children:j},y),M=m===\"built\"&&e.upgrade===\"ready\"?"
+ },
+ {
+  "text": "audio/aac;",
+  "count": 4,
+  "ctx": "Type(\"audio/wav\")).replace(/^no$/,\"\"),aac:!!t.canPlayType(\"audio/aac;\").replace(/^no$/,\"\"),caf:!!t.canPlayType(\"audio/x-caf;\").replace(/^no$/,\"\"),m4a:!!(t.canPl"
+ },
+ {
+  "text": "Context",
+  "count": 4,
+  "ctx": "e==\"object\")switch(e.$$typeof){case bi:return(e.displayName||\"Context\")+\".Consumer\";case qi:return(e._context.displayName||\"Context\")+\".Provider\";case Hu:var t="
+ },
+ {
+  "text": "(prefers-reduced-motion: reduce)",
+  "count": 3,
+  "ctx": ".i,msLeft:wf(i.endTime,a)}}const Ax=\"(prefers-reduced-motion: reduce)\";function W6(){return typeof window>\"u\"||typeof window.matchMedia!=\"function\"?!1:window.ma"
+ },
+ {
+  "text": "Capture",
+  "count": 3,
+  "ctx": "arnings.\"}var Ji=new Set,Tn={};function zt(e,t){Gt(e,t),Gt(e+\"Capture\",t)}function Gt(e,t){for(Tn[e]=t,e=0;e<t.length;e++)Ji.add(t[e])}var $e=!(typeof window>\"u"
+ },
+ {
+  "text": "Creation seam: the offline sim never infuses a gem.",
+  "count": 3,
+  "ctx": "_bonus_attribute:\"Creation seam: the offline sim never infuses a gem.\",gem_tier_upgrade:\"Creation seam: the offline sim never infuses a gem.\",void_infusion:\"Cre"
+ },
+ {
+  "text": "Creation seam: the offline sim never rolls an enchanted item.",
+  "count": 3,
+  "ctx": "operty:\"Creation seam: the offline sim never rolls an enchanted item.\",enchant_tier_upgrade:\"Creation seam: the offline sim never rolls an enchanted item.\",arca"
+ },
+ {
+  "text": "inventory[\"",
+  "count": 3,
+  "ctx": "(const[i,c]of Object.entries(a))typeof c!=\"number\"?t.push(`inventory[\"${i}\"] is not a number`):Number.isFinite(c)?c<0&&t.push(`inventory[\"${i}\"] is negative (${"
+ },
+ {
+  "text": "Module",
+  "count": 3,
+  "ctx": "sable:Yi,isTabbable:uo,tabbable:bx},Symbol.toStringTag,{value:\"Module\"}));/*!\n* focus-trap 8.2.2\n* @license MIT, https://github.com/focus-trap/focus-trap/blob/m"
+ },
+ {
+  "text": "repeat(",
+  "count": 3,
+  "ctx": "ildren:o.jsx(\"div\",{style:{display:\"grid\",gridTemplateColumns:`repeat(${p}, 1fr)`,gap:4},children:N.map(L=>o.jsx(EF,{entry:L,onContextMenu:e},L.instanceId))})})"
+ },
+ {
+  "text": "Suspense",
+  "count": 3,
+  "ctx": "turn hn(e.type);case 16:return hn(\"Lazy\");case 13:return hn(\"Suspense\");case 19:return hn(\"SuspenseList\");case 0:case 2:case 15:return e=wl(e.type,!1),e;case 11"
+ },
+ {
+  "text": "Task ",
+  "count": 3,
+  "ctx": "asks.weeklyTasks,d=c.find(k=>k.taskId===r);if(!d){console.error(`Task ${r} not found`);return}if(d.claimed){console.warn(`Task ${r} already claimed`);return}if("
+ },
+ {
+  "text": " SP",
+  "count": 2,
+  "ctx": ",style:{color:\"var(--text-secondary)\"},children:[\"Cost: \",s.cost,\" SP\"]}),e.jsxs(\"div\",{className:\"text-xs\",style:{color:\"var(--text-secondary)\"},children:[\"Req"
+ },
+ {
+  "text": "(min-width: ",
+  "count": 2,
+  "ctx": ".useState(!1);O.useEffect(()=>{const d=window.matchMedia(`(min-width: ${ZD}px)`),u=window.matchMedia(`(min-width: ${JD}px)`),m=p=>{p.matches&&t(!1)},g=p=>{p.mat"
+ },
+ {
+  "text": "A high-quality woodcutting tool forged from steel",
+  "count": 2,
+  "ctx": "atchet\",description:\"A high-quality woodcutting tool forged from steel\",icon:\"🪓\",slot:\"mainHand\",levelRequired:45,toolFor:l.WOODCUTTING,setId:\"steel_set\",bonuse"
+ },
+ {
+  "text": "A near-indestructible helmet forged from stormforge",
+  "count": 2,
+  "ctx": "lmet\",description:\"A near-indestructible helmet forged from stormforge\",icon:\"🪖\",slot:\"helmet\",levelRequired:87,setId:\"stormforge_set\",combatStats:{evasion:14,a"
+ },
+ {
+  "text": "A near-indestructible pickaxe that shatters any rock",
+  "count": 2,
+  "ctx": "xe\",description:\"A near-indestructible pickaxe that shatters any rock\",icon:\"⛏️\",slot:\"mainHand\",levelRequired:87,toolFor:l.MINING,bonuses:[{type:\"skill_speed\","
+ },
+ {
+  "text": "A professional-grade skillet for masterful cooking",
+  "count": 2,
+  "ctx": "illet\",description:\"A professional-grade skillet for masterful cooking\",icon:\"🍳\",slot:\"mainHand\",levelRequired:42,toolFor:l.COOKING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "A radiant necklace suspending a polished gem on gold wire",
+  "count": 2,
+  "ctx": "description:\"A radiant necklace suspending a polished gem on gold wire\",icon:\"📿\",slot:\"necklace\",levelRequired:45,skillRequired:l.JEWELRY,combatStats:{evasion:6"
+ },
+ {
+  "text": "A razor-sharp steel blade for expert whittling",
+  "count": 2,
+  "ctx": "ing Knife\",description:\"A razor-sharp steel blade for expert whittling\",icon:\"🔪\",slot:\"mainHand\",levelRequired:42,toolFor:l.FLETCHING,bonuses:[{type:\"skill_spee"
+ },
+ {
+  "text": "A razor-sharp steel dagger for swift and deadly attacks",
+  "count": 2,
+  "ctx": "\",description:\"A razor-sharp steel dagger for swift and deadly attacks\",icon:\"🗡️\",slot:\"mainHand\",levelRequired:30,skillRequired:l.COMBAT,toolFor:l.COMBAT,comba"
+ },
+ {
+  "text": "A shield of living ice powered by a golem core",
+  "count": 2,
+  "ctx": "rost Ward\",description:\"A shield of living ice powered by a golem core\",icon:\"🧊\",slot:\"offHand\",levelRequired:80,skillRequired:l.CRAFTING,combatStats:{evasion:1"
+ },
+ {
+  "text": "A skillet heated by dragonfire - the fastest cooking tool there is",
+  "count": 2,
+  "ctx": "on:\"A skillet heated by dragonfire - the fastest cooking tool there is\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,toolFor:l.COOKING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "A slender wand imbued with arcane energy for mid-tier mages",
+  "count": 2,
+  "ctx": "scription:\"A slender wand imbued with arcane energy for mid-tier mages\",icon:\"🪄\",slot:\"mainHand\",levelRequired:25,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "A starsilver-tipped staff brimming with arcane potential",
+  "count": 2,
+  "ctx": ",description:\"A starsilver-tipped staff brimming with arcane potential\",icon:\"🪄\",slot:\"mainHand\",levelRequired:45,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "A stormforge-banded staff that crackles with captured storm",
+  "count": 2,
+  "ctx": "scription:\"A stormforge-banded staff that crackles with captured storm\",icon:\"🪄\",slot:\"mainHand\",levelRequired:85,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "A stormforge-core staff suffused with pure arcane energy",
+  "count": 2,
+  "ctx": ",description:\"A stormforge-core staff suffused with pure arcane energy\",icon:\"🪄\",slot:\"mainHand\",levelRequired:70,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "A towering ice-covered giant on the mountain peaks",
+  "count": 2,
+  "ctx": "Giant\",description:\"A towering ice-covered giant on the mountain peaks\",icon:\"🧊\",levelRequired:58,areaRequired:\"mountain\",baseInterval:8775,baseSkillXp:155,base"
+ },
+ {
+  "text": "A well-equipped hut for the local woodcutter. Improves Woodcutting efficiency.",
+  "count": 2,
+  "ctx": "quipped hut for the local woodcutter. Improves Woodcutting efficiency.\",icon:\"🪵\",areaId:\"home\",skill:l.WOODCUTTING,benefitType:\"xp_bonus\",baseValue:.03}),Ts({id"
+ },
+ {
+  "text": "A well-tempered iron blade for more effective combat",
+  "count": 2,
+  "ctx": "rd\",description:\"A well-tempered iron blade for more effective combat\",icon:\"⚔️\",slot:\"mainHand\",levelRequired:15,skillRequired:l.COMBAT,toolFor:l.COMBAT,combat"
+ },
+ {
+  "text": "Aldric",
+  "count": 2,
+  "ctx": "ros\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.filter(s=>s!==e):Og;return t[Math.floor(Math.random("
+ },
+ {
+  "text": "An ultra-fine needle for intricate leatherwork",
+  "count": 2,
+  "ctx": "ng Needle\",description:\"An ultra-fine needle for intricate leatherwork\",icon:\"🪡\",slot:\"mainHand\",levelRequired:42,toolFor:l.CRAFTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "audio/ogg; codecs=\"vorbis\"",
+  "count": 2,
+  "ctx": "').replace(/^no$/,\"\"),ogg:!!t.canPlayType('audio/ogg; codecs=\"vorbis\"').replace(/^no$/,\"\"),oga:!!t.canPlayType('audio/ogg; codecs=\"vorbis\"').replace(/^no$/,\"\"),"
+ },
+ {
+  "text": "audio/webm; codecs=\"vorbis\"",
+  "count": 2,
+  "ctx": "ace(/^no$/,\"\"),weba:!!(!m&&t.canPlayType('audio/webm; codecs=\"vorbis\"').replace(/^no$/,\"\")),webm:!!(!m&&t.canPlayType('audio/webm; codecs=\"vorbis\"').replace(/^n"
+ },
+ {
+  "text": "Brin",
+  "count": 2,
+  "ctx": "able\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.filter(s=>s!==e):Og;return t[Math.floor(Mat"
+ },
+ {
+  "text": "Cael",
+  "count": 2,
+  "ctx": "ria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.filter(s=>s!==e):Og;return t["
+ },
+ {
+  "text": "Caldus",
+  "count": 2,
+  "ctx": "ant1Paused:!1,assistant2Paused:!1},Og=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"B"
+ },
+ {
+  "text": "CC BY 3.0",
+  "count": 2,
+  "ctx": "{username:\"shinephoenixstormcrow\",soundId:\"337049\",license:\"CC BY 3.0\",soundName:\"Level Up\",profileUrl:\"https://freesound.org/people/shinephoenixstormcrow/\",sou"
+ },
+ {
+  "text": "Dwyn",
+  "count": 2,
+  "ctx": "\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const "
+ },
+ {
+  "text": "Elara",
+  "count": 2,
+  "ctx": "n\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.f"
+ },
+ {
+  "text": "Iron-studded grips for superior obstacle handling",
+  "count": 2,
+  "ctx": " Grips\",description:\"Iron-studded grips for superior obstacle handling\",icon:\"🧤\",slot:\"gloves\",levelRequired:25,toolFor:l.AGILITY,bonuses:[{type:\"skill_speed\",v"
+ },
+ {
+  "text": "Iron-threaded gloves that channel stronger magical currents",
+  "count": 2,
+  "ctx": "scription:\"Iron-threaded gloves that channel stronger magical currents\",icon:\"🧤\",slot:\"gloves\",levelRequired:25,toolFor:l.ENCHANTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "Karos",
+  "count": 2,
+  "ctx": "=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e)"
+ },
+ {
+  "text": "Lyria",
+  "count": 2,
+  "ctx": "assistant2Paused:!1},Og=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\","
+ },
+ {
+  "text": "Mira",
+  "count": 2,
+  "ctx": "!0,assistant1Paused:!1,assistant2Paused:!1},Og=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\","
+ },
+ {
+  "text": "Moz",
+  "count": 2,
+  "ctx": "Miterlimit:!0,strokeOpacity:!0,strokeWidth:!0},Ef=[\"Webkit\",\"ms\",\"Moz\",\"O\"];Object.keys(kn).forEach(function(e){Ef.forEach(function(t){t=t+e.charAt(0).toUpperCa"
+ },
+ {
+  "text": "Near-indestructible boots for the most perilous expeditions",
+  "count": 2,
+  "ctx": "scription:\"Near-indestructible boots for the most perilous expeditions\",icon:\"🥾\",slot:\"boots\",levelRequired:87,toolFor:l.EXPLORATION,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "noopener,noreferrer",
+  "count": 2,
+  "ctx": "ow.open(\"https://discord.gg/svHrA7UrsC\",\"_blank\",\"noopener,noreferrer\"),className:\"w-full h-11 flex items-center justify-center rounded text-[var(--text-seconda"
+ },
+ {
+  "text": "Nyx",
+  "count": 2,
+  "ctx": "ex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.filter(s=>s!==e):Og;re"
+ },
+ {
+  "text": "Oryn",
+  "count": 2,
+  "ctx": "nt2Paused:!1},Og=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\""
+ },
+ {
+  "text": "Profiler",
+  "count": 2,
+  "ctx": "se Mt:return\"Fragment\";case Rt:return\"Portal\";case $l:return\"Profiler\";case Bu:return\"StrictMode\";case Wl:return\"Suspense\";case Ql:return\"SuspenseList\"}if(typeo"
+ },
+ {
+  "text": "Rook",
+  "count": 2,
+  "ctx": "a\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.filter(s"
+ },
+ {
+  "text": "Sable",
+  "count": 2,
+  "ctx": "d:!1},Og=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];functi"
+ },
+ {
+  "text": "Solen",
+  "count": 2,
+  "ctx": "us\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.filter(s=>s!==e)"
+ },
+ {
+  "text": "Steel-reinforced grips for the most demanding courses",
+  "count": 2,
+  "ctx": "ps\",description:\"Steel-reinforced grips for the most demanding courses\",icon:\"🧤\",slot:\"gloves\",levelRequired:42,toolFor:l.AGILITY,bonuses:[{type:\"skill_speed\",v"
+ },
+ {
+  "text": "Steel-woven gloves with embedded arcane conduits",
+  "count": 2,
+  "ctx": " Gloves\",description:\"Steel-woven gloves with embedded arcane conduits\",icon:\"🧤\",slot:\"gloves\",levelRequired:42,toolFor:l.ENCHANTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "The apex rogue weapon: a wyrmscale-edged blade that executes with lethal precision",
+  "count": 2,
+  "ctx": "ue weapon: a wyrmscale-edged blade that executes with lethal precision\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,skillRequired:l.COMBAT,toolFor:l.COMBAT,combat"
+ },
+ {
+  "text": "The ultimate longbow infused with sky-touched aurora wood",
+  "count": 2,
+  "ctx": "escription:\"The ultimate longbow infused with sky-touched aurora wood\",icon:\"✨\",slot:\"mainHand\",levelRequired:85,skillRequired:l.FLETCHING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "Theron",
+  "count": 2,
+  "ctx": "Active:!0,assistant1Paused:!1,assistant2Paused:!1},Og=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\","
+ },
+ {
+  "text": "Tova",
+  "count": 2,
+  "ctx": "ryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\"Aldric\",\"Jaime\"];function da(e){const t=e?Og.filter(s=>s!==e):Og;return t[Math.fl"
+ },
+ {
+  "text": "Vex",
+  "count": 2,
+  "ctx": "used:!1,assistant2Paused:!1},Og=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Solen\",\"Nyx\",\"Cael\",\"Tova\",\"Brin\",\""
+ },
+ {
+  "text": "Webkit",
+  "count": 2,
+  "ctx": "t:!0,strokeMiterlimit:!0,strokeOpacity:!0,strokeWidth:!0},Ef=[\"Webkit\",\"ms\",\"Moz\",\"O\"];Object.keys(kn).forEach(function(e){Ef.forEach(function(t){t=t+e.charAt(0"
+ },
+ {
+  "text": "Zara",
+  "count": 2,
+  "ctx": "ssistant2Active:!0,assistant1Paused:!1,assistant2Paused:!1},Og=[\"Zara\",\"Theron\",\"Mira\",\"Caldus\",\"Vex\",\"Lyria\",\"Oryn\",\"Sable\",\"Karos\",\"Dwyn\",\"Elara\",\"Rook\",\"Sole"
+ },
+ {
+  "text": "  Armor: 80 / (80 + 100) = 44.4% reduction",
+  "count": 1,
+  "ctx": "d:\"}),e.jsx(\"p\",{children:\"  Armor: 80 / (80 + 100) = 44.4% reduction\"}),e.jsxs(\"p\",{children:[\"  Damage: 100 × (1 - 0.444) =\",\" \",e.jsx(\"span\",{style:{color:\"r"
+ },
+ {
+  "text": "  Damage: 100 × (1 - 0.444) =",
+  "count": 1,
+  "ctx": ".4% reduction\"}),e.jsxs(\"p\",{children:[\"  Damage: 100 × (1 - 0.444) =\",\" \",e.jsx(\"span\",{style:{color:\"rgba(248,113,113,0.9)\"},children:\"56 damage\"})]})]})]}),e"
+ },
+ {
+  "text": " (Combat gem attribute): that chance, per kill, Exploration action or dungeon clear, of one extra drop-table pick. Never an extra tertiary roll.",
+  "count": 1,
+  "ctx": "on clear, of one extra drop-table pick. Never an extra tertiary roll.\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:u,children:\"Magpie\"}),\" (Accessory s"
+ },
+ {
+  "text": " (Shift+S)",
+  "count": 1,
+  "ctx": "ings\",e.jsx(\"span\",{className:\"hidden md:inline\",children:\" (Shift+S)\"}),\".\"]})]}),e.jsxs(\"div\",{className:\"sticky -bottom-2 z-10 flex gap-3 bg-obsidian-raised "
+ },
+ {
+  "text": " (Weapon slot enchantment): removes that share of the nothing on the Gem Table and the Rare Drop Table. It never touches a mob's own table.",
+  "count": 1,
+  "ctx": "em Table and the Rare Drop Table. It never touches a mob's own table.\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:u,children:\"Plunder\"}),\" (Combat gem"
+ },
+ {
+  "text": " + floor(your Combat level ×",
+  "count": 1,
+  "ctx": "ary)\"},children:[ie.basePresencePerKill,\" + floor(your Combat level ×\",\" \",ie.presenceLevelScaling,\")\"]}),\" \",\"presence from the target\"]}),e.jsxs(\"li\",{childre"
+ },
+ {
+  "text": " at the Enchanting Table to an enchanted item that already has a Star Scroll: the item gains one more property and one random void effect below. A Reset Scroll clears it. The effect is active while the item is equipped. Each void effect type stacks across multiple equipped items.",
+  "count": 1,
+  "ctx": "equipped. Each void effect type stacks across multiple equipped items.\"]}),e.jsx(\"div\",{className:\"space-y-1.5\",children:[{name:\"Void Echo\",icon:\"🌀\",desc:\"+5% c"
+ },
+ {
+  "text": " is active: when equipped, applying a loadout leaves its empty slots as-is instead of unequipping them, and suppresses the \"items not found\" warning, handy for hybrid builds that always keep some gear on.",
+  "count": 1,
+  "ctx": "ound\" warning, handy for hybrid builds that always keep some gear on.']}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"rgba(167,139,250,0.9)\"},chil"
+ },
+ {
+  "text": " is chosen at total level 50 on Choose your path (Insano: at creation, and locked while you stay on Insano). It feeds race bonuses into the bonus pipeline: for example, Elves strengthen enchantment bonuses, Aliens strengthen gem bonuses and Ogres gain a chance to double resources. The",
+  "count": 1,
+  "ctx": "rengthen gem bonuses and Ogres gain a chance to double resources. The\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(167,139,250,0.9)\"},children:\"Racial Potency\"}),\" a"
+ },
+ {
+  "text": " lets you craft rings and necklaces, and infuses raw gem materials into usable gems. Jewelry rings and necklaces are worn in the ",
+  "count": 1,
+  "ctx": "erials into usable gems. Jewelry rings and necklaces are worn in the \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"ring2\"}),\" \",\"and \",e.jsx"
+ },
+ {
+  "text": " of every 128 drop-table picks. Half of those find a gem material.",
+  "count": 1,
+  "ctx": "t,\" of every 128 drop-table picks. Half of those find a gem material.\"]}),e.jsxs(\"li\",{children:[\"• Mobs from level \",r.minLevel,\" can land on the\",\" \",e.jsx(\"s"
+ },
+ {
+  "text": " of items you can buy from them. Both unlock progressively with reputation.",
+  "count": 1,
+  "ctx": "ems you can buy from them. Both unlock progressively with reputation.\"]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{classNa"
+ },
+ {
+  "text": " pc)",
+  "count": 1,
+  "ctx": "(\"span\",{className:\"font-medium\",children:[\"(\",y.piecesRequired,\" pc)\"]}),e.jsx(\"span\",{children:x?\"✓\":\"○\"}),e.jsx(\"span\",{children:ne(y.bonus)})]},v)})})]},g)}"
+ },
+ {
+  "text": " save a full equipment configuration (one item per slot) under a name and icon you choose. Apply a saved loadout to swap every slot at once, useful for switching between gathering, processing, and combat builds without re-equipping piece by piece.",
+  "count": 1,
+  "ctx": "g, processing, and combat builds without re-equipping piece by piece.\"]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{classNa"
+ },
+ {
+  "text": " slots for their own bonuses; the gems you infuse here go into your three character gem slots, not into the jewelry.",
+  "count": 1,
+  "ctx": "se here go into your three character gem slots, not into the jewelry.\"]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-xs font-semibold mb-2\",style:{color"
+ },
+ {
+  "text": " with class procs, faction tier bonuses, and gem / enchant bonuses: pick a race whose channel matches your build's scaling identity.",
+  "count": 1,
+  "ctx": "ses: pick a race whose channel matches your build's scaling identity.\"]})]})}function or(){return e.jsxs(\"div\",{className:\"space-y-3\",children:[e.jsxs(\"p\",{clas"
+ },
+ {
+  "text": " with that item. Each familiarity level grants",
+  "count": 1,
+  "ctx": "ldren:\"familiarity\"}),\" with that item. Each familiarity level grants\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(74,222,128,0.9)\"},children:\"+2%\"}),\" bonus, up to "
+ },
+ {
+  "text": "__reactContainer$",
+  "count": 1,
+  "ctx": "(2),Ie=\"__reactFiber$\"+ln,Vn=\"__reactProps$\"+ln,We=\"__reactContainer$\"+ln,pu=\"__reactEvents$\"+ln,Ic=\"__reactListeners$\"+ln,Fc=\"__reactHandles$\"+ln;function gt(e"
+ },
+ {
+  "text": "__reactEvents$",
+  "count": 1,
+  "ctx": "ln,Vn=\"__reactProps$\"+ln,We=\"__reactContainer$\"+ln,pu=\"__reactEvents$\"+ln,Ic=\"__reactListeners$\"+ln,Fc=\"__reactHandles$\"+ln;function gt(e){var t=e[Ie];if(t)retu"
+ },
+ {
+  "text": "__reactFiber$",
+  "count": 1,
+  "ctx": "urn null}var ln=Math.random().toString(36).slice(2),Ie=\"__reactFiber$\"+ln,Vn=\"__reactProps$\"+ln,We=\"__reactContainer$\"+ln,pu=\"__reactEvents$\"+ln,Ic=\"__reactList"
+ },
+ {
+  "text": "__reactHandles$",
+  "count": 1,
+  "ctx": ",pu=\"__reactEvents$\"+ln,Ic=\"__reactListeners$\"+ln,Fc=\"__reactHandles$\"+ln;function gt(e){var t=e[Ie];if(t)return t;for(var n=e.parentNode;n;){if(t=n[We]||n[Ie])"
+ },
+ {
+  "text": "__reactListeners$",
+  "count": 1,
+  "ctx": "e=\"__reactContainer$\"+ln,pu=\"__reactEvents$\"+ln,Ic=\"__reactListeners$\"+ln,Fc=\"__reactHandles$\"+ln;function gt(e){var t=e[Ie];if(t)return t;for(var n=e.parentNod"
+ },
+ {
+  "text": "__reactProps$",
+  "count": 1,
+  "ctx": "andom().toString(36).slice(2),Ie=\"__reactFiber$\"+ln,Vn=\"__reactProps$\"+ln,We=\"__reactContainer$\"+ln,pu=\"__reactEvents$\"+ln,Ic=\"__reactListeners$\"+ln,Fc=\"__react"
+ },
+ {
+  "text": "_onDisableAutoSell",
+  "count": 1,
+  "ctx": "cted\",new Map);De(this,\"_pendingGold\",[]);De(this,\"_onDisableAutoSell\");this._snapshot=t,this._onDisableAutoSell=s??null}addResource(t,s){this._pendingResources"
+ },
+ {
+  "text": "- up to 210 PP per skill - which you spend on permanent bonuses.",
+  "count": 1,
+  "ctx": "\" \",\"- up to 210 PP per skill - which you spend on permanent bonuses.\"]})]}),e.jsxs(\"div\",{className:\"space-y-2\",children:[e.jsxs(\"div\",{children:[e.jsx(\"h4\",{c"
+ },
+ {
+  "text": "-25% class respec cost per purchase. Stacks up to -75% total.",
+  "count": 1,
+  "ctx": "ription:\"-25% class respec cost per purchase. Stacks up to -75% total.\",icon:\"🔄\",category:gt.UNLOCKS,cost:{prestigePoints:30},reward:{featureId:\"classRespecDisc"
+ },
+ {
+  "text": "-slot grid (",
+  "count": 1,
+  "ctx": "ndary)\"},children:\"Inventory\"}),\" is a personal\",\" \",oe,\"-slot grid (\",ne,\"×\",oe/ne,\") for quick access. The \",e.jsx(\"strong\",{style:{color:\"var(--text-secondar"
+ },
+ {
+  "text": ", from the Character panel or the Gem Stash. Individual items do NOT carry sockets",
+  "count": 1,
+  "ctx": "aracter panel or the Gem Stash. Individual items do NOT carry sockets\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": ", shown on each mob. Matching a mob's weakness speeds up kills; using a style it resists slows them down. There is no style-versus-style triangle.",
+  "count": 1,
+  "ctx": " it resists slows them down. There is no style-versus-style triangle.\"]}),e.jsxs(\"div\",{className:\"grid grid-cols-3 gap-1 text-[10px] mb-1\",children:[e.jsxs(\"di"
+ },
+ {
+  "text": ": a socketed gem's attribute bonuses apply while it stays in a slot. One gem of each type at a time",
+  "count": 1,
+  "ctx": "onuses apply while it stays in a slot. One gem of each type at a time\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": ": Break a gem down rather than selling it. Auto-salvage rules in the Gem Stash can do it for you as gems drop.",
+  "count": 1,
+  "ctx": ". Auto-salvage rules in the Gem Stash can do it for you as gems drop.\"]})]})]}),e.jsx(\"p\",{className:\"text-[10px] mb-1\",style:{color:\"var(--text-muted)\"},childr"
+ },
+ {
+  "text": ": Combine 2 gems of the same type into one fully re-rolled gem, with a 20% chance one attribute comes out a tier higher. It costs gold (500 at T1, rising to 32,000 at T4) and trades two gems for one roll, not for a guaranteed upgrade. Because the result is rolled from scratch, a bonus fourth attribute does NOT survive a merge.",
+  "count": 1,
+  "ctx": "lled from scratch, a bonus fourth attribute does NOT survive a merge.\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": ": Each gem type carries synergy effects aimed at particular skills. Act in a targeted skill and that gem rolls its own proc chance. No full set required, though more socketed gems means more chances. At most ONE synergy fires per action, whichever gem rolls it first, so a second socketed gem raises the odds of a proc rather than stacking two.",
+  "count": 1,
+  "ctx": "cond socketed gem raises the odds of a proc rather than stacking two.\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": ": Equip gems into your three character gem slots to activate their attribute bonuses.",
+  "count": 1,
+  "ctx": "o your three character gem slots to activate their attribute bonuses.\"]}),e.jsxs(\"p\",{children:[e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\""
+ },
+ {
+  "text": ": First travel to a new area unlocks an area-themed track",
+  "count": 1,
+  "ctx": " visits\"}),\": First travel to a new area unlocks an area-themed track\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": ": free. The gem returns to your stash intact. Reversible in every case except one: if an old save has two gems of the SAME type socketed, pulling one out is one-way, because the one-per-type rule blocks putting it back",
+  "count": 1,
+  "ctx": " out is one-way, because the one-per-type rule blocks putting it back\"]}),e.jsxs(\"li\",{children:[\"•\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},c"
+ },
+ {
+  "text": ": Hit level 99 in a skill and its gem drops, once per climb to 99. Prestige does NOT reopen it: prestige raises that skill's cap to 120 without resetting it, so the 98→99 step never comes round again. Before 99, Jewelry infusion is the only source. Mastery raises your gem SHARD rate, never the gem rate.",
+  "count": 1,
+  "ctx": " only source. Mastery raises your gem SHARD rate, never the gem rate.\"]}),e.jsxs(\"p\",{children:[e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\""
+ },
+ {
+  "text": ": Manually pausing an assistant stops upkeep AND blocks auto-reactivation. Paused assistants stay off until you resume them",
+  "count": 1,
+  "ctx": "s auto-reactivation. Paused assistants stay off until you resume them\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": ": Mastery XP applies to the gem's source skill",
+  "count": 1,
+  "ctx": ")\"},children:\"Gems\"}),\": Mastery XP applies to the gem's source skill\"]}),e.jsxs(\"li\",{children:[\"• All passives\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(74,222,"
+ },
+ {
+  "text": ": Mining, Fishing and Combat also have their own chance at a Gem Shard, Pearl Fragment or Gem Dust, apart from any table. Rates are under Jewelry & Gems.",
+  "count": 1,
+  "ctx": "nt or Gem Dust, apart from any table. Rates are under Jewelry & Gems.\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:u,children:\"Processing skills\"}),\" h"
+ },
+ {
+  "text": ": Reduces incoming damage from mobs. Percentage-based reduction.",
+  "count": 1,
+  "ctx": "\"}),\": Reduces incoming damage from mobs. Percentage-based reduction.\"]}),e.jsxs(\"p\",{children:[e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\""
+ },
+ {
+  "text": ": Removes all properties from an enchanted item, resetting reroll count to 0. Gold cost escalates per item:",
+  "count": 1,
+  "ctx": "nted item, resetting reroll count to 0. Gold cost escalates per item:\",\" \",e.jsx(\"span\",{className:\"font-mono\",style:{color:\"rgba(250,204,21,0.9)\"},children:\"10"
+ },
+ {
+  "text": ": Salvage unwanted gems from the Gem Stash, or set auto-salvage rules to clear them as they drop. Lock a gem to protect it from merge, reroll, sell and salvage.",
+  "count": 1,
+  "ctx": "y drop. Lock a gem to protect it from merge, reroll, sell and salvage.\"]})]})]})]})}),e.jsx(i,{label:\"Shop\",icon:\"🛒\",open:t.has(\"shop\")||T.has(\"shop\"),onToggle:"
+ },
+ {
+  "text": ": Spend gold to re-roll a gem's random attributes. The fixed attribute and the gem type are kept; each re-rolled attribute draws a fresh tier, with a 10% chance of a bump.",
+  "count": 1,
+  "ctx": " re-rolled attribute draws a fresh tier, with a 10% chance of a bump.\"]}),e.jsxs(\"p\",{children:[e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\""
+ },
+ {
+  "text": ": Spend gold to re-roll the random attributes, keeping the fixed one. Each re-roll draws fresh tiers, so a reroll can go down as well as up. Cost escalates per gem.",
+  "count": 1,
+  "ctx": "tiers, so a reroll can go down as well as up. Cost escalates per gem.\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": ": switching to different equipment starts at level 0 for the new piece. These bonuses stack multiplicatively with the item's base bonuses.",
+  "count": 1,
+  "ctx": "e. These bonuses stack multiplicatively with the item's base bonuses.\"]})]})]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-[10px] font-semibold uppercas"
+ },
+ {
+  "text": ": the enchantment property of that name multiplies the attribute values of every gem in those three slots",
+  "count": 1,
+  "ctx": "ame multiplies the attribute values of every gem in those three slots\"]})]})})]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-xs font-semibold mb-2\",styl"
+ },
+ {
+  "text": ": You have three gem slots on your character, not on individual items. Socket a gem from the Character panel or the Gem Stash; its attribute bonuses apply while it stays socketed.",
+  "count": 1,
+  "ctx": "r the Gem Stash; its attribute bonuses apply while it stays socketed.\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": ": you stop benefiting until BP is replenished and you re-activate",
+  "count": 1,
+  "ctx": "}),\": you stop benefiting until BP is replenished and you re-activate\"]}),e.jsxs(\"li\",{children:[\"• The \",e.jsx(\"strong\",{style:{color:\"rgba(167,139,250,0.9)\"},"
+ },
+ {
+  "text": ":scope > [data-slot=\"",
+  "count": 1,
+  "ctx": "0:b.parentElement)==null?void 0:k.querySelector(`:scope > [data-slot=\"${d}\"]`);A&&A.contains(x)||r()};return document.addEventListener(\"keydown\",_),document.add"
+ },
+ {
+  "text": "?id=",
+  "count": 1,
+  "ctx": "fig\",Cm);const s=e.createElement(\"script\");s.async=!0,s.src=`${Vk}?id=${Cm}`,e.head.appendChild(s)}function Nm(e,t=window){t[GH]=e}const Rm=new Set;let zk=null;"
+ },
+ {
+  "text": ". Applying void scrolls to equipment grants powerful cross-skill effects.",
+  "count": 1,
+  "ctx": "plying void scrolls to equipment grants powerful cross-skill effects.\"]}),e.jsx(\"div\",{className:\"overflow-x-auto\",children:e.jsxs(\"table\",{className:\"w-full te"
+ },
+ {
+  "text": ". The Chain Reward window is per-area and ticks down: watch the area header pill or the action-card chip.",
+  "count": 1,
+  "ctx": "a and ticks down: watch the area header pill or the action-card chip.\"]})]}),e.jsx(\"p\",{className:\"text-[10px] italic mt-1.5\",style:{color:\"var(--text-muted)\"},"
+ },
+ {
+  "text": ".current is not finite (",
+  "count": 1,
+  "ctx": ".push(`${a}.current is negative`):t.push(`${a}.current is not finite (${i.current})`),Number.isFinite(i.max)?i.max<=0&&t.push(`${a}.max is not positive`):t.push"
+ },
+ {
+  "text": ".json,.sav",
+  "count": 1,
+  "ctx": " t=document.createElement(\"input\");t.type=\"file\",t.accept=\".json,.sav\",t.onchange=g=>{var R;const d=(R=g.target.files)==null?void 0:R[0];if(!d)return;if(d.size>"
+ },
+ {
+  "text": ".level is below 1 (",
+  "count": 1,
+  "ctx": "\"&&(Number.isFinite(d.level)?d.level<1?t.push(`${i}.level is below 1 (${d.level})`):d.level>200&&s.push(`${i}.level is unusually high (${d.level})`):t.push(`${i"
+ },
+ {
+  "text": ".level is not finite (",
+  "count": 1,
+  "ctx": "el is unusually high (${d.level})`):t.push(`${i}.level is not finite (${d.level})`)),typeof d.xp==\"number\"&&(Number.isFinite(d.xp)?d.xp<0&&t.push(`${i}.xp is ne"
+ },
+ {
+  "text": ".level is unusually high (",
+  "count": 1,
+  "ctx": "w 1 (${d.level})`):d.level>200&&s.push(`${i}.level is unusually high (${d.level})`):t.push(`${i}.level is not finite (${d.level})`)),typeof d.xp==\"number\"&&(Num"
+ },
+ {
+  "text": ".max is not finite (",
+  "count": 1,
+  "ctx": "0&&t.push(`${a}.max is not positive`):t.push(`${a}.max is not finite (${i.max})`))}return{valid:t.length===0,errors:t,warnings:s}}function HM(e,t){if(!Number.is"
+ },
+ {
+  "text": ".xp is negative (",
+  "count": 1,
+  "ctx": "\"number\"&&(Number.isFinite(d.xp)?d.xp<0&&t.push(`${i}.xp is negative (${d.xp})`):t.push(`${i}.xp is not finite (${d.xp})`))}}}if(n.inventory&&typeof n.inventory"
+ },
+ {
+  "text": ".xp is not finite (",
+  "count": 1,
+  "ctx": ".push(`${i}.xp is negative (${d.xp})`):t.push(`${i}.xp is not finite (${d.xp})`))}}}if(n.inventory&&typeof n.inventory==\"object\"){const a=n.inventory;for(const["
+ },
+ {
+  "text": "\" means per type, not global. With many gem types, a high keep count may prevent most merges.",
+  "count": 1,
+  "ctx": "lobal. With many gem types, a high keep count may prevent most merges.']})]}),o.jsxs(Fi,{title:\"Auto-Lock (Pinned Attributes)\",icon:\"📌\",collapsible:!0,defaultOp"
+ },
+ {
+  "text": "\"] is negative (",
+  "count": 1,
+  "ctx": "mber`):Number.isFinite(c)?c<0&&t.push(`inventory[\"${i}\"] is negative (${c})`):t.push(`inventory[\"${i}\"] is not finite (${c})`)}if(n.currency&&typeof n.currency="
+ },
+ {
+  "text": "\"] is not finite (",
+  "count": 1,
+  "ctx": "\"${i}\"] is negative (${c})`):t.push(`inventory[\"${i}\"] is not finite (${c})`)}if(n.currency&&typeof n.currency==\"object\"){const a=n.currency;typeof a.gold==\"num"
+ },
+ {
+  "text": "\"About Gems\" section in the Gem modal is now collapsed by default — click to expand.",
+  "count": 1,
+  "ctx": "ction in the Gem modal is now collapsed by default — click to expand.',\"Gem modal inner scroll removed; the outer modal scroll now handles overflow correctly.\"]"
+ },
+ {
+  "text": "\"Back to Equipment\" button in the Gem modal when navigating from the Equipment panel.",
+  "count": 1,
+  "ctx": "nt\" button in the Gem modal when navigating from the Equipment panel.']},{type:\"changed\",title:\"Changed\",items:['Topbar area button now shows the current area n"
+ },
+ {
+  "text": "“Dá licença que sou parente da vítima”",
+  "count": 1,
+  "ctx": "a(200,170,135,0.8)\"},children:\"“Dá licença que sou parente da vítima”\"})]}),r.jsx(\"div\",{className:\"rounded-lg p-4\",style:{background:\"rgba(88,28,135,0.15)\",bor"
+ },
+ {
+  "text": "\"Next Purchase Bonus\" on Timeless Efficiency prestige shop item now shows the correct flat bonus value per purchase instead of an inflated number.",
+  "count": 1,
+  "ctx": " correct flat bonus value per purchase instead of an inflated number.',\"Statistics, Achievements, and Completion Log tabs no longer show double scrollbars — eac"
+ },
+ {
+  "text": ") and adds one more property. One Star Scroll per item; a Reset Scroll clears it.",
+  "count": 1,
+  "ctx": "ne more property. One Star Scroll per item; a Reset Scroll clears it.\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": ") when new discoveries are made since you last viewed. Dots on individual items dismiss when you hover over them.",
+  "count": 1,
+  "ctx": "st viewed. Dots on individual items dismiss when you hover over them.\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": "). If you meant to render a collection of children, use an array instead.",
+  "count": 1,
+  "ctx": "f you meant to render a collection of children, use an array instead.\");return o}function bn(e,t,n){if(e==null)return e;var r=[],l=0;return hr(e,r,\"\",\"\",functio"
+ },
+ {
+  "text": "[contenteditable]:not([contenteditable=\"false\"]):not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "teditable]:not([contenteditable=\"false\"]):not([inert]):not([inert] *)',\"details>summary:first-of-type:not([inert]):not([inert] *)\",\"details:not([inert]):not([in"
+ },
+ {
+  "text": "[inert]",
+  "count": 1,
+  "ctx": "===\"true\",i=a||s&&t&&(typeof t.closest==\"function\"?t.closest(\"[inert]\"):El(t.parentNode));return i},ZL=function(t){var s,n=t==null||(s=t.getAttribute)===null||s"
+ },
+ {
+  "text": "[rel=\"stylesheet\"]",
+  "count": 1,
+  "ctx": "Cg)return;Cg[u]=!0;const m=u.endsWith(\".css\"),g=m?'[rel=\"stylesheet\"]':\"\";if(!!n)for(let _=i.length-1;_>=0;_--){const y=i[_];if(y.href===u&&(!m||y.rel===\"styles"
+ },
+ {
+  "text": "[role=\"dialog\"]",
+  "count": 1,
+  "ctx": "OutsideClick:!0,fallbackFocus:c?\"[data-modal-close]\":'[role=\"dialog\"]'},children:o.jsx(\"div\",{className:\"fixed inset-0 bg-black bg-opacity-90 backdrop-blur-sm f"
+ },
+ {
+  "text": "[tabindex]:not(slot):not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "t]):not([inert] *)\",\"[tabindex]:not(slot):not([inert]):not([inert] *)\",\"audio[controls]:not([inert]):not([inert] *)\",\"video[controls]:not([inert]):not([inert] *"
+ },
+ {
+  "text": "][type=\"radio\"]",
+  "count": 1,
+  "ctx": ".querySelectorAll(\"input[name=\"+JSON.stringify(\"\"+t)+'][type=\"radio\"]'),t=0;t<n.length;t++){var r=n[t];if(r!==e&&r.form===e.form){var l=nl(r);if(!l)throw Error("
+ },
+ {
+  "text": "{issuer} Bounty: {enemy_name}",
+  "count": 1,
+  "ctx": "MITHING},{id:\"bounty_hunt\",namePattern:\"{issuer} Bounty: {enemy_name}\",descriptionPattern:\"Hunt down {amount} {enemy_name} for {issuer}.\",objectiveSlots:[{type:"
+ },
+ {
+  "text": "{issuer} Expedition",
+  "count": 1,
+  "ctx": "suerType:\"faction\"},{id:\"expedition\",namePattern:\"{issuer} Expedition\",descriptionPattern:\"Travel to a remote location and complete tasks for {issuer}.\",objecti"
+ },
+ {
+  "text": "{issuer} Forge Contract",
+  "count": 1,
+  "ctx": "pe:\"guild\"},{id:\"forge_contract\",namePattern:\"{issuer} Forge Contract\",descriptionPattern:\"Craft equipment and deliver materials for {issuer}.\",objectiveSlots:["
+ },
+ {
+  "text": "{issuer} Grand Commission",
+  "count": 1,
+  "ctx": "ction\"},{id:\"grand_commission\",namePattern:\"{issuer} Grand Commission\",descriptionPattern:\"Fulfill a large order of materials and crafted goods for {issuer}.\",o"
+ },
+ {
+  "text": "{issuer} Supply Run: {resource}",
+  "count": 1,
+  "ctx": "nst jp=[{id:\"supply_run\",namePattern:\"{issuer} Supply Run: {resource}\",descriptionPattern:\"Deliver {amount} {resource} to {issuer}.\",objectiveSlots:[{type:\"deli"
+ },
+ {
+  "text": "{issuer} Training Drill: {skill}",
+  "count": 1,
+  "ctx": "\"},{id:\"training_drill\",namePattern:\"{issuer} Training Drill: {skill}\",descriptionPattern:\"Reach a higher level of {skill} proficiency for {issuer}.\",objectiveS"
+ },
+ {
+  "text": "{issuer} Training: {skill}",
+  "count": 1,
+  "ctx": "either\"},{id:\"skill_training\",namePattern:\"{issuer} Training: {skill}\",descriptionPattern:\"Complete {amount} {skill} actions for {issuer}.\",objectiveSlots:[{typ"
+ },
+ {
+  "text": "{issuer} War Effort",
+  "count": 1,
+  "ctx": "ssuerType:\"either\"},{id:\"war_effort\",namePattern:\"{issuer} War Effort\",descriptionPattern:\"Support the war effort with combat prowess and material supplies.\",ob"
+ },
+ {
+  "text": "&args[]=",
+  "count": 1,
+  "ctx": "or-decoder.html?invariant=\"+e,n=1;n<arguments.length;n++)t+=\"&args[]=\"+encodeURIComponent(arguments[n]);return\"Minified React error #\"+e+\"; visit \"+t+\" for the "
+ },
+ {
+  "text": "• A guarantee gives your first copy only. After that the item drops at its normal rate.",
+  "count": 1,
+  "ctx": "s your first copy only. After that the item drops at its normal rate.\"})]}),e.jsx(\"div\",{className:\"overflow-x-auto mt-2\",children:e.jsxs(\"table\",{className:\"w-"
+ },
+ {
+  "text": "• A kill or action that drops a guaranteed item, new gear, a Rare Drop Table hit or a pet pops up a ",
+  "count": 1,
+  "ctx": " guaranteed item, new gear, a Rare Drop Table hit or a pet pops up a \",e.jsx(\"strong\",{style:u,children:\"drop notice\"}),\", even in Quiet Mode. Settings can turn"
+ },
+ {
+  "text": "• A pet is not an item: it never takes a backpack slot and can't be sold. Finding one you already have just adds to its count.",
+  "count": 1,
+  "ctx": "d can't be sold. Finding one you already have just adds to its count.\"}),e.jsx(\"li\",{children:\"• The Loot tab, under Character, Collection, lists every pet: the"
+ },
+ {
+  "text": "• Each available slot expires over time: let them lapse, or pay gold to refresh a slot to a new procedural roll",
+  "count": 1,
+  "ctx": "et them lapse, or pay gold to refresh a slot to a new procedural roll\"})]})]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{cl"
+ },
+ {
+  "text": "• Minimum 1 of each food item required regardless of reductions",
+  "count": 1,
+  "ctx": "dren:\"• Minimum 1 of each food item required regardless of reductions\"}),e.jsx(\"li\",{children:\"• Home is always free to travel to\"})]})]}),e.jsx(\"p\",{className:"
+ },
+ {
+  "text": "• The first copy of a drop-table or tertiary drop you've never found goes to your backpack, or to your bank if the backpack is full. It is never auto-sold. Gem materials are not covered.",
+  "count": 1,
+  "ctx": "ckpack is full. It is never auto-sold. Gem materials are not covered.\"}),e.jsx(\"li\",{children:\"• Later copies of gear follow your Auto-Sell setting. A copy you "
+ },
+ {
+  "text": "+% sell price when selling in the same area where you recently completed a processing action (5-minute window). Stacks additively with the Vendor Insight gem. Accessory slot.",
+  "count": 1,
+  "ctx": "ndow). Stacks additively with the Vendor Insight gem. Accessory slot.\"},{id:\"vendor_insight\",displayName:\"Vendor Insight\",source:\"gem\",slot:\"gem\",panelDescripti"
+ },
+ {
+  "text": "+1.5% action speed per equipped void-enchanted item. Stacks across all void items. Rewards investing in void enchanting across your gear.",
+  "count": 1,
+  "ctx": "all void items. Rewards investing in void enchanting across your gear.\",color:\"rgba(74,222,128,0.9)\"},{name:\"Void Resonance Boost\",icon:\"💫\",desc:\"Doubles the Vo"
+ },
+ {
+  "text": "+3% of mastery XP gained paid out as bonus gold per equipped item (mastery XP is not reduced)",
+  "count": 1,
+  "ctx": " paid out as bonus gold per equipped item (mastery XP is not reduced)\",color:\"rgba(248,113,113,0.9)\"},{name:\"Void Amplify\",desc:\"+1% action speed, XP and resour"
+ },
+ {
+  "text": "+5% chance per equipped item to echo bonus XP to a random other skill",
+  "count": 1,
+  "ctx": "+5% chance per equipped item to echo bonus XP to a random other skill\",color:\"rgba(167,139,250,1)\"},{name:\"Void Siphon\",desc:\"+3% of mastery XP gained paid out "
+ },
+ {
+  "text": "</svg>",
+  "count": 1,
+  "ctx": "ateElement(\"div\"),nr.innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=nr.firstChild;e.firstChild;)e.removeChild(e.firstChild);for(;t.firstChild;)e.appendChil"
+ },
+ {
+  "text": "<script></script>",
+  "count": 1,
+  "ctx": "===\"script\"?(e=o.createElement(\"div\"),e.innerHTML=\"<script><\\/script>\",e=e.removeChild(e.firstChild)):typeof r.is==\"string\"?e=o.createElement(n,{is:r.is}):(e=o."
+ },
+ {
+  "text": "<svg>",
+  "count": 1,
+  "ctx": "L=t;else{for(nr=nr||document.createElement(\"div\"),nr.innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=nr.firstChild;e.firstChild;)e.removeChild(e.firstChild)"
+ },
+ {
+  "text": "🔒 Item locking — lock any enchanted item in your Inventory to prevent accidental discard.",
+  "count": 1,
+  "ctx": "k any enchanted item in your Inventory to prevent accidental discard.\",\"Bank → Enchanted tab: all unequipped enchanted items in the Bank are manageable (equip, "
+ },
+ {
+  "text": "10% chance to double the output of Jewelry crafting (not gem infusions)",
+  "count": 1,
+  "ctx": "% chance to double the output of Jewelry crafting (not gem infusions)\",icon:\"✨\",skill:l.JEWELRY,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"jew_polis"
+ },
+ {
+  "text": "2 new gem attributes: Blessing Efficiency, Dungeon Loot Bonus.",
+  "count": 1,
+  "ctx": "nus.\",\"2 new gem attributes: Blessing Efficiency, Dungeon Loot Bonus.\",\"6 dungeons: Goblin Hideout, Spider's Lair, Dragon's Peak, Shadow Crypt, Void Rift, Primo"
+ },
+ {
+  "text": "2 new gem attributes: Companion Empathy (skill-specific bond XP rate) and Companion Resonance (global companion stat bonus).",
+  "count": 1,
+  "ctx": " bond XP rate) and Companion Resonance (global companion stat bonus).\",\"7 new Diamond-tier prestige achievements: The Awakened (first prestige), Ascension Begin"
+ },
+ {
+  "text": "2× multiplier per equipped resonance boost item",
+  "count": 1,
+  "ctx": "esonance Boost\",desc:\"2× multiplier per equipped resonance boost item\",color:\"rgba(147,197,253,0.9)\"}];return e.jsxs(\"div\",{className:\"space-y-3\",children:[e.js"
+ },
+ {
+  "text": "3 dedicated gem slots (separate from equipment).",
+  "count": 1,
+  "ctx": "rogressive rarity.\",\"3 dedicated gem slots (separate from equipment).\",\"Gems persist through prestige for long-term progression.\"]},{type:\"added\",title:\"Added\","
+ },
+ {
+  "text": "3 new gem attributes: Void Potency, Gem Socket Power, Shard Magnetism.",
+  "count": 1,
+  "ctx": " new gem attributes: Void Potency, Gem Socket Power, Shard Magnetism.\",\"Gems are now inventory items — appear in backpack alongside resources and enchanted item"
+ },
+ {
+  "text": "4-tier attribute system: T1 Common (50%), T2 Uncommon (30%), T3 Rare (15%), T4 Legendary (5%).",
+  "count": 1,
+  "ctx": "T1 Common (50%), T2 Uncommon (30%), T3 Rare (15%), T4 Legendary (5%).\",\"12 attribute types: action speed, XP gain, resource gain, mastery XP, gold on action, do"
+ },
+ {
+  "text": "8 new achievements: 6 gem-focused (Gem Hoarder, Master Merger, Reroll Addict, Perfect Gem, Triple Threat, Gem Merchant) and 2 cross-skill (Self-Sufficient, Grand Artisan).",
+  "count": 1,
+  "ctx": "at, Gem Merchant) and 2 cross-skill (Self-Sufficient, Grand Artisan).\"]},{type:\"added\",title:\"Added\",items:[\"Save compression — prevents hitting the browser sto"
+ },
+ {
+  "text": "8 new equipment items: rings (second ring slot) and necklaces with gem sockets.",
+  "count": 1,
+  "ctx": "pment items: rings (second ring slot) and necklaces with gem sockets.\",\"Gem shard drops from Mining (~5%), Fishing (~4%), and Combat actions.\",\"2 new Smithing a"
+ },
+ {
+  "text": "9 new resources: gem shards, pearl fragments, gem dust, gold wire, silver settings, and processed gem materials.",
+  "count": 1,
+  "ctx": "s, gem dust, gold wire, silver settings, and processed gem materials.\",\"8 new equipment items: rings (second ring slot) and necklaces with gem sockets.\",\"Gem sh"
+ },
+ {
+  "text": "A 60s wall-clock buff cannot be granted against a window that already ended.",
+  "count": 1,
+  "ctx": "all-clock buff cannot be granted against a window that already ended.\",bonus_potion:\"PENDING online too (PENDING_CLASS_PROCS): there is no potion resource to gr"
+ },
+ {
+  "text": "A Calma da Taverna",
+  "count": 1,
+  "ctx": "}}return t}const Pt=[{id:\"composiia_171836\",title:\"A Calma da Taverna\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Calma da Taverna.ogg\",unlockCondi"
+ },
+ {
+  "text": "A Caverna de Cristal",
+  "count": 1,
+  "ctx": "t\",areaId:\"home\"}},{id:\"composiia_177055\",title:\"A Caverna de Cristal\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Caverna de Cristal.ogg\",unlockCon"
+ },
+ {
+  "text": "A crossbow built from primordial bark and void-tempered metal.",
+  "count": 1,
+  "ctx": "iption:\"A crossbow built from primordial bark and void-tempered metal.\",icon:\"🏹\",category:\"equipment\"},astral_ring:{id:\"astral_ring\",name:\"Astral Ring\",descript"
+ },
+ {
+  "text": "A deep-mountain fish with a bioluminescent lure",
+  "count": 1,
+  "ctx": "glerfish\",description:\"A deep-mountain fish with a bioluminescent lure\",icon:\"🎣\",category:\"fish\"},raw_sea_turtle:{id:\"raw_sea_turtle\",name:\"Raw Sea Turtle\",desc"
+ },
+ {
+  "text": "A dense old-growth tree whose wood faintly glows in the dark",
+  "count": 1,
+  "ctx": "ription:\"A dense old-growth tree whose wood faintly glows in the dark\",skill:l.WOODCUTTING,levelRequired:70,areaRequired:\"mountain\",baseInterval:9450,baseSkillX"
+ },
+ {
+  "text": "A Deusa dos Torneios de Jakvar",
+  "count": 1,
+  "ctx": "verns\"}},{id:\"composiia_170517\",title:\"A Deusa dos Torneios de Jakvar\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Deusa dos Torneios de Jakvar.ogg\""
+ },
+ {
+  "text": "A Druidesa",
+  "count": 1,
+  "ctx": "dos Torneios de Jakvar.ogg\"},{id:\"composiia_171837\",title:\"A Druidesa\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Druidesa.ogg\",unlockCondition:{ty"
+ },
+ {
+  "text": "A Feira",
+  "count": 1,
+  "ctx": ",skill:\"woodcutting\",level:25}},{id:\"composiia_181877\",title:\"A Feira\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Feira.ogg\",unlockCondition:{type:"
+ },
+ {
+  "text": "A Filha do Menestrel",
+  "count": 1,
+  "ctx": "afting\",level:50}},{id:\"composiia_181881\",title:\"A Filha do Menestrel\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Filha do Menestrel.ogg\"},{id:\"com"
+ },
+ {
+  "text": "A fletched trade good from mountain redwood - it cannot be equipped",
+  "count": 1,
+  "ctx": "n:\"A fletched trade good from mountain redwood - it cannot be equipped\",icon:\"🔶\",category:\"ranged\"},elder_longbow:{id:\"elder_longbow\",name:\"Starwood Longbow\",de"
+ },
+ {
+  "text": "A Fúria do Rei Bárbaro",
+  "count": 1,
+  "ctx": " Menestrel.ogg\"},{id:\"composiia_171838\",title:\"A Fúria do Rei Bárbaro\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Fúria do Rei Bárbaro.ogg\",unlockC"
+ },
+ {
+  "text": "A gem attribute showing a skill name pays only while that skill is training. A global roll pays on every skill. Offline progress skips gem bonuses to Action Speed, XP Gain, Mastery XP, Resource Gain, Double and Triple Resource Chance, and Class Affinity. Other gem bonuses, such as combat stats and Gold per Action, still apply.",
+  "count": 1,
+  "ctx": "r gem bonuses, such as combat stats and Gold per Action, still apply.\";function Ql({attr:e,tierColor:t=\"rgba(147,197,253,0.9)\",valueColor:s=\"var(--text-secondar"
+ },
+ {
+  "text": "A gem imbued with the essence of ancient forests",
+  "count": 1,
+  "ctx": "Crystal\",description:\"A gem imbued with the essence of ancient forests\",icon:\"🌲\",sourceSkill:l.WOODCUTTING,fixedAttribute:{type:\"action_speed\",skill:l.WOODCUTTI"
+ },
+ {
+  "text": "A gem shard cut into a basic shape, ready for polishing. Dropped by monsters of level 10 to 59, or cut from Gem Shards.",
+  "count": 1,
+  "ctx": "ishing. Dropped by monsters of level 10 to 59, or cut from Gem Shards.\",icon:\"🪨\",category:\"gems\"},polished_gem:{id:\"polished_gem\",name:\"Polished Gem\",descriptio"
+ },
+ {
+  "text": "A Guia da Noite Eterna",
+  "count": 1,
+  "ctx": "mbat\",level:25}},{id:\"composiia_171839\",title:\"A Guia da Noite Eterna\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Guia da Noite Eterna.ogg\"},{id:\"c"
+ },
+ {
+  "text": "A heads-up that you choose a permanent race and class at total level 50",
+  "count": 1,
+  "ctx": "heads-up that you choose a permanent race and class at total level 50\"},tasks_intro:{label:\"Tasks\",text:\"Daily and weekly challenges for gold\"},collection_intro"
+ },
+ {
+  "text": "A high-tier ring infused with refined gem dust magic",
+  "count": 1,
+  "ctx": "ing\",description:\"A high-tier ring infused with refined gem dust magic\",icon:\"💍\",slot:\"ring2\",levelRequired:65,skillRequired:l.JEWELRY,combatStats:{evasion:0,ar"
+ },
+ {
+  "text": "A high-tier ring infused with refined gem dust magic (Jewelry skill)",
+  "count": 1,
+  "ctx": ":\"A high-tier ring infused with refined gem dust magic (Jewelry skill)\",icon:\"💍\",category:\"equipment\"},diamond_necklace:{id:\"diamond_necklace\",name:\"Diamond Nec"
+ },
+ {
+  "text": "A legendary scroll imbued with void essence. Two uses. At the Enchanting Table (Enchant Equipment tab, Apply Scroll), use it on an enchanted item that already has a Star Scroll: the item gains one more property and a random Void Effect. Or consume it to permanently unlock Void Resonance - a passive with a 3% chance per action to award bonus XP to a random other skill. Stacks up to 3 times.",
+  "count": 1,
+  "ctx": "ction to award bonus XP to a random other skill. Stacks up to 3 times.\",icon:\"📜\",category:\"misc\"},crystallized_aether:{id:\"crystallized_aether\",name:\"Crystalliz"
+ },
+ {
+  "text": "A lustrous fragment from a deep-sea pearl. Dropped by monsters of level 10 to 59.",
+  "count": 1,
+  "ctx": "fragment from a deep-sea pearl. Dropped by monsters of level 10 to 59.\",icon:\"🫧\",category:\"gems\"},gem_dust:{id:\"gem_dust\",name:\"Gem Dust\",description:\"Fine powd"
+ },
+ {
+  "text": "A luxurious necklace set with a faceted gem on gold wire",
+  "count": 1,
+  "ctx": ",description:\"A luxurious necklace set with a faceted gem on gold wire\",icon:\"📿\",slot:\"necklace\",levelRequired:80,skillRequired:l.JEWELRY,combatStats:{evasion:9"
+ },
+ {
+  "text": "A luxurious necklace set with a faceted gem on gold wire (Jewelry skill)",
+  "count": 1,
+  "ctx": "luxurious necklace set with a faceted gem on gold wire (Jewelry skill)\",icon:\"📿\",category:\"equipment\"},void_signet:{id:\"void_signet\",name:\"Void Signet\",descript"
+ },
+ {
+  "text": "A Marcha do Rei Maldito",
+  "count": 1,
+  "ctx": "te Eterna.ogg\"},{id:\"composiia_166022\",title:\"A Marcha do Rei Maldito\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Marcha do Rei Maldito.ogg\"},{id:\""
+ },
+ {
+  "text": "A masterfully cut gem with precise facets that catch the light",
+  "count": 1,
+  "ctx": "iption:\"A masterfully cut gem with precise facets that catch the light\",icon:\"💎\",category:\"gems\"},prismatic_shard:{id:\"prismatic_shard\",name:\"Prismatic Shard\",d"
+ },
+ {
+  "text": "A masterwork crossbow plated in wyrmscale and drawn through dragon-bone limbs",
+  "count": 1,
+  "ctx": "rwork crossbow plated in wyrmscale and drawn through dragon-bone limbs\",icon:\"🐲\",slot:\"mainHand\",levelRequired:99,skillRequired:l.FLETCHING,toolFor:l.COMBAT,com"
+ },
+ {
+  "text": "A mid-tier ring set with an engraved gem on gold wire (Jewelry skill)",
+  "count": 1,
+  "ctx": "\"A mid-tier ring set with an engraved gem on gold wire (Jewelry skill)\",icon:\"💍\",category:\"equipment\"},enchanted_ring:{id:\"enchanted_ring\",name:\"Enchanted Ring\""
+ },
+ {
+  "text": "A mid-tier ring set with an engraved gem on gold wire: improves action speed",
+  "count": 1,
+  "ctx": "tier ring set with an engraved gem on gold wire: improves action speed\",icon:\"💍\",slot:\"ring2\",levelRequired:40,skillRequired:l.JEWELRY,combatStats:{evasion:0,ar"
+ },
+ {
+  "text": "A mount of gold wire and refined gem dust. Jewelry practice: no recipe uses it and it does not sell",
+  "count": 1,
+  "ctx": "ed gem dust. Jewelry practice: no recipe uses it and it does not sell\",icon:\"⚙️\",category:\"crafting\"}},fc={...tw,...sw,...nw,...ow,...rw,...aw};function Ke(e){r"
+ },
+ {
+  "text": "A new counter sits in the Enchanting panel header. Hover for the full math: current value, per-minute trickle (with gem multiplier), out-of-area cost reminder, and approaching-cap warnings. The Treasury panel also shows Aether under a new Sanctum Resources row.",
+  "count": 1,
+  "ctx": "e Treasury panel also shows Aether under a new Sanctum Resources row.\",'Pause-on-empty: if you run out of Aether mid-Enchanting in the field, the action auto-pa"
+ },
+ {
+  "text": "A Odalisca",
+  "count": 1,
+  "ctx": " Marcha do Rei Maldito.ogg\"},{id:\"composiia_163176\",title:\"A Odalisca\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Odalisca.ogg\",unlockCondition:{ty"
+ },
+ {
+  "text": "A Paz dos Bosques Élficos",
+  "count": 1,
+  "ctx": "Id:\"desert\"}},{id:\"composiia_167386\",title:\"A Paz dos Bosques Élficos\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Paz dos Bosques Élficos.ogg\",unlo"
+ },
+ {
+  "text": "A perfectly cut gem that amplifies the power of socketed stones",
+  "count": 1,
+  "ctx": "ption:\"A perfectly cut gem that amplifies the power of socketed stones\",icon:\"💍\",sourceSkill:l.JEWELRY,fixedAttribute:{type:\"gem_socket_power\"},randomAttributeP"
+ },
+ {
+  "text": "A pocket-sized heap of stones that clatters along behind you.",
+  "count": 1,
+  "ctx": "iption:\"A pocket-sized heap of stones that clatters along behind you.\",source:{kind:\"skill\",skill:l.MINING},hoursPerPet:ri},pet_fishing:{id:\"pet_fishing\",name:\""
+ },
+ {
+  "text": "A polished gem prepared with exact proportions of gem dust for higher-tier infusions",
+  "count": 1,
+  "ctx": " prepared with exact proportions of gem dust for higher-tier infusions\",icon:\"💎\",category:\"gems\"},artisan_setting:{id:\"artisan_setting\",name:\"Artisan Setting\",d"
+ },
+ {
+  "text": "A Raposa e a Aurora",
+  "count": 1,
+  "ctx": "\",areaId:\"forest\"}},{id:\"composiia_167385\",title:\"A Raposa e a Aurora\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Raposa e a Aurora.ogg\",unlockCond"
+ },
+ {
+  "text": "A rare gem that refracts light into all colors: the apex of gem crafting",
+  "count": 1,
+  "ctx": "rare gem that refracts light into all colors: the apex of gem crafting\",icon:\"🌈\",category:\"gems\"},engraved_gem:{id:\"engraved_gem\",name:\"Engraved Gem\",descriptio"
+ },
+ {
+  "text": "A rare pearl from deep-sea carp. Jewelers set it into a Pearl Diadem (Jewelry 108).",
+  "count": 1,
+  "ctx": "from deep-sea carp. Jewelers set it into a Pearl Diadem (Jewelry 108).\",icon:\"🫧\",category:\"misc\"},raw_leviathan:{id:\"raw_leviathan\",name:\"Raw Leviathan\",descrip"
+ },
+ {
+  "text": "A rooftop course over the sun-baked clay houses of the desert outpost.",
+  "count": 1,
+  "ctx": " rooftop course over the sun-baked clay houses of the desert outpost.\",skill:l.AGILITY,levelRequired:10,areaRequired:\"home\",baseInterval:4725,baseSkillXp:28,bas"
+ },
+ {
+  "text": "A rooftop course spanning the timber-and-tile rooftops of Oakhall township.",
+  "count": 1,
+  "ctx": "top course spanning the timber-and-tile rooftops of Oakhall township.\",skill:l.AGILITY,levelRequired:20,areaRequired:\"forest\",baseInterval:5400,baseSkillXp:55,b"
+ },
+ {
+  "text": "A rooftop course through the eerie fog-bound village of Mistwood.",
+  "count": 1,
+  "ctx": "on:\"A rooftop course through the eerie fog-bound village of Mistwood.\",skill:l.AGILITY,levelRequired:25,areaRequired:\"forest\",baseInterval:6075,baseSkillXp:65,b"
+ },
+ {
+  "text": "A rough gem with decorative patterns carved into its surface",
+  "count": 1,
+  "ctx": "cription:\"A rough gem with decorative patterns carved into its surface\",icon:\"🪨\",category:\"gems\"},refined_gem_dust:{id:\"refined_gem_dust\",name:\"Refined Gem Dust"
+ },
+ {
+  "text": "A rugged mountain course across the frost-bitten crags above the treeline.",
+  "count": 1,
+  "ctx": "ged mountain course across the frost-bitten crags above the treeline.\",skill:l.AGILITY,levelRequired:50,areaRequired:\"mountain\",baseInterval:7425,baseSkillXp:14"
+ }
+]

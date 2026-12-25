@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "The ultimate melee weapon, wreathed in draconic flame",
+  "count": 1,
+  "ctx": "de\",description:\"The ultimate melee weapon, wreathed in draconic flame\",icon:\"🐲\",category:\"equipment\"},wyrmscale_fang:{id:\"wyrmscale_fang\",name:\"Wyrmscale Fang\""
+ },
+ {
+  "text": "The wiki search box says it searches the current tab.",
+  "count": 1,
+  "ctx": "ctually work.\",\"The wiki search box says it searches the current tab.\",\"The desktop app shows the Caelumora icon instead of the default Electron one.\"]}]},{vers"
+ },
+ {
+  "text": "Too many consecutive errors. Please refresh the page.",
+  "count": 1,
+  "ctx": "opped\",message:\"Too many consecutive errors. Please refresh the page.\",duration:0})):Bt.getState().addNotification({type:\"toast\",severity:\"warning\",title:\"Game "
+ },
+ {
+  "text": "Vein strikes show on your Mining card in the sidebar.",
+  "count": 1,
+  "ctx": "ng lv 60\",note:\"Vein strikes show on your Mining card in the sidebar.\"}};function s0({label:e}){return o.jsx(\"div\",{className:\"text-[10px] font-display uppercas"
+ },
+ {
+  "text": " (how much you take per hit). Both are detailed below.",
+  "count": 1,
+  "ctx": "ing damage\"}),\" (how much you take per hit). Both are detailed below.\"]}),e.jsxs(\"div\",{className:\"mb-3\",children:[e.jsx(\"p\",{className:\"text-xs font-semibold m"
+ },
+ {
+  "text": " drank the spellwork: a bonus attribute crystallised (",
+  "count": 1,
+  "ctx": "our ${e.gemName} drank the spellwork: a bonus attribute crystallised (${e.attributeCount} total).`,duration:4e3,dedupKey:\"class_gem_attribute_proc\"}},class_gem_"
+ },
+ {
+  "text": " to the mob's weakness for the free +50% damage bonus.",
+  "count": 1,
+  "ctx": "mbat style\"}),\" to the mob's weakness for the free +50% damage bonus.\"]})]})]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-xs font-semibold mb-1\",style:"
+ },
+ {
+  "text": " weapon enchant is equipped (scales with enchant tier)",
+  "count": 1,
+  "ctx": "n Momentum\"}),\" weapon enchant is equipped (scales with enchant tier)\"]}),e.jsx(\"li\",{children:\"• Dying during an operation resets all momentum stacks\"}),e.jsx("
+ },
+ {
+  "text": " Your structures survived: Building Preservation held.",
+  "count": 1,
+  "ctx": "ment,{children:\" Your structures survived: Building Preservation held.\"})]})};case\"territory_defended\":return{icon:\"🛡️\",tone:\"gain\",text:e.reason===\"challenger_"
+ },
+ {
+  "text": ": Mid-game progress (reach level 50, master an action)",
+  "count": 1,
+  "ctx": "en:\"Silver\"}),\": Mid-game progress (reach level 50, master an action)\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"rgba(250,204,21,0.9)\"},childr"
+ },
+ {
+  "text": ": Raises how often your attacks crit for extra damage.",
+  "count": 1,
+  "ctx": "rit Chance\"}),\": Raises how often your attacks crit for extra damage.\"]}),e.jsxs(\"p\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[e.jsx("
+ },
+ {
+  "text": ": reduces travel time at the same rate as action speed",
+  "count": 1,
+  "ctx": "ty passive\"}),\": reduces travel time at the same rate as action speed\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": ": tertiary drops and a pet, on top of what you gather.",
+  "count": 1,
+  "ctx": "g, Fishing\"}),\": tertiary drops and a pet, on top of what you gather.\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:u,children:\"Gem materials\"}),\": Mini"
+ },
+ {
+  "text": "[SteamCloud] Restore failed: NOT syncing this session:",
+  "count": 1,
+  "ctx": "console.error(\"[SteamCloud] Restore failed: NOT syncing this session:\",e),\"refused\"}}async function SP(){var e,t,s,n;try{if(!Cx)return;const r=await Nx();if(!r)"
+ },
+ {
+  "text": "• Dying during an operation resets all momentum stacks",
+  "count": 1,
+  "ctx": "li\",{children:\"• Dying during an operation resets all momentum stacks\"}),e.jsx(\"li\",{children:\"• Momentum is visible in the Territory Status panel and Active Bu"
+ },
+ {
+  "text": "• Each skill can only be prestiged once (irreversible)",
+  "count": 1,
+  "ctx": "li\",{children:\"• Each skill can only be prestiged once (irreversible)\"}),e.jsx(\"li\",{children:\"• Skill trees do NOT reset on skill prestige (only on full game r"
+ },
+ {
+  "text": "• Shop items (temporary boosts and permanent upgrades)",
+  "count": 1,
+  "ctx": "li\",{children:\"• Shop items (temporary boosts and permanent upgrades)\"}),e.jsx(\"li\",{children:\"• Enchanting (base cost + reroll escalation)\"}),e.jsxs(\"li\",{chil"
+ },
+ {
+  "text": "+1 active boost slot: stack more boosts simultaneously",
+  "count": 1,
+  "ctx": "t\",description:\"+1 active boost slot: stack more boosts simultaneously\",icon:\"🧪\",category:gt.UNLOCKS,cost:{prestigePoints:60},reward:{featureId:\"extra_boost_slo"
+ },
+ {
+  "text": "+12% Exploration Action Speed, +5% Global Action Speed",
+  "count": 1,
+  "ctx": "\",description:\"+12% Exploration Action Speed, +5% Global Action Speed\",icon:\"⚡\",skill:l.EXPLORATION,tier:ne.TIER_3,cost:3,levelRequired:50,prerequisites:[\"ex_sc"
+ },
+ {
+  "text": "20% preserve chance on all inputs, +10% build progress",
+  "count": 1,
+  "ctx": "l\",description:\"20% preserve chance on all inputs, +10% build progress\",icon:\"🔄\",skill:l.CONSTRUCTION,tier:ne.TIER_3,cost:3,levelRequired:50,prerequisites:[\"con"
+ },
+ {
+  "text": "A clear creek where small fish dart between the stones",
+  "count": 1,
+  "ctx": "\",description:\"A clear creek where small fish dart between the stones\",skill:l.FISHING,levelRequired:8,areaRequired:\"home\",baseInterval:3e3,baseSkillXp:18,baseM"
+ },
+ {
+  "text": "A deep mountain lake where anglerfish lurk in the dark",
+  "count": 1,
+  "ctx": "\",description:\"A deep mountain lake where anglerfish lurk in the dark\",skill:l.FISHING,levelRequired:50,areaRequired:\"mountain\",baseInterval:6750,baseSkillXp:12"
+ },
+ {
+  "text": "A junior Vanguard officer acknowledges you with a nod.",
+  "count": 1,
+  "ctx": "vanguard:{1e3:\"A junior Vanguard officer acknowledges you with a nod.\",3e3:\"The Vanguard names you a certified contractor in their records.\",6e3:\"Iron Vanguard "
+ },
+ {
+  "text": "A pebble that hums in time with the Titan's heartbeat.",
+  "count": 1,
+  "ctx": "\",description:\"A pebble that hums in time with the Titan's heartbeat.\",source:{kind:\"dungeon\",dungeonId:\"primordial_core\"},hoursPerPet:Go}},Gm=Object.keys(Eo);f"
+ },
+ {
+  "text": "A strange luminescent fish from the unfathomable abyss",
+  "count": 1,
+  "ctx": "h\",description:\"A strange luminescent fish from the unfathomable abyss\",icon:\"🌊\",category:\"fish\"},raw_crab:{id:\"raw_crab\",name:\"Raw Crab\",description:\"A meaty c"
+ },
+ {
+  "text": "Achievements now displayed directly in Collection tab.",
+  "count": 1,
+  "ctx": "m inventory.\",\"Achievements now displayed directly in Collection tab.\"]},{type:\"changed\",title:\"Changed\",items:[\"Combat damage now uses two-layer defense (evasi"
+ },
+ {
+  "text": "can be lowered (never raised) in Settings > Difficulty",
+  "count": 1,
+  "ctx": "y)\"},children:\"can be lowered (never raised) in Settings > Difficulty\"}),\": Insano to Hardcore or Normal, Hardcore to Normal.\"]}),Object.values(B).map(t=>{const"
+ },
+ {
+  "text": "Dense, dark-iron ore shot through with lightning veins",
+  "count": 1,
+  "ctx": "e\",description:\"Dense, dark-iron ore shot through with lightning veins\",icon:\"🟢\",category:\"ore\"},aetherite_ore:{id:\"aetherite_ore\",name:\"Aetherite Ore\",descript"
+ },
+ {
+  "text": "Discovering items also grants passive bonuses. See the",
+  "count": 1,
+  "ctx": ")\"},children:[\"Discovering items also grants passive bonuses. See the\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Completion Passives\"}"
+ },
+ {
+  "text": "Dragon Tree (Woodcutting lv 99) producing Dragon Logs.",
+  "count": 1,
+  "ctx": "ncient Logs.\",\"Dragon Tree (Woodcutting lv 99) producing Dragon Logs.\",\"Nimble Boots crafting recipe (Crafting lv 40) — 50 Agility Tokens + Goblin Leather.\",\"Ag"
+ },
+ {
+  "text": "Each skill has a unique skill tree with 5 tiers. Spend",
+  "count": 1,
+  "ctx": ")\"},children:[\"Each skill has a unique skill tree with 5 tiers. Spend\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Skill Points (SP)\"}),"
+ },
+ {
+  "text": "Exploration passive entries in combat stat breakdowns.",
+  "count": 1,
+  "ctx": "tack chance.\",\"Exploration passive entries in combat stat breakdowns.\",\"All 6 weapon special types now proc (bleed, stun, armor break, lifesteal, double loot, b"
+ },
+ {
+  "text": "Forge a stormforge fishing rod: bends but never breaks",
+  "count": 1,
+  "ctx": "\",description:\"Forge a stormforge fishing rod: bends but never breaks\",skill:l.SMITHING,levelRequired:87,baseInterval:6075,baseSkillXp:400,baseMasteryXp:44,gold"
+ },
+ {
+  "text": "Forge a wyrmscale fang from aetherite and dragon scale",
+  "count": 1,
+  "ctx": "\",description:\"Forge a wyrmscale fang from aetherite and dragon scale\",skill:l.SMITHING,levelRequired:95,baseInterval:6750,baseSkillXp:330,baseMasteryXp:35,gold"
+ },
+ {
+  "text": "Forge dragonscale climbing grips: cling to any surface",
+  "count": 1,
+  "ctx": "\",description:\"Forge dragonscale climbing grips: cling to any surface\",skill:l.SMITHING,levelRequired:95,baseInterval:6750,baseSkillXp:550,baseMasteryXp:58,gold"
+ },
+ {
+  "text": "Forge stormforge platelegs for ultimate leg protection",
+  "count": 1,
+  "ctx": "\",description:\"Forge stormforge platelegs for ultimate leg protection\",skill:l.SMITHING,levelRequired:93,baseInterval:6075,baseSkillXp:450,baseMasteryXp:48,gold"
+ },
+ {
+  "text": "Fuse an Aurora Longbow with Stormforge Bars and Aether",
+  "count": 1,
+  "ctx": "\",description:\"Fuse an Aurora Longbow with Stormforge Bars and Aether\",skill:l.ENCHANTING,levelRequired:90,baseInterval:9900,baseSkillXp:435,baseMasteryXp:46,go"
+ },
+ {
+  "text": "Gain XP to level up your skills and unlock new content",
+  "count": 1,
+  "ctx": "en:\"2.\"}),\" \",\"Gain XP to level up your skills and unlock new content\"]}),e.jsxs(\"p\",{className:\"mt-1\",children:[e.jsx(\"span\",{className:\"font-semibold\",style:{"
+ },
+ {
+  "text": "Heavy Strike (1.5×), Devastating Blow (2×), Snipe (3×)",
+  "count": 1,
+  "ctx": "ype.\",example:\"Heavy Strike (1.5×), Devastating Blow (2×), Snipe (3×)\"},{name:\"Bleed\",desc:\"Opens a wound that deals flat damage every tick for a set number of "
+ },
+ {
+  "text": "multiplicative (each source compounds on the previous)",
+  "count": 1,
+  "ctx": "nuses:\"}),\" \",\"multiplicative (each source compounds on the previous)\"]})]})]}),e.jsx(\"div\",{className:\"bg-yellow-900/20 border border-yellow-700/30 rounded p-2"
+ },
+ {
+  "text": "No conflict penalties; full buffs from allied presence",
+  "count": 1,
+  "ctx": "t l={peaceful:\"No conflict penalties; full buffs from allied presence\",contested:\"Minor friction; slight slowdown, war-material sell prices begin rising\",confli"
+ },
+ {
+  "text": "Ore mastery: 2% chance for instant smithing completion",
+  "count": 1,
+  "ctx": "2,description:\"Ore mastery: 2% chance for instant smithing completion\"},{targetSkill:l.CRAFTING,effectType:\"free_resource\",chance:8,description:\"Gemstone affini"
+ },
+ {
+  "text": "Reach \"Exalted\" reputation with any faction (8000 rep)",
+  "count": 1,
+  "ctx": "g\",description:'Reach \"Exalted\" reputation with any faction (8000 rep)',type:be.WEEKLY,difficulty:ye.HARD,icon:\"👑\",conditions:[{type:ge.EARN_FACTION_REP,targetV"
+ },
+ {
+  "text": "Reach \"Trusted\" reputation with any faction (2000 rep)",
+  "count": 1,
+  "ctx": "y\",description:'Reach \"Trusted\" reputation with any faction (2000 rep)',type:be.DAILY,difficulty:ye.MEDIUM,icon:\"🛡️\",conditions:[{type:ge.EARN_FACTION_REP,targe"
+ },
+ {
+  "text": "Reduces the Blessing Point cost of each combat action.",
+  "count": 1,
+  "ctx": "ng_efficiency:\"Reduces the Blessing Point cost of each combat action.\",combat_ferocity:\"Increases damage dealt to enemies below half health.\",combat_crit_chance"
+ },
+ {
+  "text": "Removed unused exports from the v2.18 action pipeline.",
+  "count": 1,
+  "ctx": "anged\",items:[\"Removed unused exports from the v2.18 action pipeline.\",\"Removed unused buffer methods with no callers.\",\"Documented an offline routing contract "
+ },
+ {
+  "text": "Reputation gains show the amount you actually receive.",
+  "count": 1,
+  "ctx": "counts once.\",\"Reputation gains show the amount you actually receive.\",\"Gauntlet tooltips show the stats you will face, in every game mode.\",\"Swordfish, bowstri"
+ },
+ {
+  "text": "Start an action first before using instant completion!",
+  "count": 1,
+  "ctx": "tion\",message:\"Start an action first before using instant completion!\",duration:3e3}},instant_actions_complete:{toNotification:e=>{if(e.type!==\"instant_actions_"
+ },
+ {
+  "text": "Stopping combat now resets enemy HP and attack timers.",
+  "count": 1,
+  "ctx": "-multiplied.\",\"Stopping combat now resets enemy HP and attack timers.\",\"Crit Chance and Lifesteal tooltips show percentage format instead of multiplier.\",'Bless"
+ },
+ {
+  "text": "The consent banner links the published Privacy Policy.",
+  "count": 1,
+  "ctx": "dial Shards.\",\"The consent banner links the published Privacy Policy.\",\"Credits link every icon author.\"]},{type:\"changed\",title:\"Changed\",items:[\"Monsters at l"
+ },
+ {
+  "text": "The Goblin Chief's smallest son, who likes you better.",
+  "count": 1,
+  "ctx": "\",description:\"The Goblin Chief's smallest son, who likes you better.\",source:{kind:\"dungeon\",dungeonId:\"goblin_hideout\"},hoursPerPet:Go},pet_broodmother:{id:\"p"
+ },
+ {
+  "text": "Tracking your discoveries and earning milestone titles",
+  "count": 1,
+  "ctx": "lection\",text:\"Tracking your discoveries and earning milestone titles\"},statistics_intro:{label:\"Chronicle and Records\",text:\"Your play history and detailed sta"
+ },
+ {
+  "text": "Woodcutting lv115: World Tree — fells world tree logs.",
+  "count": 1,
+  "ctx": "afting 115).\",\"Woodcutting lv115: World Tree — fells world tree logs.\",\"Fishing lv100: Void Sea — catches raw void fish (used by Cooking 100/108).\",\"Fishing lv1"
+ },
+ {
+  "text": "Your daily tasks have been refreshed with new options!",
+  "count": 1,
+  "ctx": "lled\",message:\"Your daily tasks have been refreshed with new options!\",duration:4e3}},task_completed:{toNotification:e=>e.type!==\"task_completed\"?null:{type:\"to"
+ },
+ {
+  "text": " tiers · progress accumulates from construction actions",
+  "count": 1,
+  "ctx": "ble: \",Ms(s),\" tiers · progress accumulates from construction actions\"]}),e.jsx(\"p\",{className:\"text-[10px] mt-1\",style:{color:\"rgba(34,197,94,1)\"},children:\"Bu"
+ },
+ {
+  "text": ": Endgame mastery (multiple prestiges, full completion)",
+  "count": 1,
+  "ctx": "\"Platinum\"}),\": Endgame mastery (multiple prestiges, full completion)\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"rgba(216,180,254,1)\"},childre"
+ },
+ {
+  "text": ": hold the area's presence threshold and the bar drains",
+  "count": 1,
+  "ctx": "g defends\"}),\": hold the area's presence threshold and the bar drains\",\" \",Q.defendDrainMult,\"× as fast: a full bar clears in about\",\" \",Math.round(Q.baseHoursT"
+ },
+ {
+  "text": "(progress thresholds in each category) and by unlocking",
+  "count": 1,
+  "ctx": "tones\"}),\" \",\"(progress thresholds in each category) and by unlocking\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"achievements\"}),\". Ea"
+ },
+ {
+  "text": "% speed, XP, and resources (grows with your hold, max +",
+  "count": 1,
+  "ctx": "’s Boon: +${le}% speed, XP, and resources (grows with your hold, max +${xe}%)`,Oe=X&&X.effect.kind===\"resource_per_n_actions\"?((ee=c==null?void 0:c[e])==null?vo"
+ },
+ {
+  "text": "• Gems persist across prestiges (permanent progression)",
+  "count": 1,
+  "ctx": "i\",{children:\"• Gems persist across prestiges (permanent progression)\"})]})]}),e.jsxs(\"div\",{className:\"space-y-2\",children:[e.jsxs(\"div\",{children:[e.jsx(\"h4\","
+ },
+ {
+  "text": "💾 Your progress is automatically saved every 30 seconds",
+  "count": 1,
+  "ctx": "d)\"},children:\"💾 Your progress is automatically saved every 30 seconds\"}),e.jsx(\"p\",{className:\"text-xs mt-1\",style:{color:\"var(--text-muted)\"},children:\"📴 Offl"
+ },
+ {
+  "text": "A dense bar shot through with crackling lightning veins",
+  "count": 1,
+  "ctx": "\",description:\"A dense bar shot through with crackling lightning veins\",icon:\"🟢\",category:\"bars\"},aetherite_bar:{id:\"aetherite_bar\",name:\"Aetherite Bar\",descrip"
+ },
+ {
+  "text": "A large desert-sea creature with rich, restorative meat",
+  "count": 1,
+  "ctx": "\",description:\"A large desert-sea creature with rich, restorative meat\",icon:\"🐢\",category:\"fish\"},raw_manta_ray:{id:\"raw_manta_ray\",name:\"Raw Manta Ray\",descrip"
+ },
+ {
+  "text": "A large, powerful deep-sea fish with a distinctive bill",
+  "count": 1,
+  "ctx": "\",description:\"A large, powerful deep-sea fish with a distinctive bill\",icon:\"🐡\",category:\"fish\"},raw_lobster:{id:\"raw_lobster\",name:\"Raw Lobster\",description:\""
+ },
+ {
+  "text": "A vast desert where only the toughest warriors survive.",
+  "count": 1,
+  "ctx": "\",description:\"A vast desert where only the toughest warriors survive.\",icon:\"🏜️\",travelTime:12e4,discoversArea:\"caverns\",firstTravelCost:[{id:\"gold_ore\",amount"
+ },
+ {
+  "text": "A vein of crystalline aetherite that hums with raw mana",
+  "count": 1,
+  "ctx": ",description:\"A vein of crystalline aetherite that hums with raw mana\",skill:l.MINING,levelRequired:99,areaRequired:\"arcane\",baseInterval:13500,baseSkillXp:500,"
+ },
+ {
+  "text": "All reward calculations now include skill tree bonuses.",
+  "count": 1,
+  "ctx": "tart level.\",\"All reward calculations now include skill tree bonuses.\",\"Offline progress simulation accounts for skill tree speed bonuses.\"]}]},{version:\"0.6.0\""
+ },
+ {
+  "text": "An elegant silver ring set with a pearl (Jewelry skill)",
+  "count": 1,
+  "ctx": "\",description:\"An elegant silver ring set with a pearl (Jewelry skill)\",icon:\"💍\",category:\"equipment\"},gold_ring_j:{id:\"gold_ring_j\",name:\"Gold Band\",descriptio"
+ },
+ {
+  "text": "An explosive surge of arcane power dealing 1.8× damage.",
+  "count": 1,
+  "ctx": ",description:\"An explosive surge of arcane power dealing 1.8× damage.\",chance:.1,effect:{type:\"bonus_damage\",multiplier:1.8}}},tempest_staff:{id:\"tempest_staff\""
+ },
+ {
+  "text": "Backpack full. Actions pause until you deposit or sell.",
+  "count": 1,
+  "ctx": "ildren:z===0?\"Backpack full. Actions pause until you deposit or sell.\":V===0?\"Items gathered while skilling appear here\":\" \"}),I&&Q&&o.jsxs(\"div\",{ref:re,classN"
+ },
+ {
+  "text": "Belt is full! Upgrade your belt or remove a tool first.",
+  "count": 1,
+  "ctx": "ing\",message:\"Belt is full! Upgrade your belt or remove a tool first.\"}},belt_invalid_tool:{toNotification:e=>e.type!==\"belt_invalid_tool\"?null:{type:\"toast\",se"
+ },
+ {
+  "text": "Bonus breakdown now tracks gems as a 10th bonus source.",
+  "count": 1,
+  "ctx": "nged\",items:[\"Bonus breakdown now tracks gems as a 10th bonus source.\"]}]},{version:\"0.8.0\",date:\"2026-02-06\",title:\"Bonus Breakdown Framework\",sections:[{type:"
+ },
+ {
+  "text": "Boosts action speed only when wearing a weapon with the",
+  "count": 1,
+  "ctx": "\"},children:[\"Boosts action speed only when wearing a weapon with the\",\" \",e.jsx(\"span\",{style:{color:\"var(--text-secondary)\"},children:\"operationMomentum\"}),\" "
+ },
+ {
+  "text": "Buy temporary XP, speed and resource boosts in the Shop",
+  "count": 1,
+  "ctx": ",description:\"Buy temporary XP, speed and resource boosts in the Shop\",icon:\"⚡\",unlockLevel:75,unlockSkill:null},shopUpgrades:{id:\"shopUpgrades\",name:\"Shop Upgr"
+ },
+ {
+  "text": "Clear all enchantment properties, resetting reroll cost",
+  "count": 1,
+  "ctx": ",description:\"Clear all enchantment properties, resetting reroll cost\",eligible:y.reset.eligible,reason:y.reset.reason,goldCost:y.reset.goldCost,isSelected:(n=="
+ },
+ {
+  "text": "Feature unlock scan (writes featureUnlockNotifications)",
+  "count": 1,
+  "ctx": ",description:\"Feature unlock scan (writes featureUnlockNotifications)\",handler:CP},{name:\"medium\",intervalMs:Rx,description:\"Travel completion, resume checks, s"
+ },
+ {
+  "text": "Forager's bounty: 15% chance for 1.5x gold from cooking",
+  "count": 1,
+  "ctx": ",description:\"Forager's bounty: 15% chance for 1.5x gold from cooking\"}],baseSellPrice:105},construction_gem:{id:\"construction_gem\",name:\"Builder's Citrine\",des"
+ },
+ {
+  "text": "Forge dragonscale enchanting gloves: channel pure magic",
+  "count": 1,
+  "ctx": ",description:\"Forge dragonscale enchanting gloves: channel pure magic\",skill:l.SMITHING,levelRequired:95,baseInterval:6750,baseSkillXp:550,baseMasteryXp:58,gold"
+ },
+ {
+  "text": "Forge stormforge climbing grips of unmatched durability",
+  "count": 1,
+  "ctx": ",description:\"Forge stormforge climbing grips of unmatched durability\",skill:l.SMITHING,levelRequired:87,baseInterval:6075,baseSkillXp:400,baseMasteryXp:44,gold"
+ },
+ {
+  "text": "Gear with no skill of its own uses your Smithing level.",
+  "count": 1,
+  "ctx": "ING}const PC=\"Gear with no skill of its own uses your Smithing level.\";function Mf(e){return e.skillRequired===void 0?PC:null}function XX(e){return zs(to(e))+\" "
+ },
+ {
+  "text": "Guild Connections now halves the guild rejoin cooldown.",
+  "count": 1,
+  "ctx": "common ore.\",\"Guild Connections now halves the guild rejoin cooldown.\",\"Travel boosts no longer bypass the boost cap, and one advertised the wrong effect.\",\"Act"
+ },
+ {
+  "text": "Guild members seek you out for advice and partnerships.",
+  "count": 1,
+  "ctx": "de you.\",3e3:\"Guild members seek you out for advice and partnerships.\",6e3:\"You are mentioned in the guild's hall of distinguished members.\"},di={speedPenalty:0"
+ },
+ {
+  "text": "Hostile: no bonuses; this faction's areas cost you more",
+  "count": 1,
+  "ctx": "stile\")return\"Hostile: no bonuses; this faction's areas cost you more\";if(t===\"stranger\")return\"No bonuses: earn reputation in their territory\";const s=(c=re[r]"
+ },
+ {
+  "text": "Iron Vanguard banners carry your mark as a proven ally.",
+  "count": 1,
+  "ctx": "ecords.\",6e3:\"Iron Vanguard banners carry your mark as a proven ally.\"},verdant_accord:{1e3:\"The Accord's druids share a meal with you under the old oaks.\",3e3:"
+ },
+ {
+  "text": "Logger's endurance: 5% chance for no stamina cost (20s)",
+  "count": 1,
+  "ctx": ",description:\"Logger's endurance: 5% chance for no stamina cost (20s)\"},{targetSkill:l.FLETCHING,effectType:\"double_xp\",chance:10,description:\"Wood expertise: 1"
+ },
+ {
+  "text": "Make leather armor and jewelry from gathered materials.",
+  "count": 1,
+  "ctx": "[l.CRAFTING]:\"Make leather armor and jewelry from gathered materials.\",[l.AGILITY]:\"Train your body for a global action speed bonus.\",[l.ENCHANTING]:\"Imbue equi"
+ },
+ {
+  "text": "Master woodworking: 3% chance to triple crafting result",
+  "count": 1,
+  "ctx": ",description:\"Master woodworking: 3% chance to triple crafting result\"},{targetSkill:l.AGILITY,effectType:\"no_stamina_cost\",chance:5,duration:2e4,description:\"L"
+ },
+ {
+  "text": "Mount cost reduction now applies while you are offline.",
+  "count": 1,
+  "ctx": "e you play.\",\"Mount cost reduction now applies while you are offline.\",\"Offline enchanting focus actions now charge gold as they do live, and stop when you run "
+ },
+ {
+  "text": "Next monster preview in dungeon HUD during active runs.",
+  "count": 1,
+  "ctx": "roll count.\",\"Next monster preview in dungeon HUD during active runs.\",\"Execute threshold indicator on enemy HP bar (yellow line).\",\"Special Chance combat stat "
+ },
+ {
+  "text": "Prestige Evolution Phase 2c — Void & Primordial Content",
+  "count": 1,
+  "ctx": "03-21\",title:\"Prestige Evolution Phase 2c — Void & Primordial Content\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"25 new prestige actions across 8 "
+ },
+ {
+  "text": "Returning home is always free, no matter where you are.",
+  "count": 1,
+  "ctx": "hable\",title:\"Returning home is always free, no matter where you are.\",children:\"Always reachable\"}),!r&&e!==\"home\"&&o.jsxs(\"span\",{className:\"status-pill statu"
+ },
+ {
+  "text": "Settings toggle to disable action reward notifications.",
+  "count": 1,
+  "ctx": "o auto-sell.',\"Settings toggle to disable action reward notifications.\"]},{type:\"added\",title:\"Added\",items:['Bank: new \"💰 Auto-Sell\" tab (visible when Auto-Mer"
+ },
+ {
+  "text": "Shop tip updated to remove outdated gold reward ranges.",
+  "count": 1,
+  "ctx": "accessible.\",\"Shop tip updated to remove outdated gold reward ranges.\"]},{type:\"fixed\",title:\"Fixed\",items:['Crafting equipment (rings, amulets, Troll Armor) no"
+ },
+ {
+  "text": "Stay active here to build presence passively. Switch to",
+  "count": 1,
+  "ctx": "\"},children:[\"Stay active here to build presence passively. Switch to\",\" \",o.jsx(\"span\",{style:{color:\"rgba(252,165,165,0.92)\",fontStyle:\"normal\"},children:\"Run"
+ },
+ {
+  "text": "The Arcane Sanctum now also speeds up Enchanting by 7%.",
+  "count": 1,
+  "ctx": "the Desert.\",\"The Arcane Sanctum now also speeds up Enchanting by 7%.\",\"Dungeon enrage shows on the combat screen, with an Enraged tag.\",\"The level-up toast nam"
+ },
+ {
+  "text": "The travel step of the tutorial also shows at level 10.",
+  "count": 1,
+  "ctx": "bute count.\",\"The travel step of the tutorial also shows at level 10.\",\"Tutorial Complete! now ends the tutorial.\",\"The tutorial copy for aether, gems, XP and t"
+ },
+ {
+  "text": "Treacherous underground tunnels hiding ancient secrets.",
+  "count": 1,
+  "ctx": "\",description:\"Treacherous underground tunnels hiding ancient secrets.\",icon:\"🕳️\",travelTime:15e4,discoversArea:\"arcane\",firstTravelCost:[{id:\"stormforge_ore\",a"
+ },
+ {
+  "text": "Warlock void bonuses were zero both online and offline.",
+  "count": 1,
+  "ctx": " auto-sell.\",\"Warlock void bonuses were zero both online and offline.\",\"Quest Efficiency was applying a hundredth of the bonus it promised.\",\"Offline efficiency"
+ },
+ {
+  "text": "You are invited to witness the Accord's seasonal rites.",
+  "count": 1,
+  "ctx": "groves.\",6e3:\"You are invited to witness the Accord's seasonal rites.\"},exiled:{1e3:\"The Exiled stop checking their weapons when you approach.\",3e3:\"An Exiled e"
+ },
+ {
+  "text": "Your reputation within the guild begins to precede you.",
+  "count": 1,
+  "ctx": ".\"}},rf={1e3:\"Your reputation within the guild begins to precede you.\",3e3:\"Guild members seek you out for advice and partnerships.\",6e3:\"You are mentioned in t"
+ },
+ {
+  "text": "Your stats are in the Records tab of the Chronicle (H).",
+  "count": 1,
+  "ctx": ")\"},children:\"Your stats are in the Records tab of the Chronicle (H).\"}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2\",children:[e.jsx(\"p\",{classNam"
+ },
+ {
+  "text": "; each combat action drains the listed BP cost (2–20 BP)",
+  "count": 1,
+  "ctx": "lessings\"}),\"; each combat action drains the listed BP cost (2–20 BP)\"]}),e.jsxs(\"li\",{children:[\"• When BP runs out, active blessings\",\" \",e.jsx(\"strong\",{styl"
+ },
+ {
+  "text": ": +0.5% to related downstream skills (doubled at Bond 5)",
+  "count": 1,
+  "ctx": "Bond 3+)\"}),\": +0.5% to related downstream skills (doubled at Bond 5)\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": ": Amplifies one property you choose to legendary power (",
+  "count": 1,
+  "ctx": "r Scroll\"}),\": Amplifies one property you choose to legendary power (\",e.jsx(\"span\",{style:{color:\"rgba(251,191,36,0.9)\"},children:\"5x value, capped at 100%\"}),"
+ },
+ {
+  "text": ": Heals you for a percentage of damage dealt per attack.",
+  "count": 1,
+  "ctx": "ifesteal\"}),\": Heals you for a percentage of damage dealt per attack.\"]})]})]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-xs font-semibold mb-1\",style:"
+ },
+ {
+  "text": ": used for the Assistant #2 quest and enchanting recipes",
+  "count": 1,
+  "ctx": "ragments\"}),\": used for the Assistant #2 quest and enchanting recipes\"]}),e.jsx(\"li\",{children:\"• If the hour is up with only Home open, the star waits, and fal"
+ },
+ {
+  "text": "(premium gold + reputation, with weekly Wanted rotation)",
+  "count": 1,
+  "ctx": "ells\"}),\" \",\"(premium gold + reputation, with weekly Wanted rotation)\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": "• Locked skills count as level 1 toward your total level",
+  "count": 1,
+  "ctx": "\",{children:\"• Locked skills count as level 1 toward your total level\"}),e.jsx(\"p\",{children:\"• XP aimed at a locked skill is lost\"})]})]}),e.jsx(\"p\",{className"
+ },
+ {
+  "text": "• Most gems have 1 fixed attribute + 2 random attributes",
+  "count": 1,
+  "ctx": "\",{children:\"• Most gems have 1 fixed attribute + 2 random attributes\"}),e.jsx(\"li\",{children:\"• Attributes have 4 tiers: base odds T1 (50%), T2 (30%), T3 (15%)"
+ },
+ {
+  "text": "+6% Fletching XP; 8% of Fletching XP also goes to Combat",
+  "count": 1,
+  "ctx": "description:\"+6% Fletching XP; 8% of Fletching XP also goes to Combat\",icon:\"⚔️\",skill:l.FLETCHING,tier:ne.TIER_4,cost:2,levelRequired:75,prerequisites:[\"fl_bon"
+ },
+ {
+  "text": "+6% Jewelry XP; 8% of Jewelry XP also goes to Enchanting",
+  "count": 1,
+  "ctx": ",description:\"+6% Jewelry XP; 8% of Jewelry XP also goes to Enchanting\",icon:\"🔗\",skill:l.JEWELRY,tier:ne.TIER_4,cost:2,levelRequired:75,prerequisites:[\"jew_doub"
+ },
+ {
+  "text": "🚫 Refused · repair rep, build a facility, or travel home",
+  "count": 1,
+  "ctx": "used\")return\"🚫 Refused · repair rep, build a facility, or travel home\";if(e===\"insufficient_resources\"||!e)return t.length>0?`⚠️ Need: ${t.join(\", \")}`:\"⚠️ Wait"
+ },
+ {
+  "text": "A bolt charged with primordial energy dealing 3× damage.",
+  "count": 1,
+  "ctx": "description:\"A bolt charged with primordial energy dealing 3× damage.\",chance:.08,effect:{type:\"bonus_damage\",multiplier:3}}},primordial_talisman:{id:\"primordia"
+ },
+ {
+  "text": "A corrupt save now takes a backup before starting fresh.",
+  "count": 1,
+  "ctx": " silently.\",\"A corrupt save now takes a backup before starting fresh.\",\"Starting an action at your cap no longer stops a running action when it fails.\",\"Class a"
+ },
+ {
+  "text": "A dangerous course through the lawless wildwood reaches.",
+  "count": 1,
+  "ctx": "description:\"A dangerous course through the lawless wildwood reaches.\",skill:l.AGILITY,levelRequired:30,areaRequired:\"forest\",baseInterval:6750,baseSkillXp:80,b"
+ },
+ {
+  "text": "A ramshackle camp of goblins led by their cunning chief.",
+  "count": 1,
+  "ctx": ",description:\"A ramshackle camp of goblins led by their cunning chief.\",icon:\"🏚️\",levelRequired:40,waves:[{mobId:\"goblin\",count:3,enrageTimer:30},{mobId:\"goblin"
+ },
+ {
+  "text": "A sack of starsilver ore from deep Vanguard excavations.",
+  "count": 1,
+  "ctx": ",description:\"A sack of starsilver ore from deep Vanguard excavations.\",icon:\"💎\",factionId:\"iron_vanguard\",tier:\"mid\",cost:800,dailyStock:3,reward:{resources:[{"
+ },
+ {
+  "text": "A sharp knife for whittling wood: required for Fletching",
+  "count": 1,
+  "ctx": ",description:\"A sharp knife for whittling wood: required for Fletching\",icon:\"🔪\",slot:\"mainHand\",levelRequired:1,skillRequired:l.FLETCHING,toolFor:l.FLETCHING,b"
+ },
+ {
+  "text": "A slash that tears through reality, dealing 2.5× damage.",
+  "count": 1,
+  "ctx": "description:\"A slash that tears through reality, dealing 2.5× damage.\",chance:.1,effect:{type:\"bonus_damage\",multiplier:2.5}}},void_shield:{id:\"void_shield\",nam"
+ },
+ {
+  "text": "A winding course through the Hollowdeep dungeon network.",
+  "count": 1,
+  "ctx": "description:\"A winding course through the Hollowdeep dungeon network.\",skill:l.AGILITY,levelRequired:65,areaRequired:\"mountain\",baseInterval:8100,baseSkillXp:21"
+ },
+ {
+  "text": "act(...) is not supported in production builds of React.",
+  "count": 1,
+  "ctx": "throw Error(\"act(...) is not supported in production builds of React.\")}T.Children={map:bn,forEach:function(e,t,n){bn(e,function(){t.apply(this,arguments)},n)},"
+ },
+ {
+  "text": "Ancient Tree (Woodcutting lv 85) producing Ancient Logs.",
+  "count": 1,
+  "ctx": " material.\",\"Ancient Tree (Woodcutting lv 85) producing Ancient Logs.\",\"Dragon Tree (Woodcutting lv 99) producing Dragon Logs.\",\"Nimble Boots crafting recipe (C"
+ },
+ {
+  "text": "Archer's precision: 4% chance to triple fletching output",
+  "count": 1,
+  "ctx": "description:\"Archer's precision: 4% chance to triple fletching output\"},{targetSkill:l.MINING,effectType:\"gold_multiplier\",chance:15,value:2,description:\"Warrio"
+ },
+ {
+  "text": "Changing race or class charges the price the cards show.",
+  "count": 1,
+  "ctx": "NEMY DOWN.\",\"Changing race or class charges the price the cards show.\",\"A Prestige Shop refund asks before it spends 5,000 gold and 25 star fragments.\",\"The com"
+ },
+ {
+  "text": "Clears all enchantment properties and resets reroll cost",
+  "count": 1,
+  "ctx": "===\"reset\"&&\"Clears all enchantment properties and resets reroll cost\",n.scrollType===\"star\"&&\"Amplifies one property to 5x value (legendary)\",n.scrollType===\"v"
+ },
+ {
+  "text": "Combine a Dark Amulet and an Aurora Shortbow with Aether",
+  "count": 1,
+  "ctx": "description:\"Combine a Dark Amulet and an Aurora Shortbow with Aether\",skill:l.ENCHANTING,levelRequired:70,baseInterval:8100,baseSkillXp:250,baseMasteryXp:30,go"
+ },
+ {
+  "text": "compositionend focusout keydown keypress keyup mousedown",
+  "count": 1,
+  "ctx": "ositionEnd\",\"compositionend focusout keydown keypress keyup mousedown\".split(\" \"));zt(\"onCompositionStart\",\"compositionstart focusout keydown keypress keyup mou"
+ },
+ {
+  "text": "Conflict state not initialized. Reload may resolve this.",
+  "count": 1,
+  "ctx": "flict_state:\"Conflict state not initialized. Reload may resolve this.\"}[e.reason],duration:4500,dedupKey:`cannot_launch_operation:${e.reason}:${e.factionName}:$"
+ },
+ {
+  "text": "Could not calculate offline progress. Your save is safe.",
+  "count": 1,
+  "ctx": "ed\",message:\"Could not calculate offline progress. Your save is safe.\",duration:5e3}},vein_struck:{toNotification:e=>e.type!==\"vein_struck\"?null:{type:\"toast\",s"
+ },
+ {
+  "text": "damagePerHit = attackPower × styleMultiplier × hitChance",
+  "count": 1,
+  "ctx": "\",{children:\"damagePerHit = attackPower × styleMultiplier × hitChance\"}),e.jsx(\"p\",{children:\"killTime ≈ enemyHP / averageDamagePerAttack\"})]}),e.jsxs(\"div\",{cl"
+ },
+ {
+  "text": "Evasion enchantment entry hidden when value rounds to 0.",
+  "count": 1,
+  "ctx": "h ATK SPD.\",\"Evasion enchantment entry hidden when value rounds to 0.\"]},{type:\"fixed\",title:\"Fixed\",items:['Evasion showing \"+0 Enchantment\" when no enchantmen"
+ },
+ {
+  "text": "Exceptionally strong thread harvested from giant spiders",
+  "count": 1,
+  "ctx": ",description:\"Exceptionally strong thread harvested from giant spiders\",icon:\"🕸️\",category:\"combat\"},shadow_cloth:{id:\"shadow_cloth\",name:\"Shadow Cloth\",descrip"
+ },
+ {
+  "text": "Fires a volley of void-infused arrows dealing 2× damage.",
+  "count": 1,
+  "ctx": "description:\"Fires a volley of void-infused arrows dealing 2× damage.\",chance:.12,effect:{type:\"bonus_damage\",multiplier:2}}},void_amulet:{id:\"void_amulet\",name"
+ },
+ {
+  "text": "Forge a blade from void bars: crackling with dark energy",
+  "count": 1,
+  "ctx": "description:\"Forge a blade from void bars: crackling with dark energy\",skill:l.SMITHING,levelRequired:108,areaRequired:\"arcane\",baseInterval:10800,baseSkillXp:8"
+ },
+ {
+  "text": "Forge a starsilver carving knife for precision fletching",
+  "count": 1,
+  "ctx": "description:\"Forge a starsilver carving knife for precision fletching\",skill:l.SMITHING,levelRequired:72,baseInterval:5400,baseSkillXp:260,baseMasteryXp:32,gold"
+ },
+ {
+  "text": "grid-cols-1 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]",
+  "count": 1,
+  "ctx": "id gap-4\",x?\"grid-cols-1 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]\":\"grid-cols-1\"].join(\" \"),children:[o.jsx(nP,{areaId:e,starActions:k}),x&&o.jsx(z3,{areaId"
+ },
+ {
+  "text": "Grilled manta ray: only the finest chefs dare attempt it",
+  "count": 1,
+  "ctx": ",description:\"Grilled manta ray: only the finest chefs dare attempt it\",icon:\"🍽️\",category:\"food\"},wooden_arrows:{id:\"wooden_arrows\",name:\"Wooden Arrows\",descri"
+ },
+ {
+  "text": "Higher risk, higher reward. No selling, bank costs gold.",
+  "count": 1,
+  "ctx": ",description:\"Higher risk, higher reward. No selling, bank costs gold.\",icon:\"💀\",skulls:1,xpMultiplier:2,masteryXpMultiplier:1.5,fortuneBonus:.1,hpMultiplier:1,"
+ },
+ {
+  "text": "Jeweler's precision: 4% chance to triple crafting output",
+  "count": 1,
+  "ctx": "description:\"Jeweler's precision: 4% chance to triple crafting output\"}],baseSellPrice:130},exploration_gem:{id:\"exploration_gem\",name:\"Explorer's Opal\",descrip"
+ },
+ {
+  "text": "Magical craftsmanship: 15% chance for double crafting XP",
+  "count": 1,
+  "ctx": "description:\"Magical craftsmanship: 15% chance for double crafting XP\"},{targetSkill:l.SMITHING,effectType:\"free_resource\",chance:10,description:\"Arcane efficie"
+ },
+ {
+  "text": "Make gems with Jewelry, or earn a unique one at level 99",
+  "count": 1,
+  "ctx": "\"},children:\"Make gems with Jewelry, or earn a unique one at level 99\"})]}),e.jsxs(\"div\",{className:\"bg-obsidian-base rounded-lg p-4 border border-[rgba(100,130"
+ },
+ {
+  "text": "Master abundance enchantment. Always rolls 3 properties.",
+  "count": 1,
+  "ctx": "description:\"Master abundance enchantment. Always rolls 3 properties.\",skill:l.ENCHANTING,levelRequired:90,baseInterval:1e4,baseSkillXp:470,baseMasteryXp:50,cos"
+ },
+ {
+  "text": "Master knowledge enchantment. Always rolls 3 properties.",
+  "count": 1,
+  "ctx": "description:\"Master knowledge enchantment. Always rolls 3 properties.\",skill:l.ENCHANTING,levelRequired:90,baseInterval:1e4,baseSkillXp:470,baseMasteryXp:50,cos"
+ },
+ {
+  "text": "Mastery provides unique bonuses including fail immunity.",
+  "count": 1,
+  "ctx": "passively.\",\"Mastery provides unique bonuses including fail immunity.\"]},{type:\"added\",title:\"Added\",items:[\"Gradual stamina drain: drains smoothly during actio"
+ },
+ {
+  "text": "No commerce building in current area: sells fall back to",
+  "count": 1,
+  "ctx": ",{children:[\"No commerce building in current area: sells fall back to\",\" \",e.jsx(\"strong\",{children:\"Treasury at 0.5×\"}),\". Build a Merchants' Trade Post here f"
+ },
+ {
+  "text": "No items to enchant. Craft or loot some equipment first.",
+  "count": 1,
+  "ctx": "\",{children:\"No items to enchant. Craft or loot some equipment first.\"})}):o.jsxs(\"div\",{className:\"flex-1 overflow-y-auto space-y-3 pr-1 max-h-[60vh]\",children"
+ },
+ {
+  "text": "Obtained from: Woodcutting, any tree (1 in 512 per chop)",
+  "count": 1,
+  "ctx": "\"},children:\"Obtained from: Woodcutting, any tree (1 in 512 per chop)\"})]})]}),e.jsx(\"p\",{className:\"text-[10px] italic\",style:{color:\"var(--text-muted)\"},child"
+ },
+ {
+  "text": "Once earned, they persist through every future prestige.",
+  "count": 1,
+  "ctx": "\"},children:\"Once earned, they persist through every future prestige.\"})]}),children:e.jsx(\"span\",{className:\"cursor-help text-xs font-normal rounded-full borde"
+ },
+ {
+  "text": "One of the Broodmother's young, still too small to bite.",
+  "count": 1,
+  "ctx": "description:\"One of the Broodmother's young, still too small to bite.\",source:{kind:\"dungeon\",dungeonId:\"spiders_lair\"},hoursPerPet:Go},pet_elder_dragon:{id:\"pe"
+ },
+ {
+  "text": "Out of stamina. Rest or eat to recover, then it resumes.",
+  "count": 1,
+  "ctx": ",no_stamina:\"Out of stamina. Rest or eat to recover, then it resumes.\",stamina_rest:\"Resting to recover stamina. Resumes on its own.\",area_unavailable:\"This act"
+ },
+ {
+  "text": "Pets follow you on the skill panel and the dungeon card.",
+  "count": 1,
+  "ctx": "ded\",items:[\"Pets follow you on the skill panel and the dungeon card.\",\"Pets show in the Loot tab, in every loot table and in the wiki, with their odds.\",\"Welco"
+ },
+ {
+  "text": "Territory warnings now describe real, reachable threats.",
+  "count": 1,
+  "ctx": "xed\",items:[\"Territory warnings now describe real, reachable threats.\"]}]},{version:\"2.20.10\",date:\"2026-06-11\",title:\"v2.20.10 — Chronicle, Unclogged\",sections"
+ },
+ {
+  "text": "The void whispers through you, shredding enemy defenses.",
+  "count": 1,
+  "ctx": ",description:\"The void whispers through you, shredding enemy defenses.\",icon:\"🌑\",levelRequired:100,bpCostPerAction:15,effects:[{stat:\"penetration\",value:.15}]},"
+ },
+ {
+  "text": "Three new mastery achievements at levels 90, 95, and 99.",
+  "count": 1,
+  "ctx": "r Jewelry.',\"Three new mastery achievements at levels 90, 95, and 99.\",\"Nine new daily and weekly tasks built around mastery milestones and area discovery perce"
+ },
+ {
+  "text": " (Merchants' and Faction Trade Posts: sell-rate bonuses),",
+  "count": 1,
+  "ctx": "ommerce\"}),\" (Merchants' and Faction Trade Posts: sell-rate bonuses),\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"shop\"}),\" (per-area b"
+ },
+ {
+  "text": ": Ultimate challenges (100% completion, all skills maxed)",
+  "count": 1,
+  "ctx": "Diamond\"}),\": Ultimate challenges (100% completion, all skills maxed)\"]})]})]}),e.jsxs(\"div\",{className:\"flex flex-wrap gap-1\",children:[e.jsxs(\"button\",{onClic"
+ },
+ {
+  "text": "• Achievement · Skill Tree · Shop (permanent + temporary)",
+  "count": 1,
+  "ctx": ",{children:\"• Achievement · Skill Tree · Shop (permanent + temporary)\"}),e.jsx(\"li\",{children:\"• Agility Passive · Gems · Enchantment\"})]})]})]}),e.jsxs(\"div\",{"
+ },
+ {
+  "text": "• Socket up to 3 gems simultaneously for powerful bonuses",
+  "count": 1,
+  "ctx": ",{children:\"• Socket up to 3 gems simultaneously for powerful bonuses\"}),e.jsx(\"li\",{children:\"• Gems persist across prestiges (permanent progression)\"})]})]}),"
+ },
+ {
+  "text": "• Use the search and filter options to find items quickly",
+  "count": 1,
+  "ctx": ",{children:\"• Use the search and filter options to find items quickly\"})]})]}),e.jsx(\"p\",{className:\"text-[10px] italic\",style:{color:\"var(--text-muted)\"},child"
+ },
+ {
+  "text": "+1 concurrent action slot: run more skills simultaneously",
+  "count": 1,
+  "ctx": "escription:\"+1 concurrent action slot: run more skills simultaneously\",icon:\"⚡\",category:gt.UNLOCKS,cost:{prestigePoints:75},reward:{featureId:\"extra_action_slo"
+ },
+ {
+  "text": "A blade forged from void bars, crackling with dark energy",
+  "count": 1,
+  "ctx": "escription:\"A blade forged from void bars, crackling with dark energy\",icon:\"⚔️\",slot:\"mainHand\",levelRequired:100,skillRequired:l.COMBAT,toolFor:l.COMBAT,comba"
+ },
+ {
+  "text": "A bronze helmet imbued with bone magic, prized by traders",
+  "count": 1,
+  "ctx": "description:\"A bronze helmet imbued with bone magic, prized by traders\",icon:\"🪖✨\",category:\"enchanted\"},enchanted_gauntlets:{id:\"enchanted_gauntlets\",name:\"Ench"
+ },
+ {
+  "text": "A compact bow made from oak wood, quick to draw in combat",
+  "count": 1,
+  "ctx": "description:\"A compact bow made from oak wood, quick to draw in combat\",icon:\"🏹\",slot:\"mainHand\",levelRequired:10,skillRequired:l.FLETCHING,toolFor:l.COMBAT,com"
+ },
+ {
+  "text": "Add a sturdy roof using quality timber and iron supports.",
+  "count": 1,
+  "ctx": "escription:\"Add a sturdy roof using quality timber and iron supports.\",skill:l.CONSTRUCTION,levelRequired:30,baseInterval:10530,baseSkillXp:120,baseMasteryXp:22"
+ },
+ {
+  "text": "Agility passive bonus at lv115: +20% global action speed.",
+  "count": 1,
+  "ctx": "rom 15%).\",\"Agility passive bonus at lv115: +20% global action speed.\",\"Agility passive bonus at lv120: +22% global action speed (capstone).\",\"Completion Log sk"
+ },
+ {
+  "text": "Altar (offer bones) no longer deals damage to the player.",
+  "count": 1,
+  "ctx": " attacks.\",\"Altar (offer bones) no longer deals damage to the player.\",\"Altar action no longer drains Blessing Points.\",\"Dungeon area requirement now checks the"
+ },
+ {
+  "text": "Architect's efficiency: 2% chance for instant woodcutting",
+  "count": 1,
+  "ctx": "escription:\"Architect's efficiency: 2% chance for instant woodcutting\"},{targetSkill:l.MINING,effectType:\"double_xp\",chance:10,description:\"Structural insight: "
+ },
+ {
+  "text": "Chop trees to gather logs for Construction and Fletching.",
+  "count": 1,
+  "ctx": "ODCUTTING]:\"Chop trees to gather logs for Construction and Fletching.\",[l.MINING]:\"Mine ore and stone for Smithing and Construction.\",[l.SMITHING]:\"Smelt bars a"
+ },
+ {
+  "text": "Combat lv100: Void Shade — damage 90, drops void essence.",
+  "count": 1,
+  "ctx": "mina 100.\",\"Combat lv100: Void Shade — damage 90, drops void essence.\",\"Combat lv108: Primordial Beast — damage 120, drops primordial soul.\",\"Combat lv115: Void"
+ },
+ {
+  "text": "Cooking lv115: Leviathan Steak — Health 180, Stamina 100.",
+  "count": 1,
+  "ctx": "mina 120.\",\"Cooking lv115: Leviathan Steak — Health 180, Stamina 100.\",\"Combat lv100: Void Shade — damage 90, drops void essence.\",\"Combat lv108: Primordial Bea"
+ },
+ {
+  "text": "Crystal ore the Exiled have mined from dangerous caverns.",
+  "count": 1,
+  "ctx": "description:\"Crystal ore the Exiled have mined from dangerous caverns.\",icon:\"💎\",factionId:\"exiled\",tier:\"high\",cost:1500,dailyStock:1,reward:{resources:[{id:\"c"
+ },
+ {
+  "text": "Default area structures always survive territory changes.",
+  "count": 1,
+  "ctx": "rds them.\",\"Default area structures always survive territory changes.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Wiki descriptions for the revived enchantments now "
+ },
+ {
+  "text": "details>summary:first-of-type:not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "inert] *)',\"details>summary:first-of-type:not([inert]):not([inert] *)\",\"details:not([inert]):not([inert] *)\"],Rl=gx.join(\",\"),fx=typeof Element>\"u\",Ro=fx?functi"
+ },
+ {
+  "text": "Equipment: Void Shield (offHand, lv100) — +10% Combat XP.",
+  "count": 1,
+  "ctx": "ombat XP.\",\"Equipment: Void Shield (offHand, lv100) — +10% Combat XP.\",\"Equipment: Void Bow (mainHand, lv100) — −8% Combat speed, +10% Combat XP.\",\"Equipment: V"
+ },
+ {
+  "text": "Existing tier progress carries over to the unified panel.",
+  "count": 1,
+  "ctx": "ng Board.\",\"Existing tier progress carries over to the unified panel.\",\"New players get the tier-1 bonus the moment they enter an area.\",\"Default structures don"
+ },
+ {
+  "text": "Faction shops rotate which resources they want each week.",
+  "count": 1,
+  "ctx": "ts\",items:[\"Faction shops rotate which resources they want each week.\",\"Wanted this week sells at full price; last week's set on cooldown at 0.7×.\",\"Other accep"
+ },
+ {
+  "text": "Failed to load save file. Please check the file is valid.",
+  "count": 1,
+  "ctx": "atch{alert(\"Failed to load save file. Please check the file is valid.\")}},x.readAsText(d)},t.click()},className:\"tinted-chip w-full px-4 py-2 font-semibold\",sty"
+ },
+ {
+  "text": "Forge a dragonscale fishing rod: nothing escapes its line",
+  "count": 1,
+  "ctx": "escription:\"Forge a dragonscale fishing rod: nothing escapes its line\",skill:l.SMITHING,levelRequired:95,baseInterval:6750,baseSkillXp:550,baseMasteryXp:58,gold"
+ },
+ {
+  "text": "Forge steel and starsilver equipment for the elite guard.",
+  "count": 1,
+  "ctx": "escription:\"Forge steel and starsilver equipment for the elite guard.\",loreText:'The Commander has taken note. \"We need arms, not words. Can your hammer match y"
+ },
+ {
+  "text": "Gauntlets plated in wyrmscale, lined with starsilver mesh",
+  "count": 1,
+  "ctx": "description:\"Gauntlets plated in wyrmscale, lined with starsilver mesh\",icon:\"🐲\",slot:\"gloves\",levelRequired:82,skillRequired:l.CRAFTING,setId:\"wyrmscale_set\",c"
+ },
+ {
+  "text": "Lightweight boots crafted from agility tokens and leather",
+  "count": 1,
+  "ctx": "description:\"Lightweight boots crafted from agility tokens and leather\",icon:\"👟\",category:\"equipment\"},agility_cape:{id:\"agility_cape\",name:\"Agility Cape\",descr"
+ },
+ {
+  "text": "Multiple bug fixes for RESET, achievements, and tutorial.",
+  "count": 1,
+  "ctx": " second).\",\"Multiple bug fixes for RESET, achievements, and tutorial.\"]},{type:\"added\",title:\"Added\",items:[\"Tutorial system: 11-step guided tutorial for new pl"
+ },
+ {
+  "text": "No food in inventory or bank. Cook some to fill the slot.",
+  "count": 1,
+  "ctx": "},children:\"No food in inventory or bank. Cook some to fill the slot.\"}):C.map(b=>{const x=G(b.id),F=ne(b.id),u=b.id===r;return e.jsxs(\"button\",{type:\"button\",o"
+ },
+ {
+  "text": "No signature configured yet: reserved for a future update",
+  "count": 1,
+  "ctx": "escription:\"No signature configured yet: reserved for a future update\";return e.jsxs(\"tr\",{className:l<s.length-1?\"border-b border-[#0a1222]/60\":\"\",children:[e."
+ },
+ {
+  "text": "Pale sedimentary rock found in abundance near settlements",
+  "count": 1,
+  "ctx": "escription:\"Pale sedimentary rock found in abundance near settlements\",skill:l.MINING,levelRequired:15,areaRequired:\"home\",baseInterval:4725,baseSkillXp:30,base"
+ },
+ {
+  "text": "Persists across prestiges — your discoveries are forever.",
+  "count": 1,
+  "ctx": "resholds.\",\"Persists across prestiges — your discoveries are forever.\"]},{type:\"added\",title:\"Added\",items:[\"Completion Log modal with 8 tabs: All, Resources, A"
+ },
+ {
+  "text": "Reach a higher level of {skill} proficiency for {issuer}.",
+  "count": 1,
+  "ctx": "ionPattern:\"Reach a higher level of {skill} proficiency for {issuer}.\",objectiveSlots:[{type:\"reach_level\",difficultyTier:\"low\"}],issuerType:\"guild\"}],$c={gathe"
+ },
+ {
+  "text": "Reach level 50 in any skill within the first hour of play",
+  "count": 1,
+  "ctx": "escription:\"Reach level 50 in any skill within the first hour of play\",category:he.SPECIAL,tier:me.PLATINUM,icon:\"⚡\",conditions:[{type:\"custom\",targetValue:1}],"
+ },
+ {
+  "text": "Required to fish. Equip in your main hand before Fishing.",
+  "count": 1,
+  "ctx": "description:\"Required to fish. Equip in your main hand before Fishing.\",icon:\"🎣\",category:je.RESOURCES,itemType:we.SINGLE_RESOURCE,cost:{gold:50},reward:{resour"
+ },
+ {
+  "text": "Reroll Addict achievement (Silver): Reroll gems 15 times.",
+  "count": 1,
+  "ctx": " 25 gems.\",\"Reroll Addict achievement (Silver): Reroll gems 15 times.\",\"Perfect Gem achievement (Platinum): Own a gem with all 3 attributes at Tier 4.\",\"Triple "
+ },
+ {
+  "text": "The Exiled stop checking their weapons when you approach.",
+  "count": 1,
+  "ctx": "xiled:{1e3:\"The Exiled stop checking their weapons when you approach.\",3e3:\"An Exiled elder says your name without contempt.\",6e3:\"The Exiled share their fierce"
+ },
+ {
+  "text": "The Merchants begin including your name in their ledgers.",
+  "count": 1,
+  "ctx": "hants:{1e3:\"The Merchants begin including your name in their ledgers.\",3e3:\"Word spreads among merchant caravans: you are a reliable partner.\",6e3:\"The Merchant"
+ },
+ {
+  "text": "The quest board opens when you first reach Coastal Haven.",
+  "count": 1,
+  "ctx": "\",style:{color:\"var(--text-muted)\"},children:\"The quest board opens when you first reach Coastal Haven.\"})})}export{Me as QuestBoardModal,Qe as buildRepHints};\n"
+ },
+ {
+  "text": "The Timeline shows your most recent events, newest first.",
+  "count": 1,
+  "ctx": "all kept.\",\"The Timeline shows your most recent events, newest first.\"]}]},{version:\"2.20.9\",date:\"2026-06-11\",title:\"v2.20.9 — Gem Labels, Aligned\",sections:[{"
+ },
+ {
+  "text": "this hasn't been initialised - super() hasn't been called",
+  "count": 1,
+  "ctx": "renceError(\"this hasn't been initialised - super() hasn't been called\");return e}function wx(){try{var e=!Boolean.prototype.valueOf.call(Reflect.construct(Boole"
+ },
+ {
+  "text": "Toast stack capped at 3 (was 5) to keep the corner clean.",
+  "count": 1,
+  "ctx": "sessions.\",\"Toast stack capped at 3 (was 5) to keep the corner clean.\",\"Stellar Particles cosmetic now has an ambient fireworks mode: when action reward pills a"
+ },
+ {
+  "text": "Token Signet (Jewelry 100), made from Exploration Tokens.",
+  "count": 1,
+  "ctx": "progress.\",\"Token Signet (Jewelry 100), made from Exploration Tokens.\",\"Golden Feast (Cooking 108), made from Golden Fish.\",\"Relic Ring (Crafting 108), made fro"
+ },
+ {
+  "text": "Travelling to new regions, which takes real time and food",
+  "count": 1,
+  "ctx": "reas\",text:\"Travelling to new regions, which takes real time and food\"},factions_intro:{label:\"Factions\",text:\"How your actions shift faction presence and your "
+ },
+ {
+  "text": "Your food will get you back up when your health recovers.",
+  "count": 1,
+  "ctx": "reason:y?B?\"Your food will get you back up when your health recovers.\":\"No food equipped. Equip food, or fight again when your health recovers.\":\"You can fight "
+ },
+ {
+  "text": " apply. Check the Mobs tab for each mob's vulnerabilities.",
+  "count": 1,
+  "ctx": "tantTo\"}),\" apply. Check the Mobs tab for each mob's vulnerabilities.\"]})]}),e.jsxs(\"div\",{className:\"mb-3\",children:[e.jsx(\"p\",{className:\"text-xs font-semibol"
+ },
+ {
+  "text": " shop upgrades, prestige perks, and Treasury Capacity gems",
+  "count": 1,
+  "ctx": "ansion\"}),\" shop upgrades, prestige perks, and Treasury Capacity gems\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": " Your buildings stand, protected by Building Preservation.",
+  "count": 1,
+  "ctx": "preserved?\" Your buildings stand, protected by Building Preservation.\":(e.destroyedCount??0)>0?` ${e.destroyedCount} of your buildings there ${e.destroyedCount="
+ },
+ {
+  "text": ". These accumulate over time and persist across prestiges.",
+  "count": 1,
+  "ctx": "onuses\"}),\". These accumulate over time and persist across prestiges.\"]}),e.jsx(\"div\",{className:\"overflow-x-auto\",children:e.jsxs(\"table\",{className:\"w-full te"
+ },
+ {
+  "text": "[CloudSave] Rejected cloud save: NOT syncing this session:",
+  "count": 1,
+  "ctx": "ole.error(\"[CloudSave] Rejected cloud save: NOT syncing this session:\",u.errors),\"refused\"):u.decision===\"apply\"?(u.warnings.length>0&&console.warn(\"[CloudSave]"
+ },
+ {
+  "text": "• Auto-resume from resource checks also respects the limit",
+  "count": 1,
+  "ctx": "{children:\"• Auto-resume from resource checks also respects the limit\"})]})]}),e.jsxs(\"p\",{className:\"text-[10px] italic\",style:{color:\"var(--text-muted)\"},chil"
+ },
+ {
+  "text": "• Prestiging your class's primary skill evolves your class",
+  "count": 1,
+  "ctx": "{children:\"• Prestiging your class's primary skill evolves your class\"}),e.jsx(\"li\",{children:\"• Every other skill, your mastery, gear, and bank are untouched\"}"
+ },
+ {
+  "text": "+6% Crafting XP; 8% of Crafting XP also goes to Enchanting",
+  "count": 1,
+  "ctx": "scription:\"+6% Crafting XP; 8% of Crafting XP also goes to Enchanting\",icon:\"✨\",skill:l.CRAFTING,tier:ne.TIER_4,cost:2,levelRequired:75,prerequisites:[\"cr_resou"
+ },
+ {
+  "text": "A blade forged from void bars, crackling with dark energy.",
+  "count": 1,
+  "ctx": "scription:\"A blade forged from void bars, crackling with dark energy.\",icon:\"⚔️\",category:\"equipment\"},void_shield:{id:\"void_shield\",name:\"Void Shield\",descript"
+ },
+ {
+  "text": "A flexible longbow made from willow, favored for its range",
+  "count": 1,
+  "ctx": "escription:\"A flexible longbow made from willow, favored for its range\",icon:\"🏹\",slot:\"mainHand\",levelRequired:25,skillRequired:l.FLETCHING,toolFor:l.COMBAT,com"
+ },
+ {
+  "text": "A vein of dense stormforge ore shot through with lightning",
+  "count": 1,
+  "ctx": "scription:\"A vein of dense stormforge ore shot through with lightning\",skill:l.MINING,levelRequired:85,areaRequired:\"caverns\",baseInterval:12150,baseSkillXp:350"
+ },
+ {
+  "text": "Allied: Verdant Accord · Hostile: Merchants, Iron Vanguard",
+  "count": 1,
+  "ctx": ",children:\"Allied: Verdant Accord · Hostile: Merchants, Iron Vanguard\"})]}),e.jsxs(\"tr\",{children:[e.jsx(\"td\",{className:\"py-1 pr-2\",style:{color:\"rgba(252,165,"
+ },
+ {
+  "text": "An array of source files must be passed with any new Howl.",
+  "count": 1,
+  "ctx": "ole.error(\"An array of source files must be passed with any new Howl.\");return}t.init(e)};_.prototype={init:function(e){var t=this;return r.ctx||A(),t._autoplay"
+ },
+ {
+  "text": "Auto-sell pays the conflict price too, online and offline.",
+  "count": 1,
+  "ctx": " do not.\",\"Auto-sell pays the conflict price too, online and offline.\",\"Bird Nests sell for 100 gold, up from 5.\",\"Items now equip with the skill and level that"
+ },
+ {
+  "text": "Choose a new race. Respecs cost Prestige Points. You have ",
+  "count": 1,
+  "ctx": "children:a?`Choose a new race. Respecs cost Prestige Points. You have ${j} PP available.`:\"Choose a race that shapes your heritage and innate abilities. This is"
+ },
+ {
+  "text": "Chop trees, mine ores, battle enemies, and craft equipment",
+  "count": 1,
+  "ctx": ",children:\"Chop trees, mine ores, battle enemies, and craft equipment\"})]}),e.jsxs(\"div\",{className:\"bg-obsidian-base rounded-lg p-4 border border-[rgba(100,130"
+ },
+ {
+  "text": "Coastal, Forest, Mountain, Desert, Caverns, Arcane Sanctum",
+  "count": 1,
+  "ctx": ",children:\"Coastal, Forest, Mountain, Desert, Caverns, Arcane Sanctum\"})]}),e.jsxs(\"li\",{children:[\"• The event lasts \",e.jsx(\"strong\",{style:{color:\"rgba(250,2"
+ },
+ {
+  "text": "compositionstart focusout keydown keypress keyup mousedown",
+  "count": 1,
+  "ctx": "ionStart\",\"compositionstart focusout keydown keypress keyup mousedown\".split(\" \"));zt(\"onCompositionUpdate\",\"compositionupdate focusout keydown keypress keyup m"
+ },
+ {
+  "text": "Cooking 120: Auto-eat restores +15% more HP from all food.",
+  "count": 1,
+  "ctx": "od item.\",\"Cooking 120: Auto-eat restores +15% more HP from all food.\",\"Fishing 120: Auto-eat restores +30% more HP from tier-100 fish (Void Fish, Grand Feast, "
+ },
+ {
+  "text": "Cooking lv100: Cooked Void Fish — Health 100, Stamina 110.",
+  "count": 1,
+  "ctx": "ng 115).\",\"Cooking lv100: Cooked Void Fish — Health 100, Stamina 110.\",\"Cooking lv108: Grand Feast — uses 2× raw void fish + 1× raw abyssal carp, yields 3 porti"
+ },
+ {
+  "text": "Eats when HP drops below 30% · Basic, yours from the start",
+  "count": 1,
+  "ctx": "30%\",desc:\"Eats when HP drops below 30% · Basic, yours from the start\"},{tier:1,threshold:\"50%\",desc:\"Eats when HP drops below 50% · Improved, 5,000g at Combat "
+ }
+]

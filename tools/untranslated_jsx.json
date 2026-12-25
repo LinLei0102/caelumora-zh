@@ -1,0 +1,552 @@
+[
+ {
+  "text": "operationMomentum",
+  "count": 2,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "Make gems with Jewelry, or reach level 99 in any skill for a unique gem.",
+  "count": 2,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "Gem Cutting Precision",
+  "count": 2,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "${window.__T(\"Craft a Basic Belt (Crafting \",\"制作一条基础腰带（制作 \")}${zt}) and equip it to unlock tool slots.",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "YouTube",
+  "count": 1,
+  "file": "assets\\CreditsModal-CSZYYKXs.js"
+ },
+ {
+  "text": "SoundCloud",
+  "count": 1,
+  "file": "assets\\CreditsModal-CSZYYKXs.js"
+ },
+ {
+  "text": "Jaime Zen",
+  "count": 1,
+  "file": "assets\\CreditsModal-CSZYYKXs.js"
+ },
+ {
+  "text": "“Dá licença que sou parente da vítima”",
+  "count": 1,
+  "file": "assets\\CreditsModal-CSZYYKXs.js"
+ },
+ {
+  "text": "${window.__T(\"Last week's sell at \",\"上周售价为 \")}${Q.cooldown}x.",
+  "count": 1,
+  "file": "assets\\FactionShopPanel-CDOi7_37.js"
+ },
+ {
+  "text": "${window.__T(\"Other goods they take sell at \",\"他们收购的其他货物售价为 \")}${Q.discount}x.",
+  "count": 1,
+  "file": "assets\\FactionShopPanel-CDOi7_37.js"
+ },
+ {
+  "text": "${window.__T(\"Selling is turned off in \",\"出售功能已在…中关闭\")}${Ne[i].name} mode.",
+  "count": 1,
+  "file": "assets\\FactionShopPanel-CDOi7_37.js"
+ },
+ {
+  "text": "${window.__T(\"Need \",\"需要 \")}${C(S)}${window.__T(\" more gold.\",\" 更多金币。\")}${k?window.__T(\" Sell items in the Treasury (B).\",\" 在金库中出售物品（B）。\"):\"\"}",
+  "count": 1,
+  "file": "assets\\index-DyCo0gY8.js"
+ },
+ {
+  "text": "MEMBER",
+  "count": 1,
+  "file": "assets\\ReputationTab-Cco1lCaM.js"
+ },
+ {
+  "text": "English",
+  "count": 1,
+  "file": "assets\\SettingsModal-DI-ccu0d.js"
+ },
+ {
+  "text": "RESET",
+  "count": 1,
+  "file": "assets\\SettingsModal-DI-ccu0d.js"
+ },
+ {
+  "text": "Shift+S",
+  "count": 1,
+  "file": "assets\\SettingsModal-DI-ccu0d.js"
+ },
+ {
+  "text": "Shift+Q",
+  "count": 1,
+  "file": "assets\\SettingsModal-DI-ccu0d.js"
+ },
+ {
+  "text": " (Shift+S)",
+  "count": 1,
+  "file": "assets\\TutorialModal-BCTXgUM2.js"
+ },
+ {
+  "text": "eatInterval = max(1000, 6000 × (1 − totalSpeedBonus))",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "1 second",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "evasion / (evasion + mob accuracy)",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "base × (1 + overflow/200)",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "multi-wave encounters",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "1 in 50",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "Tip: Higher-tier cooked food restores more HP. Keep a healthy stock before long combat sessions.",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "1.5x damage",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "1.0x damage",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "0.75x damage",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "weakTo",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "resistantTo",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "HP-based",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "attackInterval = weapon's attackSpeed (e.g. 2000 ms for swords)",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "damagePerHit = attackPower × styleMultiplier × hitChance",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "killTime ≈ enemyHP / averageDamagePerAttack",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "healAmount = floor(damageDealt × lifestealPercent)",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "evasionChance = evasion / (evasion + mobAccuracy)",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "0 damage",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "levelRequired × 1.2",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "damage = baseDamage × (1 - reduction)",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "overflow = penetration - armor",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "damage = baseDamage × (1 + overflow / 200)",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "Sub-Skill",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "damage = damage × (1 - totalDR)",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "1 damage",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "80 armor",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "50 evasion",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "60 accuracy",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "0 penetration",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "45.5% dodge chance",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "  Armor: 80 / (80 + 100) = 44.4% reduction",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "56 damage",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "100 penetration",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "Overflow: 100 - 80 = 20",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "110 damage",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "${window.__T(\"No page for \\\"\",\"无页面：\\\"\")}${e}\".",
+  "count": 1,
+  "file": "assets\\WikiModal-DXovskkj.js"
+ },
+ {
+  "text": "${window.__T(\"No matches for \\\"\",\"没有匹配「\")}${s}\" on this tab.",
+  "count": 1,
+  "file": "assets\\wikiSearch-D1h1Qt0V.js"
+ },
+ {
+  "text": "${window.__T(\"Lv \",\"等级 \")}${t.level}: ${t.label}${t.level>R?window.__T(\" (prestige)\",\"（转生）\"):\"\"}",
+  "count": 1,
+  "file": "assets\\WikiSkillsTab-BX8prG_z.js"
+ },
+ {
+  "text": "Tip: Assign assistants to your highest-mastery skills for faster bond leveling.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Tip: Switch between unlocked skins via the inventory button in the bottom-right of the screen.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "† Bonus applies only to the discovery's source skill. The \"Max Total\" figure is the cap if every source skill independently maxed its discoveries, so no single skill can reach the full aggregate alone. (Milestones, for example, cap at 6.75% per skill: 9 thresholds × 0.75%, even though the aggregate across all 13 skills is far larger.)",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Removes all enchantment properties from an enchanted item, resetting its reroll count to 0. This lets you re-enchant the item from scratch at base cost instead of the escalating reroll cost.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Crystallized Aether is sky-magic that only forms inside the Arcane Sanctum. Endgame Enchanting (lv70+ crafts) consumes it. Stored as a regular inventory item with no top-level cap, drains from backpack first then bank, like every other Enchanting cost.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "v2.14.0: per-source income rebalance: action 0.15×, skill tree 0.25×, gem 0.20×, mob loot 0.30×, dungeon 0.40×, achievement 1.0×. Selling at a Trade Post is the bigger gold path; per-action drops are smaller now.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "NOT",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Boost to Item's Bonuses",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Not on the accepted-pool list",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "The buy catalog unlocks in four tiers as your reputation climbs. Each faction sells resource packs, and at the top tier a signature exclusive item. A Market built in the area takes 10% off these prices at tier 2 and 30% off at tier 3.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Each guild is aligned to one faction. Reputation gains flow between them automatically:",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Tip: The Verdant Accord–Black Market alliance makes them efficient to grind together. The Merchants–Iron Vanguard alliance is ideal for trade/industrial builds.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Hardcore and Insano disable item selling: gold flows in entirely through faction trade, drops, and quest rewards. Bank deposits also cost gold in both harder modes.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "15 second",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "three character gem slots",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Infusion converts raw gem materials into a gem whose SKILL TYPE is chosen at random from the twelve non-Jewelry skills: you pick the quality, not the type. The tier below is a FLOOR, not the whole result: every attribute on the gem still rolls its own tier, and infusion raises any roll that lands under the floor.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Mining, Fishing and Combat have their own chance at a gem material on each action. It is separate from the Gem Table that mid-level mobs can land on (see Loot Drops & RDT):",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Drop Item",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Mastery bonus: +0.5% per 10 mastery levels (max +5%). Gem \"Shard Magnetism\" attribute adds further bonus.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Tip: you pick the quality, never the skill. A gem's synergy effects only roll while you act in the skills they target, so an infusion that lands on a skill you never train is salvage fodder, so budget your materials for the misses.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "• A guarantee gives your first copy only. After that the item drops at its normal rate.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Item",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "• The first copy of a drop-table or tertiary drop you've never found goes to your backpack, or to your bank if the backpack is full. It is never auto-sold. Gem materials are not covered.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Gem materials",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "• A pet is not an item: it never takes a backpack slot and can't be sold. Finding one you already have just adds to its count.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Per-Ore Tuning",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Gem travel speed",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "• Minimum 1 of each food item required regardless of reductions",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Composiia",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Guilherme Bernardes",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "min(100%, efficiency + prestige offline bonus)",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "• Mastery XP (milestones fire when you return)",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "• Faction presence (Living World keeps advancing: check the Territory Status panel on return)",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Prestige Points (PP) are earned by leveling skills from level 100 after prestiging. Each level from 100–120 grants PP. Spend them on permanent upgrades that persist through future prestiges.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "• Each available slot expires over time: let them lapse, or pay gold to refresh a slot to a new procedural roll",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Cross-Skill XP",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "15 minutes",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Statistics are all-time and persist through prestige.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Tip: Tasks are the primary gold source: prioritize completing them daily. Hard tasks may also grant temporary boost rewards (30 min to 2 hr).",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Each milestone unlocks a tutorial step explaining a new system:",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "XP(lv) = Σ floor((i-1 + 300 · 2^(i/7)) / 4) for i=1 to lv-1",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Gem Lifecycle",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Gems are not a random action drop. There are exactly two faucets: reaching level 99 in a skill grants that skill's gem, and the Jewelry skill infuses one from raw gem materials. Each skill has its own gem type with attributes tailored to it. A gem normally carries three attributes (one fixed for its type, plus two rolled from that type's pool) and a few sources add a bonus fourth or fifth.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "1. Acquire",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "2. Socket",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "3. Merge",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "4. Reroll",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "5. Salvage",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Tier is rolled per ATTRIBUTE, not per gem: one gem can hold a T4 and a T1 side by side. Tier sets how large that attribute's value rolls, never how many attributes the gem has (Action Speed rolls 3–5% at T1 and 13–15% at T4). Prestiging shifts the roll away from T1.",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Gem Mechanics",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "per-skill evolution",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "${kt[a]}+",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "Structures survive prestige: permanent meta-progression",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ }
+]

@@ -1,0 +1,23 @@
+# 本地调试浏览器配置与依赖（重建前按 README 安装 acorn / lz-string）
+tools/edge-profile/
+tools/node_modules/
+
+# 内部工作记忆与临时探针输出
+.workbuddy/
+tools/tmp_*
+tools/*.log
+tools/dom_en.json
+tools/export_probe_out.json
+tools/exported_save.txt
+tools/exported_save_decoded.json
+tools/jslex_main.tsv
+backup/baseline/replay_*.txt
+backup/baseline/*_poc.png
+backup/baseline/zh_*.png
+save/endgame_preview.txt
+itch_page.html
+devlog_latest.html
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db

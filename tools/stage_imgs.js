@@ -1,0 +1,1 @@
+(() => { const stage=[...document.querySelectorAll("img")].filter(i=>{const r=i.getBoundingClientRect(); return r.width>40&&r.height>40}); return stage.map(i=>({src:i.getAttribute("src"),nw:i.naturalWidth,nh:i.naturalHeight,w:Math.round(i.getBoundingClientRect().width),h:Math.round(i.getBoundingClientRect().height),cls:i.className})).slice(0,20); })()

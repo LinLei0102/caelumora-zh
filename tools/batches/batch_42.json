@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "Master Chef",
+  "count": 5,
+  "ctx": "oodCooked\",targetValue:1}],order:1},{id:\"master_chef\",name:\"Master Chef\",description:\"Cook 100 food items\",category:he.PRODUCTION,tier:me.SILVER,icon:\"👨‍🍳\",cond"
+ },
+ {
+  "text": "Troll",
+  "count": 4,
+  "ctx": "et\",weight:5,minAmount:1,maxAmount:1}])},troll:{id:\"troll\",name:\"Troll\",description:\"A massive regenerating giant\",icon:\"🧟\",levelRequired:60,areaRequired:\"deser"
+ },
+ {
+  "text": "Goblin",
+  "count": 4,
+  "ctx": "weight:60,minAmount:1,maxAmount:2}])},goblin:{id:\"goblin\",name:\"Goblin\",description:\"A small, cunning creature\",icon:\"👺\",levelRequired:10,baseInterval:4050,base"
+ },
+ {
+  "text": "Warrior",
+  "count": 4,
+  "ctx": "kill:l.FISHING,targetValue:50}],order:12},{id:\"warrior\",name:\"Warrior\",description:\"Reach level 50 in Combat\",category:he.SKILLS,tier:me.GOLD,icon:\"⚔️\",conditio"
+ },
+ {
+  "text": "Bronze Hatchet",
+  "count": 4,
+  "ctx": "],icon:\"⛏️\"},bronze_hatchet:{id:\"bronze_hatchet\",name:\"Bronze Hatchet\",description:\"Forge a bronze woodcutting tool\",skill:l.SMITHING,levelRequired:10,baseInter"
+ },
+ {
+  "text": "Bronze Pickaxe",
+  "count": 4,
+  "ctx": "r)}const Ba={bronze_pickaxe:{id:\"bronze_pickaxe\",name:\"Bronze Pickaxe\",description:\"Forge a bronze mining tool\",skill:l.SMITHING,levelRequired:10,baseInterval:4"
+ },
+ {
+  "text": "Training Sword",
+  "count": 4,
+  "ctx": "nt:1}],icon:\"👔\"},combat_sword:{id:\"combat_sword\",name:\"Training Sword\",description:\"Forge a balanced combat weapon\",skill:l.CRAFTING,levelRequired:25,baseInterv"
+ },
+ {
+  "text": "Quality Fishing Rod",
+  "count": 4,
+  "ctx": "1}],icon:\"📿\"},fishing_rod:{id:\"fishing_rod\",name:\"Quality Fishing Rod\",description:\"Craft a well-balanced fishing rod\",skill:l.CRAFTING,levelRequired:20,baseInt"
+ },
+ {
+  "text": "Snipe",
+  "count": 3,
+  "ctx": "AT},{type:\"xp_gain\",value:.05}],specialAttack:{id:\"snipe\",name:\"Snipe\",description:\"A pinpoint shot that deals 3× damage.\",chance:.05,effect:{type:\"bonus_damage"
+ },
+ {
+  "text": "Warlord",
+  "count": 3,
+  "ctx": "nemiesDefeated\",targetValue:1e3}],order:3},{id:\"warlord\",name:\"Warlord\",description:\"Defeat 10,000 enemies\",category:he.COMBAT,tier:me.GOLD,icon:\"👑\",conditions:"
+ },
+ {
+  "text": "Void Bow",
+  "count": 3,
+  "ctx": "nt:1}],icon:\"🌲\"},fletch_void_bow:{id:\"fletch_void_bow\",name:\"Void Bow\",description:\"Carve a bow from void ash logs. It fires with uncanny precision.\",skill:l.FL"
+ },
+ {
+  "text": "Gold Band",
+  "count": 3,
+  "ctx": "t:1}],icon:\"💍\"},craft_gold_ring:{id:\"craft_gold_ring\",name:\"Gold Band\",description:\"Mount a polished gem on gold wire to create a finely wrought ring\",skill:l.J"
+ },
+ {
+  "text": "Basic Belt",
+  "count": 3,
+  "ctx": ",maxAmount:1}],icon:\"📿\"},basic_belt:{id:\"basic_belt\",name:\"Basic Belt\",description:\"Craft a basic tool belt from leather\",skill:l.CRAFTING,levelRequired:60,base"
+ },
+ {
+  "text": "Elder Wand",
+  "count": 3,
+  "ctx": ",maxAmount:1}],icon:\"🪄\"},elder_wand:{id:\"elder_wand\",name:\"Elder Wand\",description:\"Bind aurora logs to starsilver bars to make an ancient wand\",skill:l.CRAFTIN"
+ },
+ {
+  "text": "Frost Ward",
+  "count": 3,
+  "ctx": "}],icon:\"🌑\"},craft_frost_ward:{id:\"craft_frost_ward\",name:\"Frost Ward\",description:\"Forge a shield of living ice from frost crystals powered by a golem core\",sk"
+ },
+ {
+  "text": "Iron Boots",
+  "count": 3,
+  "ctx": ",maxAmount:1}],icon:\"🧤\"},iron_boots:{id:\"iron_boots\",name:\"Iron Boots\",description:\"Forge iron boots from iron bars\",skill:l.SMITHING,levelRequired:33,baseInter"
+ },
+ {
+  "text": "Orc Trophy",
+  "count": 3,
+  "ctx": ",maxAmount:1}],icon:\"🦺\"},orc_trophy:{id:\"orc_trophy\",name:\"Orc Trophy\",description:\"Craft a fearsome amulet from orc tusks and gold\",skill:l.CRAFTING,levelRequi"
+ },
+ {
+  "text": "Spirit Bow",
+  "count": 3,
+  "ctx": ",icon:\"🌿\"},fletch_spirit_bow:{id:\"fletch_spirit_bow\",name:\"Spirit Bow\",description:\"Carve a ghostly bow from ethereal spirit wood\",skill:l.FLETCHING,levelRequir"
+ },
+ {
+  "text": "Void Sword",
+  "count": 3,
+  "ctx": "}],icon:\"🥾\"},forge_void_sword:{id:\"forge_void_sword\",name:\"Void Sword\",description:\"Forge a blade from void bars: crackling with dark energy\",skill:l.SMITHING,l"
+ },
+ {
+  "text": "Astral Ring",
+  "count": 3,
+  "ctx": "icon:\"🔮\"},craft_astral_ring:{id:\"craft_astral_ring\",name:\"Astral Ring\",description:\"Set an astral crystal into a void bar band: amplifies all resource yields.\","
+ },
+ {
+  "text": "Copper Band",
+  "count": 3,
+  "ctx": "icon:\"🌈\"},craft_copper_ring:{id:\"craft_copper_ring\",name:\"Copper Band\",description:\"Shape gem shards and a silver setting into a simple copper ring\",skill:l.JEW"
+ },
+ {
+  "text": "Dark Amulet",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"🦺\"},dark_amulet:{id:\"dark_amulet\",name:\"Dark Amulet\",description:\"Craft a powerful amulet infused with dark essence\",skill:l.CRAFTING,levelReq"
+ },
+ {
+  "text": "Elder Staff",
+  "count": 3,
+  "ctx": "icon:\"🪄\"},craft_elder_staff:{id:\"craft_elder_staff\",name:\"Elder Staff\",description:\"Forge the ultimate magical weapon from aetherite bars and aurora logs\",skill"
+ },
+ {
+  "text": "Gold Amulet",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"📿\"},gold_amulet:{id:\"gold_amulet\",name:\"Gold Amulet\",description:\"Craft a luxurious amulet from gold\",skill:l.CRAFTING,levelRequired:40,baseIn"
+ },
+ {
+  "text": "Iron Dagger",
+  "count": 3,
+  "ctx": "Amount:1}],icon:\"⚔️\"},iron_dagger:{id:\"iron_dagger\",name:\"Iron Dagger\",description:\"Forge a short iron dagger for quick strikes\",skill:l.SMITHING,levelRequired:"
+ },
+ {
+  "text": "Iron Hammer",
+  "count": 3,
+  "ctx": "Amount:1}],icon:\"🗡️\"},iron_hammer:{id:\"iron_hammer\",name:\"Iron Hammer\",description:\"Forge a heavier iron smithing hammer\",skill:l.SMITHING,levelRequired:25,base"
+ },
+ {
+  "text": "Iron Helmet",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"🥾\"},iron_helmet:{id:\"iron_helmet\",name:\"Iron Helmet\",description:\"Forge a sturdy iron helmet\",skill:l.SMITHING,levelRequired:32,baseInterval:4"
+ },
+ {
+  "text": "Iron Shield",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"🦺\"},iron_shield:{id:\"iron_shield\",name:\"Iron Shield\",description:\"Forge a solid iron shield\",skill:l.SMITHING,levelRequired:28,baseInterval:40"
+ },
+ {
+  "text": "Master Belt",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"🪢\"},master_belt:{id:\"master_belt\",name:\"Master Belt\",description:\"Craft the ultimate tool belt from dragon materials\",skill:l.CRAFTING,levelRe"
+ },
+ {
+  "text": "Mystic Wand",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"🪄\"},mystic_wand:{id:\"mystic_wand\",name:\"Mystic Wand\",description:\"Carve a slender wand from maple logs and set it with an iron bar\",skill:l.CR"
+ },
+ {
+  "text": "Shadow Wand",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"🪄\"},shadow_wand:{id:\"shadow_wand\",name:\"Shadow Wand\",description:\"Shape maple logs, steel bars and bones into a wand of shadowed crystal\",skil"
+ },
+ {
+  "text": "Silver Band",
+  "count": 3,
+  "ctx": "icon:\"💍\"},craft_silver_ring:{id:\"craft_silver_ring\",name:\"Silver Band\",description:\"Set pearls into silver to craft an elegant ring\",skill:l.JEWELRY,levelRequir"
+ },
+ {
+  "text": "Steel Boots",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"🧤\"},steel_boots:{id:\"steel_boots\",name:\"Steel Boots\",description:\"Craft sturdy steel footwear\",skill:l.SMITHING,levelRequired:50,baseInterval:"
+ },
+ {
+  "text": "Troll Armor",
+  "count": 3,
+  "ctx": "xAmount:1}],icon:\"📿\"},troll_armor:{id:\"troll_armor\",name:\"Troll Armor\",description:\"Craft heavy armor reinforced with troll skin\",skill:l.CRAFTING,levelRequired"
+ },
+ {
+  "text": "Void Amulet",
+  "count": 3,
+  "ctx": "icon:\"🪄\"},craft_void_amulet:{id:\"craft_void_amulet\",name:\"Void Amulet\",description:\"Craft an amulet from astral crystals, pulsing with void energy.\",skill:l.CRA"
+ },
+ {
+  "text": "Void Shield",
+  "count": 3,
+  "ctx": "con:\"⚔️\"},forge_void_shield:{id:\"forge_void_shield\",name:\"Void Shield\",description:\"Forge a shield of compressed void matter: absorbs magical strikes\",skill:l.S"
+ },
+ {
+  "text": "Void Signet",
+  "count": 3,
+  "ctx": "icon:\"🌈\"},craft_void_signet:{id:\"craft_void_signet\",name:\"Void Signet\",description:\"Set a precision gem into a void bar band: a ring that drinks the light aroun"
+ },
+ {
+  "text": "Agility Cape",
+  "count": 3,
+  "ctx": "ount:1}],icon:\"👟\"},agility_cape:{id:\"agility_cape\",name:\"Agility Cape\",description:\"Weave a stamina-reducing cape from agility tokens, leather, and wolf hide\",s"
+ },
+ {
+  "text": "Anvil Hammer",
+  "count": 3,
+  "ctx": "ll:l.WOODCUTTING}]},anvil_hammer:{id:\"anvil_hammer\",name:\"Anvil Hammer\",description:\"A sturdy smithing hammer: required to work metal at the forge\",icon:\"🔨\",slo"
+ },
+ {
+  "text": "Arcane Staff",
+  "count": 3,
+  "ctx": "n:\"🪄\"},craft_arcane_staff:{id:\"craft_arcane_staff\",name:\"Arcane Staff\",description:\"Bind aurora logs with a stormforge core suffused with pure arcane energy\",sk"
+ },
+ {
+  "text": "Bronze Boots",
+  "count": 3,
+  "ctx": "ount:1}],icon:\"🧤\"},bronze_boots:{id:\"bronze_boots\",name:\"Bronze Boots\",description:\"Forge bronze boots from bronze bars\",skill:l.SMITHING,levelRequired:18,baseI"
+ },
+ {
+  "text": "Chef's Apron",
+  "count": 3,
+  "ctx": "nt:1}],icon:\"🎣\"},cooking_apron:{id:\"cooking_apron\",name:\"Chef's Apron\",description:\"Sew a professional cooking apron\",skill:l.CRAFTING,levelRequired:18,baseInte"
+ },
+ {
+  "text": "Iron Hatchet",
+  "count": 3,
+  "ctx": "unt:1}],icon:\"⛏️\"},iron_hatchet:{id:\"iron_hatchet\",name:\"Iron Hatchet\",description:\"Forge a sturdy iron woodcutting tool\",skill:l.SMITHING,levelRequired:25,base"
+ },
+ {
+  "text": "Iron Pickaxe",
+  "count": 3,
+  "ctx": "ount:1}],icon:\"👢\"},iron_pickaxe:{id:\"iron_pickaxe\",name:\"Iron Pickaxe\",description:\"Forge a sturdy iron mining tool\",skill:l.SMITHING,levelRequired:25,baseInter"
+ },
+ {
+  "text": "Iron Skillet",
+  "count": 3,
+  "ctx": "ount:1}],icon:\"🔨\"},iron_skillet:{id:\"iron_skillet\",name:\"Iron Skillet\",description:\"Forge an iron skillet for better cooking\",skill:l.SMITHING,levelRequired:25,"
+ },
+ {
+  "text": "Leather Body",
+  "count": 3,
+  "ctx": "ount:1}],icon:\"📜\"},leather_body:{id:\"leather_body\",name:\"Leather Body\",description:\"Craft light armor from wolf hide\",skill:l.CRAFTING,levelRequired:30,baseInte"
+ },
+ {
+  "text": "Mystic Staff",
+  "count": 3,
+  "ctx": "n:\"🪄\"},craft_mystic_staff:{id:\"craft_mystic_staff\",name:\"Mystic Staff\",description:\"Fuse aurora logs and a starsilver core to channel arcane energies\",skill:l.C"
+ },
+ {
+  "text": "Nimble Boots",
+  "count": 3,
+  "ctx": "ount:1}],icon:\"🎒\"},nimble_boots:{id:\"nimble_boots\",name:\"Nimble Boots\",description:\"Craft lightweight boots using agility tokens and soft leather\",skill:l.CRAFT"
+ },
+ {
+  "text": "Oak Shortbow",
+  "count": 3,
+  "ctx": "unt:15}],icon:\"🏹\"},oak_shortbow:{id:\"oak_shortbow\",name:\"Oak Shortbow\",description:\"Craft a compact bow from oak wood\",skill:l.FLETCHING,levelRequired:10,baseIn"
+ },
+ {
+  "text": "Rogue's Gear",
+  "count": 3,
+  "ctx": "axAmount:1}],icon:\"🐲\"},rogue_gear:{id:\"rogue_gear\",name:\"Rogue's Gear\",description:\"Craft light armor from bandit spoils: lightweight and lucky\",skill:l.CRAFTIN"
+ },
+ {
+  "text": "Shadow Cloak",
+  "count": 3,
+  "ctx": "n:\"🐲\"},craft_shadow_cloak:{id:\"craft_shadow_cloak\",name:\"Shadow Cloak\",description:\"Weave shadow cloth into a cloak that bends light around the wearer\",skill:l."
+ },
+ {
+  "text": "Steel Dagger",
+  "count": 3,
+  "ctx": "unt:1}],icon:\"⚔️\"},steel_dagger:{id:\"steel_dagger\",name:\"Steel Dagger\",description:\"Forge a razor-edged steel dagger\",skill:l.SMITHING,levelRequired:42,baseInte"
+ },
+ {
+  "text": "Steel Hammer",
+  "count": 3,
+  "ctx": "unt:1}],icon:\"🗡️\"},steel_hammer:{id:\"steel_hammer\",name:\"Steel Hammer\",description:\"Forge a steel smithing hammer\",skill:l.SMITHING,levelRequired:42,baseInterva"
+ },
+ {
+  "text": "Steel Helmet",
+  "count": 3,
+  "ctx": "ount:1}],icon:\"🪓\"},steel_helmet:{id:\"steel_helmet\",name:\"Steel Helmet\",description:\"Forge a high-quality steel helmet\",skill:l.SMITHING,levelRequired:46,baseInt"
+ },
+ {
+  "text": "Steel Shield",
+  "count": 3,
+  "ctx": "ount:1}],icon:\"🦺\"},steel_shield:{id:\"steel_shield\",name:\"Steel Shield\",description:\"Forge an imposing steel shield\",skill:l.SMITHING,levelRequired:42,baseInterv"
+ },
+ {
+  "text": "Bronze Helmet",
+  "count": 3,
+  "ctx": "t:1}],icon:\"🪓\"},bronze_helmet:{id:\"bronze_helmet\",name:\"Bronze Helmet\",description:\"Craft protective bronze headgear\",skill:l.SMITHING,levelRequired:12,baseInte"
+ },
+ {
+  "text": "Dragon Amulet",
+  "count": 3,
+  "ctx": "t:1}],icon:\"🧣\"},dragon_amulet:{id:\"dragon_amulet\",name:\"Dragon Amulet\",description:\"Forge the mightiest amulet from dragon scales and gold: a masterwork of craf"
+ },
+ {
+  "text": "Dragon Hammer",
+  "count": 3,
+  "ctx": "t:1}],icon:\"🐲\"},dragon_hammer:{id:\"dragon_hammer\",name:\"Dragon Hammer\",description:\"Forge the ultimate smithing hammer from dragonscale\",skill:l.SMITHING,levelR"
+ },
+ {
+  "text": "Silver Amulet",
+  "count": 3,
+  "ctx": "t:1}],icon:\"📿\"},silver_amulet:{id:\"silver_amulet\",name:\"Silver Amulet\",description:\"Craft an elegant amulet from silver\",skill:l.CRAFTING,levelRequired:25,baseI"
+ },
+ {
+  "text": "Simple Amulet",
+  "count": 3,
+  "ctx": ":1}],icon:\"🛡️\"},simple_amulet:{id:\"simple_amulet\",name:\"Simple Amulet\",description:\"Craft a basic amulet from copper\",skill:l.CRAFTING,levelRequired:8,baseInter"
+ },
+ {
+  "text": "Steel Hatchet",
+  "count": 3,
+  "ctx": ":1}],icon:\"⛏️\"},steel_hatchet:{id:\"steel_hatchet\",name:\"Steel Hatchet\",description:\"Forge a high-quality steel woodcutting tool\",skill:l.SMITHING,levelRequired:"
+ },
+ {
+  "text": "Steel Pickaxe",
+  "count": 3,
+  "ctx": "t:1}],icon:\"👢\"},steel_pickaxe:{id:\"steel_pickaxe\",name:\"Steel Pickaxe\",description:\"Forge a high-quality steel mining tool\",skill:l.SMITHING,levelRequired:45,ba"
+ },
+ {
+  "text": "Steel Skillet",
+  "count": 3,
+  "ctx": "t:1}],icon:\"🔨\"},steel_skillet:{id:\"steel_skillet\",name:\"Steel Skillet\",description:\"Forge a steel cooking skillet\",skill:l.SMITHING,levelRequired:42,baseInterva"
+ },
+ {
+  "text": "Tempest Staff",
+  "count": 3,
+  "ctx": "🪄\"},craft_tempest_staff:{id:\"craft_tempest_staff\",name:\"Tempest Staff\",description:\"Bind aurora logs around twin stormforge bands to hold a captured storm\",skil"
+ },
+ {
+  "text": "Wooden Shield",
+  "count": 3,
+  "ctx": "t:1}],icon:\"🐲\"},wooden_shield:{id:\"wooden_shield\",name:\"Wooden Shield\",description:\"Carve a simple shield from hardwood\",skill:l.CRAFTING,levelRequired:5,baseIn"
+ },
+ {
+  "text": "Aurora Longbow",
+  "count": 3,
+  "ctx": ":1}],icon:\"🌳\"},magic_longbow:{id:\"magic_longbow\",name:\"Aurora Longbow\",description:\"Craft the ultimate longbow infused with sky-touched aurora wood\",skill:l.FLE"
+ },
+ {
+  "text": "Dragon Hatchet",
+  "count": 3,
+  "ctx": "],icon:\"⛏️\"},dragon_hatchet:{id:\"dragon_hatchet\",name:\"Dragon Hatchet\",description:\"Forge the ultimate hatchet from dragonscale\",skill:l.SMITHING,levelRequired:"
+ },
+ {
+  "text": "Dragon Pickaxe",
+  "count": 3,
+  "ctx": "}],icon:\"🥾\"},dragon_pickaxe:{id:\"dragon_pickaxe\",name:\"Dragon Pickaxe\",description:\"Forge the ultimate pickaxe from dragonscale\",skill:l.SMITHING,levelRequired:"
+ },
+ {
+  "text": "Dragon Skillet",
+  "count": 3,
+  "ctx": "}],icon:\"🔨\"},dragon_skillet:{id:\"dragon_skillet\",name:\"Dragon Skillet\",description:\"Forge a dragonscale cooking skillet\",skill:l.SMITHING,levelRequired:95,baseI"
+ },
+ {
+  "text": "Enchanted Ring",
+  "count": 3,
+  "ctx": ",craft_enchanted_ring:{id:\"craft_enchanted_ring\",name:\"Enchanted Ring\",description:\"Bind a polished gem with refined gem dust to forge a magically infused ring\""
+ },
+ {
+  "text": "Iron Gauntlets",
+  "count": 3,
+  "ctx": "],icon:\"🛡️\"},iron_gauntlets:{id:\"iron_gauntlets\",name:\"Iron Gauntlets\",description:\"Forge iron gauntlets from iron bars\",skill:l.SMITHING,levelRequired:32,baseI"
+ },
+ {
+  "text": "Iron Platebody",
+  "count": 3,
+  "ctx": "}],icon:\"👖\"},iron_platebody:{id:\"iron_platebody\",name:\"Iron Platebody\",description:\"Craft heavy iron armor\",skill:l.SMITHING,levelRequired:35,baseInterval:5400,"
+ },
+ {
+  "text": "Iron Platelegs",
+  "count": 3,
+  "ctx": "}],icon:\"🪖\"},iron_platelegs:{id:\"iron_platelegs\",name:\"Iron Platelegs\",description:\"Forge reinforced iron leg armor\",skill:l.SMITHING,levelRequired:33,baseInter"
+ },
+ {
+  "text": "Maple Crossbow",
+  "count": 3,
+  "ctx": "}],icon:\"🏹\"},maple_crossbow:{id:\"maple_crossbow\",name:\"Maple Crossbow\",description:\"Craft a powerful crossbow with steel mechanism\",skill:l.FLETCHING,levelRequi"
+ },
+ {
+  "text": "Pearl Necklace",
+  "count": 3,
+  "ctx": ",craft_pearl_necklace:{id:\"craft_pearl_necklace\",name:\"Pearl Necklace\",description:\"String pearl fragments onto a silver setting to form a delicate necklace\",sk"
+ },
+ {
+  "text": "Ring of Wisdom",
+  "count": 3,
+  "ctx": "icon:\"⚔️\"},experience_ring:{id:\"experience_ring\",name:\"Ring of Wisdom\",description:\"Enchant a ring with wisdom-enhancing magic\",skill:l.CRAFTING,levelRequired:6"
+ },
+ {
+  "text": "Voidshard Wand",
+  "count": 3,
+  "ctx": "}],icon:\"🪄\"},voidshard_wand:{id:\"voidshard_wand\",name:\"Voidshard Wand\",description:\"Fuse aurora logs, stormforge bars and dragon scales into a wand of crystalli"
+ },
+ {
+  "text": "Willow Longbow",
+  "count": 3,
+  "ctx": "}],icon:\"🏹\"},willow_longbow:{id:\"willow_longbow\",name:\"Willow Longbow\",description:\"Craft a flexible longbow from willow wood\",skill:l.FLETCHING,levelRequired:2"
+ },
+ {
+  "text": "Wyrmscale Fang",
+  "count": 3,
+  "ctx": "],icon:\"⚔️\"},wyrmscale_fang:{id:\"wyrmscale_fang\",name:\"Wyrmscale Fang\",description:\"Forge a wyrmscale fang from aetherite and dragon scale\",skill:l.SMITHING,lev"
+ },
+ {
+  "text": "Apprentice Wand",
+  "count": 3,
+  "ctx": "icon:\"🪄\"},apprentice_wand:{id:\"apprentice_wand\",name:\"Apprentice Wand\",description:\"Whittle a simple wand from three normal logs\",skill:l.CRAFTING,levelRequired"
+ },
+ {
+  "text": "Reinforced Belt",
+  "count": 3,
+  "ctx": "icon:\"🪢\"},reinforced_belt:{id:\"reinforced_belt\",name:\"Reinforced Belt\",description:\"Craft a reinforced tool belt with metal fittings\",skill:l.CRAFTING,levelRequ"
+ },
+ {
+  "text": "Steel Gauntlets",
+  "count": 3,
+  "ctx": "icon:\"👖\"},steel_gauntlets:{id:\"steel_gauntlets\",name:\"Steel Gauntlets\",description:\"Craft reinforced steel gloves\",skill:l.SMITHING,levelRequired:48,baseInterva"
+ },
+ {
+  "text": "Steel Platebody",
+  "count": 3,
+  "ctx": "icon:\"👢\"},steel_platebody:{id:\"steel_platebody\",name:\"Steel Platebody\",description:\"Forge premium steel body armor\",skill:l.SMITHING,levelRequired:50,baseInterv"
+ },
+ {
+  "text": "Steel Platelegs",
+  "count": 3,
+  "ctx": "icon:\"🪖\"},steel_platelegs:{id:\"steel_platelegs\",name:\"Steel Platelegs\",description:\"Forge durable steel leg armor\",skill:l.SMITHING,levelRequired:47,baseInterva"
+ },
+ {
+  "text": "Wyrmscale Armor",
+  "count": 3,
+  "ctx": "icon:\"🔮\"},wyrmscale_armor:{id:\"wyrmscale_armor\",name:\"Wyrmscale Armor\",description:\"Forge legendary armor by stitching dragon scales onto a stormforge frame\",sk"
+ },
+ {
+  "text": "Wyrmscale Blade",
+  "count": 3,
+  "ctx": "icon:\"🎣\"},wyrmscale_blade:{id:\"wyrmscale_blade\",name:\"Wyrmscale Blade\",description:\"Forge the ultimate blade: an aetherite edge plated with overlapping wyrmscal"
+ },
+ {
+  "text": "Wyrmscale Boots",
+  "count": 3,
+  "ctx": "icon:\"🐉\"},wyrmscale_boots:{id:\"wyrmscale_boots\",name:\"Wyrmscale Boots\",description:\"Craft swift boots from supple dragon hide trimmed with starsilver\",skill:l.C"
+ },
+ {
+  "text": "Ancient Shortbow",
+  "count": 3,
+  "ctx": "n:\"🔵\"},ancient_shortbow:{id:\"ancient_shortbow\",name:\"Ancient Shortbow\",description:\"Craft a compact shortbow from dense aurora wood, exceptional power in a smal"
+ },
+ {
+  "text": "Apprentice Staff",
+  "count": 3,
+  "ctx": "_apprentice_staff:{id:\"craft_apprentice_staff\",name:\"Apprentice Staff\",description:\"Carve a slender staff from aurora logs and bind it with an iron core\",skill:"
+ },
+ {
+  "text": "Bronze Gauntlets",
+  "count": 3,
+  "ctx": "n:\"🦺\"},bronze_gauntlets:{id:\"bronze_gauntlets\",name:\"Bronze Gauntlets\",description:\"Forge bronze gauntlets from bronze bars\",skill:l.SMITHING,levelRequired:18,b"
+ },
+ {
+  "text": "Bronze Platebody",
+  "count": 3,
+  "ctx": "n:\"👖\"},bronze_platebody:{id:\"bronze_platebody\",name:\"Bronze Platebody\",description:\"Craft bronze body armor\",skill:l.SMITHING,levelRequired:18,baseInterval:4050"
+ },
+ {
+  "text": "Bronze Platelegs",
+  "count": 3,
+  "ctx": "n:\"🪖\"},bronze_platelegs:{id:\"bronze_platelegs\",name:\"Bronze Platelegs\",description:\"Forge leg armor from bronze\",skill:l.SMITHING,levelRequired:15,baseInterval:"
+ },
+ {
+  "text": "Crystal Crossbow",
+  "count": 3,
+  "ctx": "crystal_crossbow:{id:\"fletch_crystal_crossbow\",name:\"Crystal Crossbow\",description:\"Fashion a devastating crossbow from crystallized arcane wood\",skill:l.FLETCH"
+ },
+ {
+  "text": "Diamond Necklace",
+  "count": 3,
+  "ctx": "_diamond_necklace:{id:\"craft_diamond_necklace\",name:\"Diamond Necklace\",description:\"Set a faceted gem on gold wire with refined gem dust accents: a luxurious ne"
+ },
+ {
+  "text": "Iron Fishing Rod",
+  "count": 3,
+  "ctx": "n:\"🪓\"},iron_fishing_rod:{id:\"iron_fishing_rod\",name:\"Iron Fishing Rod\",description:\"Forge a reinforced fishing rod with an iron reel\",skill:l.SMITHING,levelRequ"
+ },
+ {
+  "text": "Primordial Plate",
+  "count": 3,
+  "ctx": "_primordial_armor:{id:\"forge_primordial_armor\",name:\"Primordial Plate\",description:\"Forge the ultimate plate armour from primordial stone and void bars\",skill:l"
+ },
+ {
+  "text": "Starsilver Boots",
+  "count": 3,
+  "ctx": "n:\"🧤\"},starsilver_boots:{id:\"starsilver_boots\",name:\"Starsilver Boots\",description:\"Forge starsilver boots for swift, protected movement\",skill:l.SMITHING,level"
+ },
+ {
+  "text": "Stormforge Boots",
+  "count": 3,
+  "ctx": "n:\"🧤\"},stormforge_boots:{id:\"stormforge_boots\",name:\"Stormforge Boots\",description:\"Forge stormforge boots that never yield\",skill:l.SMITHING,levelRequired:91,b"
+ },
+ {
+  "text": "Wyrmscale Helmet",
+  "count": 3,
+  "ctx": "n:\"📿\"},wyrmscale_helmet:{id:\"wyrmscale_helmet\",name:\"Wyrmscale Helmet\",description:\"Forge a fearsome helmet by stitching dragon scales over a stormforge frame\","
+ },
+ {
+  "text": "Wyrmscale Shield",
+  "count": 3,
+  "ctx": "n:\"🐲\"},wyrmscale_shield:{id:\"wyrmscale_shield\",name:\"Wyrmscale Shield\",description:\"Forge an indestructible shield from overlapping wyrmscale plates on a stormf"
+ },
+ {
+  "text": "Amulet of Fortune",
+  "count": 3,
+  "ctx": "on:\"💍\"},resource_amulet:{id:\"resource_amulet\",name:\"Amulet of Fortune\",description:\"Bless an amulet with resource-attracting enchantments\",skill:l.CRAFTING,leve"
+ },
+ {
+  "text": "Dragonscale Armor",
+  "count": 3,
+  "ctx": "agonscale_armor:{id:\"craft_dragonscale_armor\",name:\"Dragonscale Armor\",description:\"Forge heavy armor from dragon scales bound with dark essence\",skill:l.CRAFTI"
+ },
+ {
+  "text": "Gemstone Necklace",
+  "count": 3,
+  "ctx": "mstone_necklace:{id:\"craft_gemstone_necklace\",name:\"Gemstone Necklace\",description:\"Suspend a polished gem on gold wire with pearl accents: an elegant necklace\""
+ },
+ {
+  "text": "Starsilver Dagger",
+  "count": 3,
+  "ctx": "️\"},starsilver_dagger:{id:\"starsilver_dagger\",name:\"Starsilver Dagger\",description:\"Forge a lightweight starsilver dagger\",skill:l.SMITHING,levelRequired:72,bas"
+ },
+ {
+  "text": "Starsilver Hammer",
+  "count": 3,
+  "ctx": "️\"},starsilver_hammer:{id:\"starsilver_hammer\",name:\"Starsilver Hammer\",description:\"Forge a starsilver smithing hammer\",skill:l.SMITHING,levelRequired:72,baseIn"
+ },
+ {
+  "text": "Starsilver Helmet",
+  "count": 3,
+  "ctx": "️\"},starsilver_helmet:{id:\"starsilver_helmet\",name:\"Starsilver Helmet\",description:\"Forge a starsilver helmet: lighter than steel, stronger than iron\",skill:l.S"
+ },
+ {
+  "text": "Starsilver Shield",
+  "count": 3,
+  "ctx": "👖\"},starsilver_shield:{id:\"starsilver_shield\",name:\"Starsilver Shield\",description:\"Forge a starsilver shield: light yet surprisingly resilient\",skill:l.SMITHIN"
+ },
+ {
+  "text": "Steel Fishing Rod",
+  "count": 3,
+  "ctx": "🦺\"},steel_fishing_rod:{id:\"steel_fishing_rod\",name:\"Steel Fishing Rod\",description:\"Forge a steel-reinforced fishing rod\",skill:l.SMITHING,levelRequired:42,base"
+ },
+ {
+  "text": "Stormforge Dagger",
+  "count": 3,
+  "ctx": "️\"},stormforge_dagger:{id:\"stormforge_dagger\",name:\"Stormforge Dagger\",description:\"Forge a stormforge dagger that tears through armor\",skill:l.SMITHING,levelRe"
+ },
+ {
+  "text": "Stormforge Hammer",
+  "count": 3,
+  "ctx": "️\"},stormforge_hammer:{id:\"stormforge_hammer\",name:\"Stormforge Hammer\",description:\"Forge a stormforge smithing hammer\",skill:l.SMITHING,levelRequired:87,baseIn"
+ },
+ {
+  "text": "Stormforge Helmet",
+  "count": 3,
+  "ctx": "🦺\"},stormforge_helmet:{id:\"stormforge_helmet\",name:\"Stormforge Helmet\",description:\"Forge a near-indestructible stormforge helmet\",skill:l.SMITHING,levelRequire"
+ },
+ {
+  "text": "Stormforge Shield",
+  "count": 3,
+  "ctx": "👖\"},stormforge_shield:{id:\"stormforge_shield\",name:\"Stormforge Shield\",description:\"Forge a stormforge shield that can withstand any blow\",skill:l.SMITHING,leve"
+ },
+ {
+  "text": "Dragon Fishing Rod",
+  "count": 3,
+  "ctx": ",dragon_fishing_rod:{id:\"dragon_fishing_rod\",name:\"Dragon Fishing Rod\",description:\"Forge a dragonscale fishing rod: nothing escapes its line\",skill:l.SMITHING,"
+ },
+ {
+  "text": "Iron Carving Knife",
+  "count": 3,
+  "ctx": ",iron_carving_knife:{id:\"iron_carving_knife\",name:\"Iron Carving Knife\",description:\"Forge an iron carving knife for fletching\",skill:l.SMITHING,levelRequired:25"
+ },
+ {
+  "text": "Silvermoss Longbow",
+  "count": 3,
+  "ctx": ":1}],icon:\"🔶\"},yew_longbow:{id:\"yew_longbow\",name:\"Silvermoss Longbow\",description:\"Craft a strong longbow from supple silvermoss wood, favored by archers\",skil"
+ },
+ {
+  "text": "Starsilver Hatchet",
+  "count": 3,
+  "ctx": ",starsilver_hatchet:{id:\"starsilver_hatchet\",name:\"Starsilver Hatchet\",description:\"Forge a starsilver hatchet that slices through wood\",skill:l.SMITHING,levelR"
+ },
+ {
+  "text": "Starsilver Pickaxe",
+  "count": 3,
+  "ctx": ",starsilver_pickaxe:{id:\"starsilver_pickaxe\",name:\"Starsilver Pickaxe\",description:\"Forge a starsilver pickaxe: light and razor-sharp\",skill:l.SMITHING,levelReq"
+ },
+ {
+  "text": "Starsilver Skillet",
+  "count": 3,
+  "ctx": ",starsilver_skillet:{id:\"starsilver_skillet\",name:\"Starsilver Skillet\",description:\"Forge a starsilver cooking skillet\",skill:l.SMITHING,levelRequired:72,baseIn"
+ },
+ {
+  "text": "Stormforge Hatchet",
+  "count": 3,
+  "ctx": ",stormforge_hatchet:{id:\"stormforge_hatchet\",name:\"Stormforge Hatchet\",description:\"Forge a stormforge hatchet of immense cutting power\",skill:l.SMITHING,levelR"
+ },
+ {
+  "text": "Stormforge Pickaxe",
+  "count": 3,
+  "ctx": ",stormforge_pickaxe:{id:\"stormforge_pickaxe\",name:\"Stormforge Pickaxe\",description:\"Forge a stormforge pickaxe that shatters stone\",skill:l.SMITHING,levelRequir"
+ },
+ {
+  "text": "Stormforge Skillet",
+  "count": 3,
+  "ctx": ",stormforge_skillet:{id:\"stormforge_skillet\",name:\"Stormforge Skillet\",description:\"Forge a stormforge cooking skillet\",skill:l.SMITHING,levelRequired:87,baseIn"
+ },
+ {
+  "text": "World Tree Longbow",
+  "count": 3,
+  "ctx": "tree_longbow:{id:\"fletch_world_tree_longbow\",name:\"World Tree Longbow\",description:\"Carve a legendary longbow from the oldest tree in existence\",skill:l.FLETCHI"
+ },
+ {
+  "text": "Wyrmscale Crossbow",
+  "count": 3,
+  "ctx": ",wyrmscale_crossbow:{id:\"wyrmscale_crossbow\",name:\"Wyrmscale Crossbow\",description:\"Craft a devastating crossbow plated with wyrmscale, drawn through dragon-bon"
+ },
+ {
+  "text": "Iron Climbing Grips",
+  "count": 3,
+  "ctx": "on_climbing_grips:{id:\"iron_climbing_grips\",name:\"Iron Climbing Grips\",description:\"Forge iron-studded climbing grips\",skill:l.SMITHING,levelRequired:25,baseInt"
+ },
+ {
+  "text": "Primordial Crossbow",
+  "count": 3,
+  "ctx": "l_crossbow:{id:\"fletch_primordial_crossbow\",name:\"Primordial Crossbow\",description:\"Craft a slow, heavy crossbow from primordial bark and void bars.\",skill:l.FL"
+ },
+ {
+  "text": "Primordial Talisman",
+  "count": 3,
+  "ctx": "al_talisman:{id:\"craft_primordial_talisman\",name:\"Primordial Talisman\",description:\"Bind a primordial soul into void bars to forge a talisman of immense power.\""
+ },
+ {
+  "text": "Steel Carving Knife",
+  "count": 3,
+  "ctx": "eel_carving_knife:{id:\"steel_carving_knife\",name:\"Steel Carving Knife\",description:\"Forge a steel carving knife for fletching\",skill:l.SMITHING,levelRequired:42"
+ },
+ {
+  "text": "Tempered Iron Sword",
+  "count": 3,
+  "ctx": "t:1}],icon:\"🎣\"},iron_sword:{id:\"iron_sword\",name:\"Tempered Iron Sword\",description:\"Forge a tempered iron combat blade\",skill:l.SMITHING,levelRequired:25,baseIn"
+ },
+ {
+  "text": "Wyrmscale Gauntlets",
+  "count": 3,
+  "ctx": "rmscale_gauntlets:{id:\"wyrmscale_gauntlets\",name:\"Wyrmscale Gauntlets\",description:\"Craft gauntlets plated in wyrmscale, lined with starsilver mesh\",skill:l.CRA"
+ },
+ {
+  "text": "Wyrmscale Platelegs",
+  "count": 3,
+  "ctx": "rmscale_platelegs:{id:\"wyrmscale_platelegs\",name:\"Wyrmscale Platelegs\",description:\"Forge legendary leg armor by layering wyrmscale plates over stormforge\",skil"
+ },
+ {
+  "text": "Dragon Carving Knife",
+  "count": 3,
+  "ctx": "n_carving_knife:{id:\"dragon_carving_knife\",name:\"Dragon Carving Knife\",description:\"Forge a dragonscale carving knife: ultimate precision\",skill:l.SMITHING,leve"
+ },
+ {
+  "text": "Iron Crafting Needle",
+  "count": 3,
+  "ctx": "crafting_needle:{id:\"iron_crafting_needle\",name:\"Iron Crafting Needle\",description:\"Forge a strong iron crafting needle\",skill:l.SMITHING,levelRequired:25,baseI"
+ },
+ {
+  "text": "Starsilver Gauntlets",
+  "count": 3,
+  "ctx": "ilver_gauntlets:{id:\"starsilver_gauntlets\",name:\"Starsilver Gauntlets\",description:\"Forge starsilver gauntlets for a sure grip\",skill:l.SMITHING,levelRequired:7"
+ },
+ {
+  "text": "Starsilver Platebody",
+  "count": 3,
+  "ctx": "ilver_platebody:{id:\"starsilver_platebody\",name:\"Starsilver Platebody\",description:\"Forge a starsilver platebody: the pinnacle of mid-game protection\",skill:l.S"
+ },
+ {
+  "text": "Starsilver Platelegs",
+  "count": 3,
+  "ctx": "ilver_platelegs:{id:\"starsilver_platelegs\",name:\"Starsilver Platelegs\",description:\"Forge starsilver platelegs for strong leg protection\",skill:l.SMITHING,level"
+ },
+ {
+  "text": "Steel Climbing Grips",
+  "count": 3,
+  "ctx": "_climbing_grips:{id:\"steel_climbing_grips\",name:\"Steel Climbing Grips\",description:\"Forge steel-reinforced climbing grips\",skill:l.SMITHING,levelRequired:42,bas"
+ },
+ {
+  "text": "Stormforge Gauntlets",
+  "count": 3,
+  "ctx": "forge_gauntlets:{id:\"stormforge_gauntlets\",name:\"Stormforge Gauntlets\",description:\"Forge stormforge gauntlets of legendary durability\",skill:l.SMITHING,levelRe"
+ },
+ {
+  "text": "Stormforge Platebody",
+  "count": 3,
+  "ctx": "forge_platebody:{id:\"stormforge_platebody\",name:\"Stormforge Platebody\",description:\"Forge the ultimate stormforge platebody: strongest non-dragon armor\",skill:l"
+ },
+ {
+  "text": "Stormforge Platelegs",
+  "count": 3,
+  "ctx": "forge_platelegs:{id:\"stormforge_platelegs\",name:\"Stormforge Platelegs\",description:\"Forge stormforge platelegs for ultimate leg protection\",skill:l.SMITHING,lev"
+ },
+ {
+  "text": "Dragon Climbing Grips",
+  "count": 3,
+  "ctx": "limbing_grips:{id:\"dragon_climbing_grips\",name:\"Dragon Climbing Grips\",description:\"Forge dragonscale climbing grips: cling to any surface\",skill:l.SMITHING,lev"
+ },
+ {
+  "text": "Dragon Explorer Boots",
+  "count": 3,
+  "ctx": "xplorer_boots:{id:\"dragon_explorer_boots\",name:\"Dragon Explorer Boots\",description:\"Forge dragonscale explorer boots: no terrain is impassable\",skill:l.SMITHING"
+ },
+ {
+  "text": "Steel Crafting Needle",
+  "count": 3,
+  "ctx": "afting_needle:{id:\"steel_crafting_needle\",name:\"Steel Crafting Needle\",description:\"Forge a steel crafting needle\",skill:l.SMITHING,levelRequired:42,baseInterva"
+ },
+ {
+  "text": "Dragon Crafting Needle",
+  "count": 3,
+  "ctx": "ting_needle:{id:\"dragon_crafting_needle\",name:\"Dragon Crafting Needle\",description:\"Forge a dragonscale crafting needle\",skill:l.SMITHING,levelRequired:95,baseI"
+ },
+ {
+  "text": "Starsilver Fishing Rod",
+  "count": 3,
+  "ctx": "fishing_rod:{id:\"starsilver_fishing_rod\",name:\"Starsilver Fishing Rod\",description:\"Forge a flexible starsilver fishing rod\",skill:l.SMITHING,levelRequired:72,b"
+ },
+ {
+  "text": "Stormforge Fishing Rod",
+  "count": 3,
+  "ctx": "fishing_rod:{id:\"stormforge_fishing_rod\",name:\"Stormforge Fishing Rod\",description:\"Forge a stormforge fishing rod: bends but never breaks\",skill:l.SMITHING,lev"
+ },
+ {
+  "text": "Dragon Enchanting Gloves",
+  "count": 3,
+  "ctx": "_gloves:{id:\"dragon_enchanting_gloves\",name:\"Dragon Enchanting Gloves\",description:\"Forge dragonscale enchanting gloves: channel pure magic\",skill:l.SMITHING,le"
+ },
+ {
+  "text": "Starsilver Carving Knife",
+  "count": 3,
+  "ctx": "g_knife:{id:\"starsilver_carving_knife\",name:\"Starsilver Carving Knife\",description:\"Forge a starsilver carving knife for precision fletching\",skill:l.SMITHING,l"
+ },
+ {
+  "text": "Stormforge Carving Knife",
+  "count": 3,
+  "ctx": "g_knife:{id:\"stormforge_carving_knife\",name:\"Stormforge Carving Knife\",description:\"Forge a stormforge carving knife for master fletching\",skill:l.SMITHING,leve"
+ },
+ {
+  "text": "Starsilver Climbing Grips",
+  "count": 3,
+  "ctx": "grips:{id:\"starsilver_climbing_grips\",name:\"Starsilver Climbing Grips\",description:\"Forge starsilver climbing grips: featherlight grip\",skill:l.SMITHING,levelRe"
+ },
+ {
+  "text": "Starsilver Explorer Boots",
+  "count": 3,
+  "ctx": "boots:{id:\"starsilver_explorer_boots\",name:\"Starsilver Explorer Boots\",description:\"Forge starsilver-plated explorer boots\",skill:l.SMITHING,levelRequired:72,ba"
+ },
+ {
+  "text": "Stormforge Climbing Grips",
+  "count": 3,
+  "ctx": "grips:{id:\"stormforge_climbing_grips\",name:\"Stormforge Climbing Grips\",description:\"Forge stormforge climbing grips of unmatched durability\",skill:l.SMITHING,le"
+ },
+ {
+  "text": "Stormforge Explorer Boots",
+  "count": 3,
+  "ctx": "boots:{id:\"stormforge_explorer_boots\",name:\"Stormforge Explorer Boots\",description:\"Forge stormforge explorer boots: walk anywhere\",skill:l.SMITHING,levelRequir"
+ },
+ {
+  "text": "Starsilver Crafting Needle",
+  "count": 3,
+  "ctx": "dle:{id:\"starsilver_crafting_needle\",name:\"Starsilver Crafting Needle\",description:\"Forge a starsilver crafting needle\",skill:l.SMITHING,levelRequired:72,baseIn"
+ },
+ {
+  "text": "Stormforge Crafting Needle",
+  "count": 3,
+  "ctx": "dle:{id:\"stormforge_crafting_needle\",name:\"Stormforge Crafting Needle\",description:\"Forge a stormforge crafting needle\",skill:l.SMITHING,levelRequired:87,baseIn"
+ },
+ {
+  "text": "Reinforced Enchanting Gloves",
+  "count": 3,
+  "ctx": "loves:{id:\"iron_enchanting_gloves\",name:\"Reinforced Enchanting Gloves\",description:\"Forge iron-threaded enchanting gloves\",skill:l.SMITHING,levelRequired:25,bas"
+ },
+ {
+  "text": "Starsilver Enchanting Gloves",
+  "count": 3,
+  "ctx": "{id:\"starsilver_enchanting_gloves\",name:\"Starsilver Enchanting Gloves\",description:\"Forge starsilver-threaded enchanting gloves\",skill:l.SMITHING,levelRequired:"
+ },
+ {
+  "text": "Stormforge Enchanting Gloves",
+  "count": 3,
+  "ctx": "{id:\"stormforge_enchanting_gloves\",name:\"Stormforge Enchanting Gloves\",description:\"Forge stormforge-laced enchanting gloves\",skill:l.SMITHING,levelRequired:87,"
+ },
+ {
+  "text": "Elf",
+  "count": 2,
+  "ctx": "d:-100,verdant_accord:300},respecBaseCost:25},elf:{id:\"elf\",name:\"Elf\",description:\"Magic is not learned, it is remembered. Ancient magical affinity, precision "
+ },
+ {
+  "text": "Pig",
+  "count": 2,
+  "ctx": "chicken\",weight:40,minAmount:1,maxAmount:1}])},pig:{id:\"pig\",name:\"Pig\",description:\"A well-fed pig, entirely unbothered by your approach\",icon:\"🐷\",levelRequire"
+ },
+ {
+  "text": "Chef",
+  "count": 2,
+  "ctx": "vel\",skill:l.SMITHING,targetValue:50}],order:14},{id:\"chef\",name:\"Chef\",description:\"Reach level 50 in Cooking\",category:he.SKILLS,tier:me.GOLD,icon:\"🍳\",conditi"
+ },
+ {
+  "text": "Lich",
+  "count": 2,
+  "ctx": "lets\",chance:32,minAmount:1,maxAmount:1}])},lich:{id:\"lich\",name:\"Lich\",description:\"An undead sorcerer who traded mortality for power over the arcane\",icon:\"🧙\""
+ },
+ {
+  "text": "Mage",
+  "count": 2,
+  "ctx": "{critChanceBonus:.05,critDamageBonus:.15}},mage:{id:\"mage\",name:\"Mage\",description:\"Intellectual polymath. Best enchanter, strong at jewelry and cooking. Highes"
+ },
+ {
+  "text": "Mine",
+  "count": 2,
+  "ctx": "ue:.03,processingType:\"fletching\"}),Ts({id:\"mine_entrance\",name:\"Mine\",description:\"A reinforced mine entrance with tunnels, supports, and ventilation shafts.\","
+ },
+ {
+  "text": "Wolf",
+  "count": 2,
+  "ctx": "g_rod\",weight:5,minAmount:1,maxAmount:1}])},wolf:{id:\"wolf\",name:\"Wolf\",description:\"A fierce pack predator\",icon:\"🐺\",levelRequired:20,areaRequired:\"forest\",bas"
+ },
+ {
+  "text": "Alien",
+  "count": 2,
+  "ctx": ",verdant_accord:100},respecBaseCost:25},alien:{id:\"alien\",name:\"Alien\",description:\"Your crystals are crude. Let me show you resonance. Otherworldly crystal res"
+ },
+ {
+  "text": "Bacon",
+  "count": 2,
+  "ctx": "en\",minAmount:1,maxAmount:1}],icon:\"🍗\"},bacon:{id:\"bacon\",name:\"Bacon\",description:\"Smoke pork over the coals until the edges catch\",skill:l.COOKING,levelRequir"
+ },
+ {
+  "text": "Dwarf",
+  "count": 2,
+  "ctx": "urn t?t.agilityFailModifier:0}const xn={dwarf:{id:\"dwarf\",name:\"Dwarf\",description:\"The mountain remembers every blow. Born underground with stone-sense. Suprem"
+ },
+ {
+  "text": "Mecha",
+  "count": 2,
+  "ctx": "verdant_accord:-100},respecBaseCost:25},mecha:{id:\"mecha\",name:\"Mecha\",description:\"Efficiency is the highest form of intelligence. Bio-AI race born from starsi"
+ },
+ {
+  "text": "Rogue",
+  "count": 2,
+  "ctx": "festealBonus:.05,voidAffinityBonus:.1}},rogue:{id:\"rogue\",name:\"Rogue\",description:\"Speed demon. Best at agility, exploration, and crafting. Worst smither and b"
+ },
+ {
+  "text": "Shade",
+  "count": 2,
+  "ctx": "\",chance:200,minAmount:1,maxAmount:1}])},shade:{id:\"shade\",name:\"Shade\",description:\"A dark spirit born from shadow magic deep in the caverns\",icon:\"🌑\",levelReq"
+ },
+ {
+  "text": "Bandit",
+  "count": 2,
+  "ctx": "_hide\",minAmount:1,maxAmount:1}],[])},bandit:{id:\"bandit\",name:\"Bandit\",description:\"A dangerous outlaw\",icon:\"🏴‍☠️\",levelRequired:30,areaRequired:\"forest\",base"
+ },
+ {
+  "text": "Cleave",
+  "count": 2,
+  "ctx": "1e6)return null;switch(e){case\"melee\":return{id:\"cleave\",name:\"Cleave\",description:\"A sweeping slash that deals bonus damage to the target.\",chance:.1,effect:{t"
+ },
+ {
+  "text": "Dragon",
+  "count": 2,
+  "ctx": "chance:26,minAmount:1,maxAmount:1}])},dragon:{id:\"dragon\",name:\"Dragon\",description:\"A legendary fire-breathing beast\",icon:\"🐉\",levelRequired:85,areaRequired:\"c"
+ },
+ {
+  "text": "Triton",
+  "count": 2,
+  "ctx": "dant_accord:-200},respecBaseCost:25},triton:{id:\"triton\",name:\"Triton\",description:\"The tides carry gifts to those who listen. Aquatic heritage, masters of the "
+ },
+ {
+  "text": "Armoury",
+  "count": 2,
+  "ctx": "eValue:.04,processingType:\"smithing\"}),Ts({id:\"armoury\",name:\"Armoury\",description:\"A well-organised armoury with weapon racks, armour stands, and polishing too"
+ },
+ {
+  "text": "Chicken",
+  "count": 2,
+  "ctx": "th?{tertiaryRolls:s}:{}}}const Ar={chicken:{id:\"chicken\",name:\"Chicken\",description:\"A weak but feisty chicken\",icon:\"🐔\",levelRequired:1,baseInterval:2700,baseS"
+ },
+ {
+  "text": "Kitchen",
+  "count": 2,
+  "ctx": "tType:\"resource_bonus\",baseValue:.05}),Ts({id:\"kitchen\",name:\"Kitchen\",description:\"A fully-equipped kitchen with ovens, prep surfaces, and spice racks.\",icon:\""
+ },
+ {
+  "text": "Paladin",
+  "count": 2,
+  "ctx": "s:.1,specialAttackChanceBonus:0}},paladin:{id:\"paladin\",name:\"Paladin\",description:\"Slow but rewarding. Best cook and builder. Mastery XP bonus across many skil"
+ },
+ {
+  "text": "Tin Bar",
+  "count": 2,
+  "ctx": "nAmount:1,maxAmount:1}],icon:\"🟫\"},tin_bar:{id:\"tin_bar\",name:\"Tin Bar\",description:\"Smelt tin ore into a refined bar\",skill:l.SMITHING,levelRequired:1,baseInter"
+ },
+ {
+  "text": "Warlock",
+  "count": 2,
+  "ctx": ":.25,specialAttackChanceBonus:0}},warlock:{id:\"warlock\",name:\"Warlock\",description:\"Dark magic specialist. Best enchanter and jeweler. Worst physical laborer. U"
+ },
+ {
+  "text": "Gold Bar",
+  "count": 2,
+  "ctx": "ount:1,maxAmount:1}],icon:\"⬛\"},gold_bar:{id:\"gold_bar\",name:\"Gold Bar\",description:\"Smelt gold ore into a precious bar\",skill:l.SMITHING,levelRequired:55,baseIn"
+ },
+ {
+  "text": "Iron Bar",
+  "count": 2,
+  "ctx": "ount:1,maxAmount:1}],icon:\"🟤\"},iron_bar:{id:\"iron_bar\",name:\"Iron Bar\",description:\"Smelt iron ore into a sturdy bar\",skill:l.SMITHING,levelRequired:25,baseInte"
+ },
+ {
+  "text": "Keen Eye",
+  "count": 2,
+  "ctx": ":2}}]},jw={skill:l.EXPLORATION,nodes:[{id:\"ex_keen_eye\",name:\"Keen Eye\",description:\"+5% Exploration Action Speed\",icon:\"👁️\",skill:l.EXPLORATION,tier:ne.TIER_1,"
+ },
+ {
+  "text": "Skeleton",
+  "count": 2,
+  "ctx": "t:3,minAmount:1,maxAmount:1}])},skeleton:{id:\"skeleton\",name:\"Skeleton\",description:\"An animated pile of bones: relentless but brittle\",icon:\"💀\",levelRequired:1"
+ },
+ {
+  "text": "Void Bar",
+  "count": 2,
+  "ctx": "unt:2}],icon:\"⚙️\"},smelt_void_bar:{id:\"smelt_void_bar\",name:\"Void Bar\",description:\"Smelt void ore into a dense bar infused with void energy. Requires Smithing "
+ },
+ {
+  "text": "Bone Meal",
+  "count": 2,
+  "ctx": "t:1,maxAmount:1}],icon:\"🧵\"},bone_meal:{id:\"bone_meal\",name:\"Bone Meal\",description:\"Grind bones into useful meal\",skill:l.CRAFTING,levelRequired:1,baseInterval:"
+ },
+ {
+  "text": "Bowstring",
+  "count": 2,
+  "ctx": "Object.values(ac)}const ic={bowstring:{id:\"bowstring\",name:\"Bowstring\",description:\"Craft a strong string from chicken feathers\",skill:l.CRAFTING,levelRequired:"
+ },
+ {
+  "text": "Gold Ring",
+  "count": 2,
+  "ctx": ":\"action_speed\",value:.06}]},gold_ring:{id:\"gold_ring\",name:\"Gold Ring\",description:\"An exquisite ring crafted from gold\",icon:\"💍\",slot:\"ring\",levelRequired:43,"
+ },
+ {
+  "text": "Iron Skin",
+  "count": 2,
+  "ctx": ":l.COMBAT}],position:{row:0,col:0}},{id:\"cb_iron_skin\",name:\"Iron Skin\",description:\"5% damage reduction\",icon:\"🛡️\",skill:l.COMBAT,tier:ne.TIER_1,cost:1,levelRe"
+ },
+ {
+  "text": "Steel Bar",
+  "count": 2,
+  "ctx": "t:1,maxAmount:1}],icon:\"🔘\"},steel_bar:{id:\"steel_bar\",name:\"Steel Bar\",description:\"Smelt iron ore with coal into a strong steel bar\",skill:l.SMITHING,levelRequ"
+ },
+ {
+  "text": "Bronze Bar",
+  "count": 2,
+  "ctx": ",maxAmount:1}],icon:\"⚪\"},bronze_bar:{id:\"bronze_bar\",name:\"Bronze Bar\",description:\"Smelt copper and tin ore into a bronze alloy bar\",skill:l.SMITHING,levelRequ"
+ },
+ {
+  "text": "Changeling",
+  "count": 2,
+  "ctx": "-300},respecBaseCost:25},changeling:{id:\"changeling\",name:\"Changeling\",description:\"I am whoever I need to be. Shape-shifting adaptability, masters of every env"
+ },
+ {
+  "text": "Copper Bar",
+  "count": 2,
+  "ctx": "n Ga.mine_star}const qa={copper_bar:{id:\"copper_bar\",name:\"Copper Bar\",description:\"Smelt copper ore into a refined bar\",skill:l.SMITHING,levelRequired:1,baseIn"
+ },
+ {
+  "text": "Lumberjack",
+  "count": 2,
+  "ctx": "ds:[{type:\"bonus\",value:1}],order:3},{id:\"lumberjack\",name:\"Lumberjack\",description:\"Cut 1,000 logs\",category:he.RESOURCES,tier:me.BRONZE,icon:\"🪵\",conditions:[{"
+ },
+ {
+  "text": "Pathfinder",
+  "count": 2,
+  "ctx": ",{id:\"exploration_110\",skill:l.EXPLORATION,level:110,name:\"Pathfinder\",description:\"+3% Exploration action speed\",appliesTo:l.EXPLORATION,bonusType:\"speed\",valu"
+ },
+ {
+  "text": "Silver Bar",
+  "count": 2,
+  "ctx": ",maxAmount:1}],icon:\"⚫\"},silver_bar:{id:\"silver_bar\",name:\"Silver Bar\",description:\"Smelt silver ore into a refined bar for jewelry\",skill:l.SMITHING,levelRequi"
+ },
+ {
+  "text": "Void Blade",
+  "count": 2,
+  "ctx": "lue:.05,skill:l.COMBAT}]},void_blade:{id:\"void_blade\",name:\"Void Blade\",description:\"A weapon forged from void essence, quick and sharp\",icon:\"🌌\",slot:\"mainHand"
+ },
+ {
+  "text": "Void Shade",
+  "count": 2,
+  "ctx": "Amount:1,maxAmount:1}])},void_shade:{id:\"void_shade\",name:\"Void Shade\",description:\"A wraith born from the void between worlds: almost impossible to strike with"
+ },
+ {
+  "text": "XP Grinder",
+  "count": 2,
+  "ctx": "otal_xp\",targetValue:1e3}],order:1},{id:\"xp_grinder\",name:\"XP Grinder\",description:\"Gain 100,000 total XP\",category:he.PROGRESSION,tier:me.SILVER,icon:\"⚡\",condi"
+ },
+ {
+  "text": "Action Hero",
+  "count": 2,
+  "ctx": ",value:\"XP Millionaire\"}],order:3},{id:\"action_hero\",name:\"Action Hero\",description:\"Complete 100 actions\",category:he.PROGRESSION,tier:me.BRONZE,icon:\"🎬\",condi"
+ },
+ {
+  "text": "Aurora Logs",
+  "count": 2,
+  "ctx": ":\"🌿\",category:\"logs\"},aurora_logs:{id:\"aurora_logs\",name:\"Aurora Logs\",description:\"Mystical logs that catch and refract sky-light\",icon:\"✨\",category:\"logs\"},wo"
+ },
+ {
+  "text": "Cooked Crab",
+  "count": 2,
+  "ctx": "xAmount:1}],icon:\"🥓\"},cooked_crab:{id:\"cooked_crab\",name:\"Cooked Crab\",description:\"Steam coastal crab to perfection\",skill:l.COOKING,levelRequired:15,baseInter"
+ },
+ {
+  "text": "Cooked Pike",
+  "count": 2,
+  "ctx": "xAmount:1}],icon:\"🍱\"},cooked_pike:{id:\"cooked_pike\",name:\"Cooked Pike\",description:\"Pan-fry river pike into a crispy, satisfying meal\",skill:l.COOKING,levelRequ"
+ },
+ {
+  "text": "Cooked Tuna",
+  "count": 2,
+  "ctx": "xAmount:1}],icon:\"🍲\"},cooked_tuna:{id:\"cooked_tuna\",name:\"Cooked Tuna\",description:\"Sear tuna into a premium steak\",skill:l.COOKING,levelRequired:60,baseInterva"
+ },
+ {
+  "text": "Copper Ring",
+  "count": 2,
+  "ctx": "eduction\",value:.03}]},copper_ring:{id:\"copper_ring\",name:\"Copper Ring\",description:\"A simple ring made of polished copper\",icon:\"💍\",slot:\"ring\",levelRequired:1"
+ },
+ {
+  "text": "Dark Knight",
+  "count": 2,
+  "ctx": "unt:1,maxAmount:1}])},dark_knight:{id:\"dark_knight\",name:\"Dark Knight\",description:\"An elite corrupted warrior\",icon:\"⚔️\",levelRequired:75,areaRequired:\"caverns"
+ },
+ {
+  "text": "First Steps",
+  "count": 2,
+  "ctx": ",75,99,105,110,115,120],sl=2e3,ry=[{id:\"first_steps\",name:\"First Steps\",description:\"Reach level 5 in any skill\",category:he.SKILLS,tier:me.BRONZE,icon:\"🌱\",cond"
+ },
+ {
+  "text": "Frost Giant",
+  "count": 2,
+  "ctx": "t:2,maxAmount:3}],[])},frost_giant:{id:\"frost_giant\",name:\"Frost Giant\",description:\"A towering ice-covered giant on the mountain peaks\",icon:\"🧊\",levelRequired:"
+ },
+ {
+  "text": "Grand Feast",
+  "count": 2,
+  "ctx": ":\"🍖\"},prepare_grand_feast:{id:\"prepare_grand_feast\",name:\"Grand Feast\",description:\"Prepare a grand feast from multiple fish: yields three portions.\",skill:l.CO"
+ },
+ {
+  "text": "Quick Hands",
+  "count": 2,
+  "ctx": "w={skill:l.CONSTRUCTION,nodes:[{id:\"con_quick_hands\",name:\"Quick Hands\",description:\"-5% Construction action time\",icon:\"🤲\",skill:l.CONSTRUCTION,tier:ne.TIER_1,"
+ },
+ {
+  "text": "Sea Serpent",
+  "count": 2,
+  "ctx": "t:1,maxAmount:1}],[])},sea_serpent:{id:\"sea_serpent\",name:\"Sea Serpent\",description:\"A large sea snake lurking in coastal waters\",icon:\"🐍\",levelRequired:25,area"
+ },
+ {
+  "text": "Silver Ring",
+  "count": 2,
+  "ctx": "on_speed\",value:.03}]},silver_ring:{id:\"silver_ring\",name:\"Silver Ring\",description:\"An elegant ring forged from silver\",icon:\"💍\",slot:\"ring\",skillRequired:l.CO"
+ },
+ {
+  "text": "Void Arrows",
+  "count": 2,
+  "ctx": "icon:\"🏹\"},craft_void_arrows:{id:\"craft_void_arrows\",name:\"Void Arrows\",description:\"Craft arrows tipped with void ore. Used in a Void Arrow Scroll (Enchanting 1"
+ },
+ {
+  "text": "Cooked Shark",
+  "count": 2,
+  "ctx": "ount:1}],icon:\"🦞\"},cooked_shark:{id:\"cooked_shark\",name:\"Cooked Shark\",description:\"Grill shark meat into a hearty meal\",skill:l.COOKING,levelRequired:85,baseIn"
+ },
+ {
+  "text": "Cooked Trout",
+  "count": 2,
+  "ctx": "ount:1}],icon:\"🐠\"},cooked_trout:{id:\"cooked_trout\",name:\"Cooked Trout\",description:\"Pan-fry trout into a delicious meal\",skill:l.COOKING,levelRequired:30,baseIn"
+ },
+ {
+  "text": "Crab Warrior",
+  "count": 2,
+  "ctx": "t:1,maxAmount:1}])},crab_warrior:{id:\"crab_warrior\",name:\"Crab Warrior\",description:\"An armored crustacean guardian on the shore\",icon:\"🦀\",levelRequired:18,area"
+ },
+ {
+  "text": "Forge Master",
+  "count": 2,
+  "ctx": "gold:675},weight:8},{id:\"daily_medium_smithing_25\",name:\"Forge Master\",description:\"Complete 250 Smithing actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"⚒️\","
+ },
+ {
+  "text": "Giant Spider",
+  "count": 2,
+  "ctx": "t:1,maxAmount:1}])},giant_spider:{id:\"giant_spider\",name:\"Giant Spider\",description:\"A monstrous arachnid that weaves webs between ancient trees\",icon:\"🕷️\",leve"
+ },
+ {
+  "text": "Goblin Crown",
+  "count": 2,
+  "ctx": ",value:.04}]}},Y2={goblin_crown:{id:\"goblin_crown\",name:\"Goblin Crown\",description:\"The stolen crown of the goblin chief - crude but oddly effective: +8% combat"
+ },
+ {
+  "text": "Teak Longbow",
+  "count": 2,
+  "ctx": "ount:1}],icon:\"🏹\"},teak_longbow:{id:\"teak_longbow\",name:\"Teak Longbow\",description:\"Fletching practice: a longbow that sells for less than its inputs and cannot"
+ }
+]

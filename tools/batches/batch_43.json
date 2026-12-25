@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "Void Warlord",
+  "count": 2,
+  "ctx": "t:100}],rolls:1})},void_warlord:{id:\"void_warlord\",name:\"Void Warlord\",description:\"The supreme commander of the void armies: wielding weapons that unmake reali"
+ },
+ {
+  "text": "Action Legend",
+  "count": 2,
+  "ctx": "ed\",targetValue:1e4}],order:5},{id:\"action_legend\",name:\"Action Legend\",description:\"Complete 100,000 actions\",category:he.PROGRESSION,tier:me.GOLD,icon:\"🎭\",con"
+ },
+ {
+  "text": "Aetherite Bar",
+  "count": 2,
+  "ctx": "t:1}],icon:\"🟢\"},aetherite_bar:{id:\"aetherite_bar\",name:\"Aetherite Bar\",description:\"Smelt aetherite ore with coal into a humming crystalline bar\",skill:l.SMITHI"
+ },
+ {
+  "text": "Cooked Minnow",
+  "count": 2,
+  "ctx": ",icon:\"👑\"}},ac={cooked_minnow:{id:\"cooked_minnow\",name:\"Cooked Minnow\",description:\"Gently grill a pond minnow over open flame\",skill:l.COOKING,levelRequired:1,"
+ },
+ {
+  "text": "Cooked Salmon",
+  "count": 2,
+  "ctx": "t:1}],icon:\"🍱\"},cooked_salmon:{id:\"cooked_salmon\",name:\"Cooked Salmon\",description:\"Grill salmon to perfection\",skill:l.COOKING,levelRequired:45,baseInterval:47"
+ },
+ {
+  "text": "Cooked Shrimp",
+  "count": 2,
+  "ctx": "t:1}],icon:\"🐠\"},cooked_shrimp:{id:\"cooked_shrimp\",name:\"Cooked Shrimp\",description:\"Cook raw shrimp into a tasty meal\",skill:l.COOKING,levelRequired:1,baseInter"
+ },
+ {
+  "text": "Elemental Orb",
+  "count": 2,
+  "ctx": "n\",value:.02}]},elemental_orb:{id:\"elemental_orb\",name:\"Elemental Orb\",description:\"An orb pulsing with combined elemental energies: amplifies magical power\",ic"
+ },
+ {
+  "text": "Fisher's Dock",
+  "count": 2,
+  "ctx": ":\"xp_bonus\",baseValue:.05}),Ts({id:\"fishers_dock\",name:\"Fisher's Dock\",description:\"A sturdy dock extending into the water, giving better access to fish.\",icon:"
+ },
+ {
+  "text": "Grand Citadel",
+  "count": 2,
+  "ctx": "cessingType:\"enchanting\"}),Ts({id:\"grand_citadel\",name:\"Grand Citadel\",description:\"A magnificent fortified citadel: the pinnacle of construction mastery. Impro"
+ },
+ {
+  "text": "Master Angler",
+  "count": 2,
+  "ctx": "5}],position:{row:1,col:4}},{id:\"fs_master_angler\",name:\"Master Angler\",description:\"+12% Fishing Action Speed\",icon:\"🌪️\",skill:l.FISHING,tier:ne.TIER_3,cost:3,"
+ },
+ {
+  "text": "Titan's Grasp",
+  "count": 2,
+  "ctx": "multiplier:2.5}}},titans_grasp:{id:\"titans_grasp\",name:\"Titan's Grasp\",description:\"Gauntlets torn from the Primordial Titan itself: amplify all combat capabili"
+ },
+ {
+  "text": "Wooden Arrows",
+  "count": 2,
+  "ctx": "s(dc)}const uc={wooden_arrows:{id:\"wooden_arrows\",name:\"Wooden Arrows\",description:\"Carve normal logs into basic arrows\",skill:l.FLETCHING,levelRequired:1,baseI"
+ },
+ {
+  "text": "Ancient Dragon",
+  "count": 2,
+  "ctx": "Amount:1}])},ancient_dragon:{id:\"ancient_dragon\",name:\"Ancient Dragon\",description:\"A primordial dragon of immeasurable power, guardian of forgotten knowledge\","
+ },
+ {
+  "text": "Birch Shortbow",
+  "count": 2,
+  "ctx": "}],icon:\"🏹\"},birch_shortbow:{id:\"birch_shortbow\",name:\"Birch Shortbow\",description:\"Craft a light, springy bow from coastal birch wood\",skill:l.FLETCHING,levelR"
+ },
+ {
+  "text": "Cooked Chicken",
+  "count": 2,
+  "ctx": "}],icon:\"🍤\"},cooked_chicken:{id:\"cooked_chicken\",name:\"Cooked Chicken\",description:\"Roast chicken meat into a hearty meal\",skill:l.COOKING,levelRequired:1,baseI"
+ },
+ {
+  "text": "Cooked Herring",
+  "count": 2,
+  "ctx": "}],icon:\"🐟\"},cooked_herring:{id:\"cooked_herring\",name:\"Cooked Herring\",description:\"Smoke herring for rich flavor\",skill:l.COOKING,levelRequired:20,baseInterval"
+ },
+ {
+  "text": "Cooked Lobster",
+  "count": 2,
+  "ctx": "}],icon:\"🐢\"},cooked_lobster:{id:\"cooked_lobster\",name:\"Cooked Lobster\",description:\"Steam lobster into a delicacy\",skill:l.COOKING,levelRequired:75,baseInterval"
+ },
+ {
+  "text": "Cooked Sardine",
+  "count": 2,
+  "ctx": "}],icon:\"🦀\"},cooked_sardine:{id:\"cooked_sardine\",name:\"Cooked Sardine\",description:\"Grill sardines to perfection\",skill:l.COOKING,levelRequired:10,baseInterval:"
+ },
+ {
+  "text": "Deep Knowledge",
+  "count": 2,
+  "ctx": ",position:{row:1,col:1}},{id:\"con_deep_knowledge\",name:\"Deep Knowledge\",description:\"+10% Construction XP gain\",icon:\"📚\",skill:l.CONSTRUCTION,tier:ne.TIER_2,cos"
+ },
+ {
+  "text": "Goblin Leather",
+  "count": 2,
+  "ctx": "}],icon:\"💀\"},goblin_leather:{id:\"goblin_leather\",name:\"Goblin Leather\",description:\"Process goblin materials into leather\",skill:l.CRAFTING,levelRequired:15,bas"
+ },
+ {
+  "text": "Hunter's Cabin",
+  "count": 2,
+  "ctx": "xp_bonus\",baseValue:.03}),Ts({id:\"hunters_cabin\",name:\"Hunter's Cabin\",description:\"A rugged cabin stocked with supplies for the battlefield.\",icon:\"⚔️\",areaId:"
+ },
+ {
+  "text": "Monster Slayer",
+  "count": 2,
+  "ctx": "alue:100}],order:11},{id:\"monster_slayer_combat\",name:\"Monster Slayer\",description:\"Defeat at least 50 of each enemy type\",category:he.COMBAT,tier:me.GOLD,icon:"
+ },
+ {
+  "text": "Silver Setting",
+  "count": 2,
+  "ctx": ",forge_silver_setting:{id:\"forge_silver_setting\",name:\"Silver Setting\",description:\"Shape a silver bar into precision settings for gem mounting\",skill:l.SMITHIN"
+ },
+ {
+  "text": "Starsilver Bar",
+  "count": 2,
+  "ctx": "}],icon:\"🟡\"},starsilver_bar:{id:\"starsilver_bar\",name:\"Starsilver Bar\",description:\"Smelt starsilver ore with coal into a pale-blue bar\",skill:l.SMITHING,levelR"
+ },
+ {
+  "text": "Starsilver Ore",
+  "count": 2,
+  "ctx": "tegory:\"ore\"},starsilver_ore:{id:\"starsilver_ore\",name:\"Starsilver Ore\",description:\"Pale-blue ore with a faint inner glow\",icon:\"🔵\",category:\"ore\"},stormforge_"
+ },
+ {
+  "text": "Stormforge Bar",
+  "count": 2,
+  "ctx": "}],icon:\"🔵\"},stormforge_bar:{id:\"stormforge_bar\",name:\"Stormforge Bar\",description:\"Smelt stormforge ore with coal into a lightning-veined bar\",skill:l.SMITHING"
+ },
+ {
+  "text": "Stormforge Ore",
+  "count": 2,
+  "ctx": "tegory:\"ore\"},stormforge_ore:{id:\"stormforge_ore\",name:\"Stormforge Ore\",description:\"Dense, dark-iron ore shot through with lightning veins\",icon:\"🟢\",category:\""
+ },
+ {
+  "text": "Agility Grounds",
+  "count": 2,
+  "ctx": "ssingType:\"crafting\"}),Ts({id:\"agility_grounds\",name:\"Agility Grounds\",description:\"Dedicated training grounds with obstacles, balance beams, and climbing walls"
+ },
+ {
+  "text": "Artisan Setting",
+  "count": 2,
+  "ctx": "icon:\"💎\"},artisan_setting:{id:\"artisan_setting\",name:\"Artisan Setting\",description:\"Set gold wire and refined gem dust into a mount; Jewelry practice, no recipe"
+ },
+ {
+  "text": "Aurora Shortbow",
+  "count": 2,
+  "ctx": "],icon:\"👻\"},magic_shortbow:{id:\"magic_shortbow\",name:\"Aurora Shortbow\",description:\"Craft an enchanted shortbow from sky-touched aurora wood\",skill:l.FLETCHING,"
+ },
+ {
+  "text": "Chain Lightning",
+  "count": 2,
+  "ctx": "ier:3}};case\"magic\":return{id:\"chain_lightning\",name:\"Chain Lightning\",description:\"A bolt of lightning that arcs through the target for heavy damage.\",chance:."
+ },
+ {
+  "text": "Crafting Studio",
+  "count": 2,
+  "ctx": "bonus\",baseValue:.05}),Ts({id:\"crafting_studio\",name:\"Crafting Studio\",description:\"A well-lit studio with precision tools, storage racks, and a materials organ"
+ },
+ {
+  "text": "Desert Scorpion",
+  "count": 2,
+  "ctx": "unt:1,maxAmount:1}],[])},scorpion:{id:\"scorpion\",name:\"Desert Scorpion\",description:\"A massive venomous scorpion that burrows in desert sands\",icon:\"🦂\",levelReq"
+ },
+ {
+  "text": "Leviathan Steak",
+  "count": 2,
+  "ctx": "cook_leviathan_steak:{id:\"cook_leviathan_steak\",name:\"Leviathan Steak\",description:\"Sear leviathan meat to perfection. The finest food in the game.\",skill:l.COO"
+ },
+ {
+  "text": "Nature's Bounty",
+  "count": 2,
+  "ctx": ",position:{row:1,col:3}},{id:\"wc_natures_bounty\",name:\"Nature's Bounty\",description:\"5% chance for double logs\",icon:\"🍀\",skill:l.WOODCUTTING,tier:ne.TIER_2,cost"
+ },
+ {
+  "text": "Prismatic Shard",
+  "count": 2,
+  "ctx": "aft_prismatic_shard:{id:\"craft_prismatic_shard\",name:\"Prismatic Shard\",description:\"Fuse faceted gems with refined dust under extreme pressure to create a shard"
+ },
+ {
+  "text": "Resource Tycoon",
+  "count": 2,
+  "ctx": "argetValue:1e4}],order:1},{id:\"resource_tycoon\",name:\"Resource Tycoon\",description:\"Collect 100,000 total resources\",category:he.RESOURCES,tier:me.SILVER,icon:\""
+ },
+ {
+  "text": "Steel Longsword",
+  "count": 2,
+  "ctx": "multiplier:1.5}}},steel_sword:{id:\"steel_sword\",name:\"Steel Longsword\",description:\"A finely forged steel blade with deadly precision\",icon:\"⚔️\",slot:\"mainHand\""
+ },
+ {
+  "text": "Treasure Hunter",
+  "count": 2,
+  "ctx": "position:{row:2,col:2}},{id:\"cb_treasure_hunter\",name:\"Treasure Hunter\",description:\"30% chance for double resource drops, earn 15 gold per action\",icon:\"💰\",ski"
+ },
+ {
+  "text": "Cooked Manta Ray",
+  "count": 2,
+  "ctx": "n:\"🍖\"},cooked_manta_ray:{id:\"cooked_manta_ray\",name:\"Cooked Manta Ray\",description:\"Grill manta ray into a magnificent feast worthy of the arcane realm\",skill:l"
+ },
+ {
+  "text": "Cooked Swordfish",
+  "count": 2,
+  "ctx": "n:\"🥡\"},cooked_swordfish:{id:\"cooked_swordfish\",name:\"Cooked Swordfish\",description:\"Grill swordfish into a hearty, restorative meal\",skill:l.COOKING,levelRequir"
+ },
+ {
+  "text": "Cooked Void Fish",
+  "count": 2,
+  "ctx": "icon:\"🍽️\"},cook_void_fish:{id:\"cook_void_fish\",name:\"Cooked Void Fish\",description:\"Cook void fish over arcane flame. Restores a significant amount of health.\","
+ },
+ {
+  "text": "Enchanting Spire",
+  "count": 2,
+  "ctx": "onus\",baseValue:.1}),Ts({id:\"enchanting_spire\",name:\"Enchanting Spire\",description:\"A towering spire channelling arcane energy, amplifying enchanting power.\",ic"
+ },
+ {
+  "text": "Primordial Beast",
+  "count": 2,
+  "ctx": "ls:1})},primordial_beast:{id:\"primordial_beast\",name:\"Primordial Beast\",description:\"A creature older than recorded history, encrusted in living stone\",icon:\"🦕\""
+ },
+ {
+  "text": "Redwood Shortbow",
+  "count": 2,
+  "ctx": "n:\"🎯\"},redwood_shortbow:{id:\"redwood_shortbow\",name:\"Redwood Shortbow\",description:\"Fletch a trade good from mountain redwood - it cannot be equipped\",skill:l.F"
+ },
+ {
+  "text": "Starsilver Blade",
+  "count": 2,
+  "ctx": "s:3}}},starsilver_sword:{id:\"starsilver_sword\",name:\"Starsilver Blade\",description:\"A blade of legendary sharpness and lightness\",icon:\"⚔️\",slot:\"mainHand\",leve"
+ },
+ {
+  "text": "Starwood Longbow",
+  "count": 2,
+  "ctx": "}],icon:\"🏹\"},elder_longbow:{id:\"elder_longbow\",name:\"Starwood Longbow\",description:\"Craft a precision longbow from dense, faintly luminous starwood; cannot be e"
+ },
+ {
+  "text": "Venomfang Dagger",
+  "count": 2,
+  "ctx": ".03}]},venomfang_dagger:{id:\"venomfang_dagger\",name:\"Venomfang Dagger\",description:\"A deadly dagger carved from the Broodmother's fang - coated in a venom that "
+ },
+ {
+  "text": "Woodcutter's Hut",
+  "count": 2,
+  "ctx": "r}% bonus`}}const qy=[Ts({id:\"woodcutters_hut\",name:\"Woodcutter's Hut\",description:\"A well-equipped hut for the local woodcutter. Improves Woodcutting efficienc"
+ },
+ {
+  "text": "Archon Phylactery",
+  "count": 2,
+  "ctx": "06}]},lichs_phylactery:{id:\"lichs_phylactery\",name:\"Archon Phylactery\",description:\"The Pale Archon's soul vessel: wearing it channels the power of undeath\",ico"
+ },
+ {
+  "text": "Cooked Anglerfish",
+  "count": 2,
+  "ctx": "🍣\"},cooked_anglerfish:{id:\"cooked_anglerfish\",name:\"Cooked Anglerfish\",description:\"Roast anglerfish over open flame for a surprisingly rich meal\",skill:l.COOKI"
+ },
+ {
+  "text": "Cooked Sea Turtle",
+  "count": 2,
+  "ctx": "🐡\"},cooked_sea_turtle:{id:\"cooked_sea_turtle\",name:\"Cooked Sea Turtle\",description:\"Slow-braise sea turtle for a highly restorative stew\",skill:l.COOKING,levelR"
+ },
+ {
+  "text": "Dragonfire Shield",
+  "count": 2,
+  "ctx": "}}},dragonfire_shield:{id:\"dragonfire_shield\",name:\"Dragonfire Shield\",description:\"Forged from elder dragon scales: radiates intense heat that deflects blows\","
+ },
+ {
+  "text": "Ring of Endurance",
+  "count": 2,
+  "ctx": "lue:.01}]},endurance_ring:{id:\"endurance_ring\",name:\"Ring of Endurance\",description:\"A powerful ring that enhances physical stamina and reduces fatigue\",icon:\"💍"
+ },
+ {
+  "text": "Starsilver Arrows",
+  "count": 2,
+  "ctx": "✨\"},starsilver_arrows:{id:\"starsilver_arrows\",name:\"Starsilver Arrows\",description:\"Fletch starsilver-tipped arrows from Starsilver Bars and Silvermoss Logs\",sk"
+ },
+ {
+  "text": "Void Warlord Helm",
+  "count": 2,
+  "ctx": "}]},void_warlord_helm:{id:\"void_warlord_helm\",name:\"Void Warlord Helm\",description:\"A fearsome helm claimed from the Void Warlord. Radiates commanding power.\",i"
+ },
+ {
+  "text": "Blacksmith's Forge",
+  "count": 2,
+  "ctx": "\",baseValue:.05}),Ts({id:\"blacksmiths_forge\",name:\"Blacksmith's Forge\",description:\"A master forge with bellows, anvils, and a full set of smithing tools.\",icon"
+ },
+ {
+  "text": "Cooked Stream Fish",
+  "count": 2,
+  "ctx": ",cooked_stream_fish:{id:\"cooked_stream_fish\",name:\"Cooked Stream Fish\",description:\"Pan-fry a creek fish into a light, flaky meal\",skill:l.COOKING,levelRequired"
+ },
+ {
+  "text": "Fletching Workshop",
+  "count": 2,
+  "ctx": "Type:\"cooking\"}),Ts({id:\"fletching_workshop\",name:\"Fletching Workshop\",description:\"A purpose-built workshop with jigs, vices, and feathering equipment.\",icon:\""
+ },
+ {
+  "text": "Cooked Abyssal Fish",
+  "count": 2,
+  "ctx": "oked_abyssal_fish:{id:\"cooked_abyssal_fish\",name:\"Cooked Abyssal Fish\",description:\"Prepare abyssal fish into the finest meal short of prestige-tier food\",skill"
+ },
+ {
+  "text": "Industrial Revolution",
+  "count": 2,
+  "ctx": "100}],order:5},{id:\"industrial_revolution\",name:\"Industrial Revolution\",description:\"Smelt 1,000 bars\",category:he.PRODUCTION,tier:me.GOLD,icon:\"🏭\",conditions:["
+ },
+ {
+  "text": "Stormforge Greatsword",
+  "count": 2,
+  "ctx": "},stormforge_sword:{id:\"stormforge_sword\",name:\"Stormforge Greatsword\",description:\"A devastating blade forged from stormforge\",icon:\"⚔️\",slot:\"mainHand\",levelR"
+ },
+ {
+  "text": "Hum",
+  "count": 1,
+  "ctx": "sPerPet:Go},pet_primordial_titan:{id:\"pet_primordial_titan\",name:\"Hum\",description:\"A pebble that hums in time with the Titan's heartbeat.\",source:{kind:\"dungeo"
+ },
+ {
+  "text": "Coal",
+  "count": 1,
+  "ctx": "ing fine jewelry\",icon:\"🔘\",category:\"ore\"},coal:{id:\"coal\",name:\"Coal\",description:\"Valuable fuel used in advanced smelting\",icon:\"⚫\",category:\"ore\"},gold_ore:{"
+ },
+ {
+  "text": "Lorc",
+  "count": 1,
+  "ctx": "tps://creativecommons.org/licenses/by/3.0/\",namedArtists:[{name:\"Lorc\",works:\"208 icons\",url:\"https://lorcblog.blogspot.com\"},{name:\"Delapouite\",works:\"151 icon"
+ },
+ {
+  "text": "Puff",
+  "count": 1,
+  "ctx": "ll:l.MINING},hoursPerPet:ri},pet_fishing:{id:\"pet_fishing\",name:\"Puff\",description:\"A pufferfish that floats beside you in its own ball of water.\",source:{kind:"
+ },
+ {
+  "text": "Sbed",
+  "count": 1,
+  "ctx": "5 icons\",url:\"https://game-icons.net/about.html#authors\"},{name:\"Sbed\",works:\"4 icons\",url:\"http://opengameart.org/content/95-game-icons\"},{name:\"DarkZaitzev\",w"
+ },
+ {
+  "text": "Twig",
+  "count": 1,
+  "ctx": "const ri=50,Go=5,Eo={pet_woodcutting:{id:\"pet_woodcutting\",name:\"Twig\",description:\"A walking sapling no taller than your boot.\",source:{kind:\"skill\",skill:l.WO"
+ },
+ {
+  "text": "Bones",
+  "count": 1,
+  "ctx": "bird hoarded.\",icon:\"🪺\",category:\"misc\"},bones:{id:\"bones\",name:\"Bones\",description:\"Remains from defeated enemies\",icon:\"🦴\",category:\"combat\"},chicken_feathers"
+ },
+ {
+  "text": "Forge",
+  "count": 1,
+  "ctx": "ctions/fish\",volume:.5,cooldown:300},{id:\"smithing_forge\",name:\"Forge\",category:st.ACTIONS,file:\"actions/forge\",volume:.5,cooldown:300},{id:\"cooking_sizzle\",nam"
+ },
+ {
+  "text": "Miner",
+  "count": 1,
+  "ctx": "kill:l.WOODCUTTING,targetValue:50}],order:10},{id:\"miner\",name:\"Miner\",description:\"Reach level 50 in Mining\",category:he.SKILLS,tier:me.GOLD,icon:\"⛏️\",conditio"
+ },
+ {
+  "text": "Skoll",
+  "count": 1,
+  "ctx": "token\",works:\"13 icons\",url:\"http://www.faithtoken.com\"},{name:\"Skoll\",works:\"8 icons\",url:\"https://game-icons.net/about.html#authors\"},{name:\"Caro Asercion\",wo"
+ },
+ {
+  "text": "Smith",
+  "count": 1,
+  "ctx": "el\",skill:l.COMBAT,targetValue:50}],order:13},{id:\"smith\",name:\"Smith\",description:\"Reach level 50 in Smithing\",category:he.SKILLS,tier:me.GOLD,icon:\"⚒️\",condit"
+ },
+ {
+  "text": "Stone",
+  "count": 1,
+  "ctx": "agical energy\",icon:\"💎\",category:\"ore\"},stone:{id:\"stone\",name:\"Stone\",description:\"Rough stone blocks quarried while mining. Used as a building material in Con"
+ },
+ {
+  "text": "Angler",
+  "count": 1,
+  "ctx": "wards:{gold:540},weight:10},{id:\"daily_medium_fishing_50\",name:\"Angler\",description:\"Complete 500 Fishing actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"🎣\",c"
+ },
+ {
+  "text": "Cobble",
+  "count": 1,
+  "ctx": "WOODCUTTING},hoursPerPet:ri},pet_mining:{id:\"pet_mining\",name:\"Cobble\",description:\"A pocket-sized heap of stones that clatters along behind you.\",source:{kind:"
+ },
+ {
+  "text": "Expert",
+  "count": 1,
+  "ctx": "ype:\"skill_level\",targetValue:25}],order:2},{id:\"expert\",name:\"Expert\",description:\"Reach level 50 in any skill\",category:he.SKILLS,tier:me.GOLD,icon:\"⭐\",condit"
+ },
+ {
+  "text": "Fisher",
+  "count": 1,
+  "ctx": "l\",skill:l.MINING,targetValue:50}],order:11},{id:\"fisher\",name:\"Fisher\",description:\"Reach level 50 in Fishing\",category:he.SKILLS,tier:me.GOLD,icon:\"🎣\",conditi"
+ },
+ {
+  "text": "Insano",
+  "count": 1,
+  "ctx": "xtra:0,reputationGainMultiplier:.95},insano:{id:\"insano\",name:\"Insano\",description:\"Maximum challenge. Brutal penalties, massive rewards.\",icon:\"☠️\",skulls:3,xp"
+ },
+ {
+  "text": "Master",
+  "count": 1,
+  "ctx": "type:\"skill_level\",targetValue:50}],order:3},{id:\"master\",name:\"Master\",description:\"Reach level 75 in any skill\",category:he.SKILLS,tier:me.PLATINUM,icon:\"💫\",c"
+ },
+ {
+  "text": "Quartz",
+  "count": 1,
+  "ctx": "with copper\",icon:\"⚪\",category:\"ore\"},quartz:{id:\"quartz\",name:\"Quartz\",description:\"A translucent crystal mined from forest rock\",icon:\"🤍\",category:\"ore\"},iron"
+ },
+ {
+  "text": "Sprint",
+  "count": 1,
+  "ctx": "skill:l.AGILITY}],position:{row:0,col:4}},{id:\"ag_sprint\",name:\"Sprint\",description:\"+8% Agility Action Speed\",icon:\"💨\",skill:l.AGILITY,tier:ne.TIER_2,cost:2,le"
+ },
+ {
+  "text": "Acrobat",
+  "count": 1,
+  "ctx": "kill:l.CRAFTING,targetValue:50}],order:17},{id:\"acrobat\",name:\"Acrobat\",description:\"Reach level 50 in Agility\",category:he.SKILLS,tier:me.SILVER,icon:\"🤸\",condi"
+ },
+ {
+  "text": "Artisan",
+  "count": 1,
+  "ctx": "ill:l.FLETCHING,targetValue:50}],order:16},{id:\"artisan\",name:\"Artisan\",description:\"Reach level 50 in Crafting\",category:he.SKILLS,tier:me.SILVER,icon:\"🧵\",cond"
+ },
+ {
+  "text": "Bulwark",
+  "count": 1,
+  "ctx": "kill:l.COMBAT}],position:{row:2,col:0}},{id:\"cb_bulwark\",name:\"Bulwark\",description:\"25% damage reduction, +25 max stamina\",icon:\"🌿\",skill:l.COMBAT,tier:ne.TIER"
+ },
+ {
+  "text": "Fortify",
+  "count": 1,
+  "ctx": "effects:[{stat:\"specialChance\",value:.2}]},{id:\"fortify\",name:\"Fortify\",description:\"A powerful blessing greatly reinforces your armor.\",icon:\"🏰\",levelRequired:"
+ },
+ {
+  "text": "No Life",
+  "count": 1,
+  "ctx": "alPlayTime\",targetValue:864e5}],order:11},{id:\"no_life\",name:\"No Life\",description:\"Play for 100 hours total\",category:he.PROGRESSION,tier:me.GOLD,icon:\"⏳\",cond"
+ },
+ {
+  "text": "Quoting",
+  "count": 1,
+  "ctx": "\"1 icon\",url:\"http://www.gnomosygoblins.blogspot.com\"},{name:\"Quoting\",works:\"1 icon\",url:\"https://game-icons.net/about.html#authors\"}]},{source:\"zapsplat\",name"
+ },
+ {
+  "text": "Salvage",
+  "count": 1,
+  "ctx": "ONSTRUCTION}],position:{row:1,col:3}},{id:\"con_salvage\",name:\"Salvage\",description:\"10% chance to preserve ALL material inputs\",icon:\"♻️\",skill:l.CONSTRUCTION,t"
+ },
+ {
+  "text": "Tin Ore",
+  "count": 1,
+  "ctx": "rafting\",icon:\"🟫\",category:\"ore\"},tin_ore:{id:\"tin_ore\",name:\"Tin Ore\",description:\"Soft silvery ore often combined with copper\",icon:\"⚪\",category:\"ore\"},quartz"
+ },
+ {
+  "text": "War Cry",
+  "count": 1,
+  "ctx": "tion:5,effects:[{stat:\"hpRegen\",value:3}]},{id:\"war_cry\",name:\"War Cry\",description:\"A battle cry fueled by sacred power.\",icon:\"📣\",levelRequired:55,bpCostPerAc"
+ },
+ {
+  "text": "Warm Up",
+  "count": 1,
+  "ctx": "ray\"}}const Tw={skill:l.AGILITY,nodes:[{id:\"ag_warm_up\",name:\"Warm Up\",description:\"+5% Agility Action Speed\",icon:\"⚡\",skill:l.AGILITY,tier:ne.TIER_1,cost:1,lev"
+ },
+ {
+  "text": "Archmage",
+  "count": 1,
+  "ctx": ":!0},{id:\"enchanting_120\",skill:l.ENCHANTING,level:120,name:\"Archmage\",description:\"T3 enchantments behave as T4\",appliesTo:l.ENCHANTING,bonusType:\"other\",value"
+ },
+ {
+  "text": "Backstab",
+  "count": 1,
+  "ctx": "attack_speed\",value:.05}],specialAttack:{id:\"backstab\",name:\"Backstab\",description:\"A vicious strike from the shadows dealing 2× damage.\",chance:.15,effect:{typ"
+ },
+ {
+  "text": "Bag Open",
+  "count": 1,
+  "ctx": "/unequip\",volume:.4,formats:[\"mp3\"]},{id:\"ui_bag_open\",name:\"Bag Open\",category:st.UI,file:\"ui/bag_open\",volume:.4,formats:[\"wav\"]},{id:\"ui_bag_close\",name:\"Bag"
+ },
+ {
+  "text": "Bar None",
+  "count": 1,
+  "ctx": "cient_dragon\"],targetValue:9}],order:13},{id:\"bar_none\",name:\"Bar None\",description:\"Reach mastery 99 on all bars\",category:he.MASTERY,tier:me.GOLD,icon:\"🔨\",con"
+ },
+ {
+  "text": "Bow Lore",
+  "count": 1,
+  "ctx": "l.FLETCHING}],position:{row:1,col:1}},{id:\"fl_bow_lore\",name:\"Bow Lore\",description:\"+10% Fletching XP gain\",icon:\"📚\",skill:l.FLETCHING,tier:ne.TIER_2,cost:2,le"
+ },
+ {
+  "text": "Campaign",
+  "count": 1,
+  "ctx": ",rewards:{gold:200},weight:6},{id:\"weekly_med_campaign\",name:\"Campaign\",description:\"Complete 5 combat operations\",type:be.WEEKLY,difficulty:ye.MEDIUM,icon:\"🏴\","
+ },
+ {
+  "text": "Carriage",
+  "count": 1,
+  "ctx": "uction:\"15%\",notes:\"Best cost reduction + long range\"},{name:\"Carriage\",icon:\"🚃\",speed:\"+20%\",range:\"Unlimited\",costReduction:\"10%\",notes:\"Can reach any area in"
+ },
+ {
+  "text": "Deep Cut",
+  "count": 1,
+  "ctx": "attack_speed\",value:.05}],specialAttack:{id:\"deep_cut\",name:\"Deep Cut\",description:\"A slashing wound that bleeds for 5 damage a tick over the next 3 ticks.\",cha"
+ },
+ {
+  "text": "Fletcher",
+  "count": 1,
+  "ctx": "ill:l.COOKING,targetValue:50}],order:15},{id:\"fletcher\",name:\"Fletcher\",description:\"Reach level 50 in Fletching\",category:he.SKILLS,tier:me.SILVER,icon:\"🏹\",con"
+ },
+ {
+  "text": "Gold Ore",
+  "count": 1,
+  "ctx": "lting\",icon:\"⚫\",category:\"ore\"},gold_ore:{id:\"gold_ore\",name:\"Gold Ore\",description:\"Precious golden ore, smelted into gold bars\",icon:\"🟡\",category:\"ore\"},stars"
+ },
+ {
+  "text": "Hardcore",
+  "count": 1,
+  "ctx": "a:0,reputationGainMultiplier:1},hardcore:{id:\"hardcore\",name:\"Hardcore\",description:\"Higher risk, higher reward. No selling, bank costs gold.\",icon:\"💀\",skulls:1"
+ },
+ {
+  "text": "Iron Ore",
+  "count": 1,
+  "ctx": " rock\",icon:\"🤍\",category:\"ore\"},iron_ore:{id:\"iron_ore\",name:\"Iron Ore\",description:\"Sturdy ore essential for strong equipment\",icon:\"🟤\",category:\"ore\"},silver_"
+ },
+ {
+  "text": "Oak Logs",
+  "count": 1,
+  "ctx": "rees\",icon:\"🌲\",category:\"logs\"},oak_logs:{id:\"oak_logs\",name:\"Oak Logs\",description:\"Sturdy logs from oak trees\",icon:\"🌳\",category:\"logs\"},willow_logs:{id:\"will"
+ },
+ {
+  "text": "Oak Tree",
+  "count": 1,
+  "ctx": ":1}],dropConfig:zt(),icon:\"🌲\"},oak_tree:{id:\"oak_tree\",name:\"Oak Tree\",description:\"A sturdy oak tree with strong wood\",skill:l.WOODCUTTING,levelRequired:10,are"
+ },
+ {
+  "text": "Obsidian",
+  "count": 1,
+  "ctx": "lity\",icon:\"🟨\",category:\"ore\"},obsidian:{id:\"obsidian\",name:\"Obsidian\",description:\"Volcanic glass formed deep underground: razor-sharp and valuable\",icon:\"⬛\",c"
+ },
+ {
+  "text": "Orc Tusk",
+  "count": 1,
+  "ctx": "ts\",icon:\"💰\",category:\"combat\"},orc_tusk:{id:\"orc_tusk\",name:\"Orc Tusk\",description:\"Large tusk from an orc\",icon:\"🦷\",category:\"combat\"},troll_skin:{id:\"troll_s"
+ },
+ {
+  "text": "Palisade",
+  "count": 1,
+  "ctx": "\"desert\",\"caverns\",\"arcane\"],KI=[{id:\"defense_wall_t1\",name:\"Palisade\",description:\"A wooden palisade providing basic area defense. +200 ownership threshold.\",i"
+ },
+ {
+  "text": "Purchase",
+  "count": 1,
+  "ctx": "g_close\",volume:.35,formats:[\"wav\"]},{id:\"ui_purchase\",name:\"Purchase\",category:st.UI,file:\"ui/purchase\",volume:.6,formats:[\"mp3\"]},{id:\"ui_sell\",name:\"Sell Ite"
+ },
+ {
+  "text": "Raw Crab",
+  "count": 1,
+  "ctx": "byss\",icon:\"🌊\",category:\"fish\"},raw_crab:{id:\"raw_crab\",name:\"Raw Crab\",description:\"A meaty coastal crab, delicious when cooked\",icon:\"🦀\",category:\"fish\"},raw_"
+ },
+ {
+  "text": "Raw Pike",
+  "count": 1,
+  "ctx": "oked\",icon:\"🦀\",category:\"fish\"},raw_pike:{id:\"raw_pike\",name:\"Raw Pike\",description:\"A fierce freshwater predator found in forest rivers\",icon:\"🐟\",category:\"fis"
+ },
+ {
+  "text": "Raw Pork",
+  "count": 1,
+  "ctx": "oked\",icon:\"🍗\",category:\"fish\"},raw_pork:{id:\"raw_pork\",name:\"Raw Pork\",description:\"Fresh pork, ready for the fire\",icon:\"🥩\",category:\"fish\"},forest_herbs:{id:"
+ },
+ {
+  "text": "Raw Tuna",
+  "count": 1,
+  "ctx": "meat\",icon:\"🐟\",category:\"fish\"},raw_tuna:{id:\"raw_tuna\",name:\"Raw Tuna\",description:\"Large ocean fish\",icon:\"🐟\",category:\"fish\"},raw_swordfish:{id:\"raw_swordfis"
+ },
+ {
+  "text": "Tin Rock",
+  "count": 1,
+  "ctx": ":1}],dropConfig:Kt(),icon:\"🟫\"},tin_rock:{id:\"tin_rock\",name:\"Tin Rock\",description:\"Soft silvery rock containing tin ore\",skill:l.MINING,levelRequired:10,areaRe"
+ },
+ {
+  "text": "True Aim",
+  "count": 1,
+  "ctx": "on\",value:8}],position:{row:2,col:4}},{id:\"fl_true_aim\",name:\"True Aim\",description:\"+8% Fletching Action Speed\",icon:\"🎯\",skill:l.FLETCHING,tier:ne.TIER_4,cost:"
+ },
+ {
+  "text": "Void Ore",
+  "count": 1,
+  "ctx": "on:\"📜\",category:\"combat\"}},ow={void_ore:{id:\"void_ore\",name:\"Void Ore\",description:\"Ore suffused with void energy, mined from the deepest pits. Used to smelt Vo"
+ },
+ {
+  "text": "Void Sea",
+  "count": 1,
+  "ctx": "onfig:Dt(),icon:\"🌊\"},fish_void_sea:{id:\"fish_void_sea\",name:\"Void Sea\",description:\"Cast a line into the void sea, where reality ends and hunger begins.\",skill:"
+ },
+ {
+  "text": "Voidling",
+  "count": 1,
+  "ctx": "rsPerPet:Go},pet_void_overlord:{id:\"pet_void_overlord\",name:\"Voidling\",description:\"A scrap of the Void Rift with one curious eye.\",source:{kind:\"dungeon\",dunge"
+ },
+ {
+  "text": "War Hero",
+  "count": 1,
+  "ctx": "\",value:.02}],position:{row:4,col:2}},{id:\"cb_war_hero\",name:\"War Hero\",description:\"-1 rep cost per operation kill per rank (max 3)\",icon:\"🎖️\",skill:l.COMBAT,t"
+ },
+ {
+  "text": "Zapsplat",
+  "count": 1,
+  "ctx": "me-icons.net/about.html#authors\"}]},{source:\"zapsplat\",name:\"Zapsplat\",description:\"Sound effects obtained from https://www.zapsplat.com\",url:\"https://www.zapsp"
+ },
+ {
+  "text": "Bag Close",
+  "count": 1,
+  "ctx": "g_open\",volume:.4,formats:[\"wav\"]},{id:\"ui_bag_close\",name:\"Bag Close\",category:st.UI,file:\"ui/bag_close\",volume:.35,formats:[\"wav\"]},{id:\"ui_purchase\",name:\"Pu"
+ },
+ {
+  "text": "Bark Echo",
+  "count": 1,
+  "ctx": "\",value:8}],position:{row:2,col:4}},{id:\"wc_bark_echo\",name:\"Bark Echo\",description:\"+8% Woodcutting Action Speed\",icon:\"🌲\",skill:l.WOODCUTTING,tier:ne.TIER_4,c"
+ },
+ {
+  "text": "Big Catch",
+  "count": 1,
+  "ctx": "l.FISHING}],position:{row:0,col:0}},{id:\"fs_big_catch\",name:\"Big Catch\",description:\"+5% Fishing resource gain\",icon:\"🐟\",skill:l.FISHING,tier:ne.TIER_1,cost:1,l"
+ },
+ {
+  "text": "Coal Rock",
+  "count": 1,
+  "ctx": "],dropConfig:Kt(),icon:\"🟨\"},coal_rock:{id:\"coal_rock\",name:\"Coal Rock\",description:\"A dark rock filled with coal deposits\",skill:l.MINING,levelRequired:40,areaR"
+ },
+ {
+  "text": "Crab Spot",
+  "count": 1,
+  "ctx": "],dropConfig:Dt(),icon:\"🐟\"},crab_spot:{id:\"crab_spot\",name:\"Crab Spot\",description:\"Rocky coastal pools teeming with meaty crabs\",skill:l.FISHING,levelRequired:"
+ },
+ {
+  "text": "Dedicated",
+  "count": 1,
+  "ctx": "layTime\",targetValue:36e5}],order:10},{id:\"dedicated\",name:\"Dedicated\",description:\"Play for 24 hours total\",category:he.PROGRESSION,tier:me.SILVER,icon:\"⌚\",con"
+ },
+ {
+  "text": "Deep Seam",
+  "count": 1,
+  "ctx": ",value:8}],position:{row:2,col:4}},{id:\"mn_deep_seam\",name:\"Deep Seam\",description:\"+8% Mining Action Speed\",icon:\"⛏️\",skill:l.MINING,tier:ne.TIER_4,cost:2,leve"
+ },
+ {
+  "text": "Enchanter",
+  "count": 1,
+  "ctx": "l:l.AGILITY,targetValue:50}],order:18},{id:\"enchanter\",name:\"Enchanter\",description:\"Reach level 50 in Enchanting\",category:he.SKILLS,tier:me.SILVER,icon:\"🔮\",co"
+ },
+ {
+  "text": "Exhausted",
+  "count": 1,
+  "ctx": "le:\"errors/denied\",volume:.5},{id:\"stamina_exhausted\",name:\"Exhausted\",category:st.ERRORS,file:\"errors/exhausted\",volume:.6}],d5=new Map(Xy.map(e=>[e.id,e]));fu"
+ },
+ {
+  "text": "Fortitude",
+  "count": 1,
+  "ctx": ":l.COMBAT}],position:{row:1,col:0}},{id:\"cb_fortitude\",name:\"Fortitude\",description:\"10% damage reduction, +5% mastery XP\",icon:\"📦\",skill:l.COMBAT,tier:ne.TIER_"
+ },
+ {
+  "text": "Fortune I",
+  "count": 1,
+  "ctx": "count\",value:30}]},{id:\"resource_multiplier_upgrade_1\",name:\"Fortune I\",description:\"Permanent +1% resource gain\",icon:\"🍀\",category:je.UPGRADES,itemType:we.RESO"
+ },
+ {
+  "text": "Freesound",
+  "count": 1,
+  "ctx": "dor-zustand-CTOy2FFj.js\";const n=[{source:\"freesound\",name:\"Freesound\",description:\"Sound effects from the Freesound community: each sound's own license is list"
+ },
+ {
+  "text": "Gladiator",
+  "count": 1,
+  "ctx": "esDefeated\",targetValue:100}],order:2},{id:\"gladiator\",name:\"Gladiator\",description:\"Defeat 1,000 enemies\",category:he.COMBAT,tier:me.SILVER,icon:\"🛡️\",condition"
+ },
+ {
+  "text": "Gold Rock",
+  "count": 1,
+  "ctx": "],dropConfig:Kt(),icon:\"⚫\"},gold_rock:{id:\"gold_rock\",name:\"Gold Rock\",description:\"A precious rock containing gold ore\",skill:l.MINING,levelRequired:55,areaReq"
+ },
+ {
+  "text": "Gold Rush",
+  "count": 1,
+  "ctx": "rds:{gold:2438},weight:7},{id:\"weekly_medium_gold_200\",name:\"Gold Rush\",description:\"Earn 2,000 gold\",type:be.WEEKLY,difficulty:ye.MEDIUM,icon:\"💰\",conditions:[{"
+ },
+ {
+  "text": "Gold Wire",
+  "count": 1,
+  "ctx": ".\",icon:\"✨\",category:\"gems\"},gold_wire:{id:\"gold_wire\",name:\"Gold Wire\",description:\"Thin wire drawn from refined gold, used in jewelry settings\",icon:\"🪙\",categ"
+ },
+ {
+  "text": "Hatchling",
+  "count": 1,
+  "ctx": "ursPerPet:Go},pet_elder_dragon:{id:\"pet_elder_dragon\",name:\"Hatchling\",description:\"A dragon from the Elder Dragon's clutch, warm to the touch.\",source:{kind:\"d"
+ },
+ {
+  "text": "Honed Axe",
+  "count": 1,
+  "ctx": "STRUCTION}],position:{row:3,col:3}},{id:\"wc_honed_axe\",name:\"Honed Axe\",description:\"+2% Woodcutting Action Speed per rank (max 5)\",icon:\"🪓\",skill:l.WOODCUTTING"
+ },
+ {
+  "text": "Iron Rock",
+  "count": 1,
+  "ctx": "],dropConfig:Kt(),icon:\"🤍\"},iron_rock:{id:\"iron_rock\",name:\"Iron Rock\",description:\"A sturdy rock containing valuable iron ore\",skill:l.MINING,levelRequired:25,"
+ },
+ {
+  "text": "Iron Will",
+  "count": 1,
+  "ctx": "onze_boots\"],targetValue:5}],order:2},{id:\"iron_will\",name:\"Iron Will\",description:\"Craft a full iron armor set\",category:he.EQUIPMENT,tier:me.SILVER,icon:\"⚙️\","
+ },
+ {
+  "text": "Kier Heyl",
+  "count": 1,
+  "ctx": "orks:\"2 icons\",url:\"http://wjbstories.blogspot.com\"},{name:\"Kier Heyl\",works:\"1 icon\",url:\"https://game-icons.net/about.html#authors\"},{name:\"HeavenlyDog\",works"
+ },
+ {
+  "text": "Legendary",
+  "count": 1,
+  "ctx": "elsGained\",targetValue:100}],order:8},{id:\"legendary\",name:\"Legendary\",description:\"Gain 500 total levels across all skills\",category:he.PROGRESSION,tier:me.PLA"
+ },
+ {
+  "text": "Limestone",
+  "count": 1,
+  "ctx": "na\",icon:\"🔴\",category:\"ore\"},limestone:{id:\"limestone\",name:\"Limestone\",description:\"Pale sedimentary rock used in basic construction and crafting\",icon:\"🪨\",cat"
+ },
+ {
+  "text": "Maxed Out",
+  "count": 1,
+  "ctx": "kill_level\",targetValue:75}],order:4},{id:\"maxed_out\",name:\"Maxed Out\",description:\"Reach level 99 in any skill\",category:he.SKILLS,tier:me.DIAMOND,icon:\"✨\",con"
+ },
+ {
+  "text": "Ore Crate",
+  "count": 1,
+  "ctx": ":{gold:1500}}],iron_vanguard:[{id:\"vanguard_ore_pack\",name:\"Ore Crate\",description:\"A crate of iron ore and coal from Vanguard mines.\",icon:\"⛏️\",factionId:\"iron"
+ },
+ {
+  "text": "Pale Dust",
+  "count": 1,
+  "ctx": "icon:\"🌑\",category:\"combat\"},pale_dust:{id:\"pale_dust\",name:\"Pale Dust\",description:\"Powdered remnants of a fallen archon; sells for gold, no recipe uses it\",ico"
+ },
+ {
+  "text": "Pale Wisp",
+  "count": 1,
+  "ctx": "hoursPerPet:Go},pet_pale_archon:{id:\"pet_pale_archon\",name:\"Pale Wisp\",description:\"A cold light that slipped out of the Pale Archon.\",source:{kind:\"dungeon\",du"
+ },
+ {
+  "text": "Pike Spot",
+  "count": 1,
+  "ctx": "],dropConfig:Dt(),icon:\"🎣\"},pike_spot:{id:\"pike_spot\",name:\"Pike Spot\",description:\"A river bend where powerful pike lurk\",skill:l.FISHING,levelRequired:35,area"
+ },
+ {
+  "text": "Raw Shark",
+  "count": 1,
+  "ctx": "s\",icon:\"🦞\",category:\"fish\"},raw_shark:{id:\"raw_shark\",name:\"Raw Shark\",description:\"Massive predator from the deepest oceans\",icon:\"🦈\",category:\"fish\"},raw_aby"
+ },
+ {
+  "text": "Raw Trout",
+  "count": 1,
+  "ctx": "s\",icon:\"🐠\",category:\"fish\"},raw_trout:{id:\"raw_trout\",name:\"Raw Trout\",description:\"Freshwater fish from rivers and streams\",icon:\"🎣\",category:\"fish\"},raw_salm"
+ },
+ {
+  "text": "Resonance",
+  "count": 1,
+  "ctx": "NCHANTING}],position:{row:1,col:3}},{id:\"en_resonance\",name:\"Resonance\",description:\"+5% Enchanting resource gain\",icon:\"🍀\",skill:l.ENCHANTING,tier:ne.TIER_2,co"
+ },
+ {
+  "text": "Rich Vein",
+  "count": 1,
+  "ctx": "emented:!0},{id:\"mining_110\",skill:l.MINING,level:110,name:\"Rich Vein\",description:\"+3% Smithing action speed\",appliesTo:l.SMITHING,bonusType:\"speed\",value:.03,"
+ },
+ {
+  "text": "Sandstone",
+  "count": 1,
+  "ctx": "ng\",icon:\"🪨\",category:\"ore\"},sandstone:{id:\"sandstone\",name:\"Sandstone\",description:\"Warm-coloured desert rock with surprising durability\",icon:\"🟨\",category:\"or"
+ },
+ {
+  "text": "Scavenger",
+  "count": 1,
+  "ctx": ":l.COMBAT}],position:{row:1,col:3}},{id:\"cb_scavenger\",name:\"Scavenger\",description:\"+5% Combat loot gain\",icon:\"🍀\",skill:l.COMBAT,tier:ne.TIER_2,cost:2,levelRe"
+ },
+ {
+  "text": "Sharp Eye",
+  "count": 1,
+  "ctx": "ODCUTTING}],position:{row:0,col:2}},{id:\"wc_sharp_eye\",name:\"Sharp Eye\",description:\"+5% Woodcutting XP gain\",icon:\"👁️\",skill:l.WOODCUTTING,tier:ne.TIER_1,cost:"
+ },
+ {
+  "text": "Shellback",
+  "count": 1,
+  "ctx": "hoursPerPet:ri},pet_exploration:{id:\"pet_exploration\",name:\"Shellback\",description:\"A small turtle that has seen more of the world than you have.\",source:{kind:"
+ },
+ {
+  "text": "Skylocked",
+  "count": 1,
+  "ctx": "etValue:25e3}],order:8},{id:\"crystallize_1000_aether\",name:\"Skylocked\",description:\"Consume 1,000 Crystallized Aether on lv70+ Enchanting casts.\",category:he.PR"
+ },
+ {
+  "text": "Tactician",
+  "count": 1,
+  "ctx": "value:.05}],position:{row:0,col:2}},{id:\"cb_tactician\",name:\"Tactician\",description:\"+5% Combat XP gain\",icon:\"👁️\",skill:l.COMBAT,tier:ne.TIER_1,cost:1,levelReq"
+ },
+ {
+  "text": "Teak Logs",
+  "count": 1,
+  "ctx": "s\",icon:\"🌾\",category:\"logs\"},teak_logs:{id:\"teak_logs\",name:\"Teak Logs\",description:\"Dense tropical hardwood prized for crafting\",icon:\"🪵\",category:\"logs\"},redw"
+ },
+ {
+  "text": "Teak Tree",
+  "count": 1,
+  "ctx": "],dropConfig:zt(),icon:\"🍃\"},teak_tree:{id:\"teak_tree\",name:\"Teak Tree\",description:\"A hardwood tree with dense, valuable timber\",skill:l.WOODCUTTING,levelRequir"
+ },
+ {
+  "text": "The Cooks",
+  "count": 1,
+  "ctx": "){return Object.values(Ar)}const Qt={cooks:{id:\"cooks\",name:\"The Cooks\",description:\"Master chefs and culinary artisans\",icon:\"🍳\",skillFocus:[\"cooking\"],faction"
+ },
+ {
+  "text": "The Forge",
+  "count": 1,
+  "ctx": ":\"black_market\",joinRequirement:500},forge:{id:\"forge\",name:\"The Forge\",description:\"Smiths, miners, and builders\",icon:\"🔨\",skillFocus:[\"smithing\",\"mining\",\"con"
+ },
+ {
+  "text": "Tool Time",
+  "count": 1,
+  "ctx": "r\"},{type:\"bonus\",value:2}],order:46},{id:\"tool_time\",name:\"Tool Time\",description:\"Craft all tool types (pickaxes and hatchets)\",category:he.EQUIPMENT,tier:me."
+ },
+ {
+  "text": "Tree Chop",
+  "count": 1,
+  "ctx": "plete\",volume:.4,cooldown:200},{id:\"woodcutting_chop\",name:\"Tree Chop\",category:st.ACTIONS,file:\"actions/chop\",volume:.5,cooldown:300},{id:\"mining_hit\",name:\"Mi"
+ },
+ {
+  "text": "Tuna Spot",
+  "count": 1,
+  "ctx": "],dropConfig:Dt(),icon:\"🎣\"},tuna_spot:{id:\"tuna_spot\",name:\"Tuna Spot\",description:\"Large ocean fish\",skill:l.FISHING,levelRequired:60,areaRequired:\"desert\",bas"
+ },
+ {
+  "text": "Void Bolt",
+  "count": 1,
+  "ctx": "ue:.18,skill:l.COMBAT}],specialAttack:{id:\"void_bolt\",name:\"Void Bolt\",description:\"A bolt of void energy that deals 1.6× damage.\",chance:.12,effect:{type:\"bonu"
+ },
+ {
+  "text": "Void Nova",
+  "count": 1,
+  "ctx": "\"lifesteal\",value:.03}],specialAttack:{id:\"void_nova\",name:\"Void Nova\",description:\"An explosive nova of void energy dealing 2.5× damage.\",chance:.08,effect:{ty"
+ },
+ {
+  "text": "Void Rend",
+  "count": 1,
+  "ctx": "tack_speed\",value:.05}],specialAttack:{id:\"void_rend\",name:\"Void Rend\",description:\"A slash that tears through reality, dealing 2.5× damage.\",chance:.1,effect:{"
+ },
+ {
+  "text": "Void Rift",
+  "count": 1,
+  "ctx": "ight:150,minAmount:1,maxAmount:1}]}}},{id:\"void_rift\",name:\"Void Rift\",description:\"A tear in reality where void entities pour through, led by the Void Overlord"
+ },
+ {
+  "text": "Weekly XP",
+  "count": 1,
+  "ctx": "ewards:{gold:525},weight:8},{id:\"weekly_easy_xp_5000\",name:\"Weekly XP\",description:\"Gain 50,000 total XP\",type:be.WEEKLY,difficulty:ye.EASY,icon:\"✨\",conditions:"
+ },
+ {
+  "text": "Wolf Hide",
+  "count": 1,
+  "ctx": ",icon:\"👂\",category:\"combat\"},wolf_hide:{id:\"wolf_hide\",name:\"Wolf Hide\",description:\"Tough hide from wolves\",icon:\"🐺\",category:\"combat\"},bandit_loot:{id:\"bandit"
+ },
+ {
+  "text": "XP Legend",
+  "count": 1,
+  "ctx": "rds:{gold:7500},weight:8},{id:\"weekly_hard_xp_100000\",name:\"XP Legend\",description:\"Gain 1,000,000 total XP\",type:be.WEEKLY,difficulty:ye.HARD,icon:\"✨\",conditio"
+ },
+ {
+  "text": "XP Master",
+  "count": 1,
+  "ctx": "s:{gold:2250},weight:10},{id:\"weekly_medium_xp_25000\",name:\"XP Master\",description:\"Gain 250,000 total XP\",type:be.WEEKLY,difficulty:ye.MEDIUM,icon:\"✨\",conditio"
+ },
+ {
+  "text": "Zen Focus",
+  "count": 1,
+  "ctx": ",value:.5}],position:{row:2,col:2}},{id:\"ag_zen_focus\",name:\"Zen Focus\",description:\"+15% Agility XP gain, +5% mastery XP\",icon:\"💰\",skill:l.AGILITY,tier:ne.TIER"
+ },
+ {
+  "text": "Bank Vault",
+  "count": 1,
+  "ctx": "pGained\",targetValue:1e4}],order:3},{id:\"bank_vault\",name:\"Bank Vault\",description:\"Have 50 different resource types in inventory\",category:he.SPECIAL,tier:me.G"
+ },
+ {
+  "text": "Birch Logs",
+  "count": 1,
+  "ctx": "icon:\"🌳\",category:\"logs\"},birch_logs:{id:\"birch_logs\",name:\"Birch Logs\",description:\"Pale, smooth logs from coastal birch trees\",icon:\"🌾\",category:\"logs\"},teak_"
+ },
+ {
+  "text": "Birch Tree",
+  "count": 1,
+  "ctx": "ropConfig:zt(),icon:\"🌳\"},birch_tree:{id:\"birch_tree\",name:\"Birch Tree\",description:\"A slender coastal tree with pale, papery bark\",skill:l.WOODCUTTING,levelRequ"
+ },
+ {
+  "text": "Bronze Age",
+  "count": 1,
+  "ctx": "entCrafted\",targetValue:1}],order:1},{id:\"bronze_age\",name:\"Bronze Age\",description:\"Craft a full bronze armor set\",category:he.EQUIPMENT,tier:me.BRONZE,icon:\"🛡"
+ },
+ {
+  "text": "Carl Olsen",
+  "count": 1,
+  "ctx": ":\"3 icons\",url:\"http://darkzaitzev.deviantart.com\"},{name:\"Carl Olsen\",works:\"3 icons\",url:\"https://twitter.com/unstoppableCarl\"},{name:\"Cathelineau\",works:\"2 i"
+ },
+ {
+  "text": "Combat Hit",
+  "count": 1,
+  "ctx": "ons/sizzle\",volume:.4,cooldown:300},{id:\"combat_hit\",name:\"Combat Hit\",category:st.ACTIONS,file:\"actions/combat_hit\",volume:.6,cooldown:400},{id:\"combat_attack_"
+ },
+ {
+  "text": "Copper Ore",
+  "count": 1,
+  "ctx": "icon:\"💠\",category:\"logs\"},copper_ore:{id:\"copper_ore\",name:\"Copper Ore\",description:\"Common reddish-brown ore used in basic crafting\",icon:\"🟫\",category:\"ore\"},t"
+ },
+ {
+  "text": "Crab Shell",
+  "count": 1,
+  "ctx": "on:\"🧙\",category:\"combat\"},crab_shell:{id:\"crab_shell\",name:\"Crab Shell\",description:\"A tough shell from a coastal crab warrior\",icon:\"🦀\",category:\"combat\"},serp"
+ },
+ {
+  "text": "Deep Trawl",
+  "count": 1,
+  "ctx": "value:8}],position:{row:2,col:4}},{id:\"fs_deep_trawl\",name:\"Deep Trawl\",description:\"+8% Fishing resource gain\",icon:\"🎣\",skill:l.FISHING,tier:ne.TIER_4,cost:2,l"
+ },
+ {
+  "text": "Delapouite",
+  "count": 1,
+  "ctx": "ks:\"208 icons\",url:\"https://lorcblog.blogspot.com\"},{name:\"Delapouite\",works:\"151 icons\",url:\"https://delapouite.com\"},{name:\"Faithtoken\",works:\"13 icons\",url:\""
+ },
+ {
+  "text": "Double Cut",
+  "count": 1,
+  "ctx": "WELRY}],position:{row:1,col:2}},{id:\"jew_double_cut\",name:\"Double Cut\",description:\"10% chance to double the output of Jewelry crafting (not gem infusions)\",ico"
+ },
+ {
+  "text": "Eviscerate",
+  "count": 1,
+  "ctx": "t_chance\",value:.03}],specialAttack:{id:\"eviscerate\",name:\"Eviscerate\",description:\"A tearing slash that deals 2.2× damage.\",chance:.12,effect:{type:\"bonus_dama"
+ },
+ {
+  "text": "Faithtoken",
+  "count": 1,
+  "ctx": "te\",works:\"151 icons\",url:\"https://delapouite.com\"},{name:\"Faithtoken\",works:\"13 icons\",url:\"http://www.faithtoken.com\"},{name:\"Skoll\",works:\"8 icons\",url:\"http"
+ },
+ {
+  "text": "First Meal",
+  "count": 1,
+  "ctx": "le\",value:\"Combat Master\"}],order:5},{id:\"first_meal\",name:\"First Meal\",description:\"Cook any food\",category:he.PRODUCTION,tier:me.BRONZE,icon:\"🍳\",conditions:[{"
+ },
+ {
+  "text": "Forge Bond",
+  "count": 1,
+  "ctx": "MITHING}],position:{row:3,col:1}},{id:\"sm_forge_bond\",name:\"Forge Bond\",description:\"+6% Smithing XP; 8% of Smithing XP also goes to Construction\",icon:\"🏗️\",ski"
+ },
+ {
+  "text": "Fortune II",
+  "count": 1,
+  "ctx": "},maxPurchases:1},{id:\"resource_multiplier_upgrade_2\",name:\"Fortune II\",description:\"Permanent +2% resource gain\",icon:\"🍀\",category:je.UPGRADES,itemType:we.RESO"
+ },
+ {
+  "text": "Game Icons",
+  "count": 1,
+  "ctx": "TommyListens/sounds/839832/\"}]},{source:\"game-icons\",name:\"Game Icons\",description:\"Icons used throughout the UI, licensed under Creative Commons BY 3.0\",url:\"h"
+ },
+ {
+  "text": "Gold Baron",
+  "count": 1,
+  "ctx": "ards:{gold:8550},weight:5},{id:\"weekly_hard_gold_500\",name:\"Gold Baron\",description:\"Earn 5,000 gold\",type:be.WEEKLY,difficulty:ye.HARD,icon:\"💰\",conditions:[{ty"
+ },
+ {
+  "text": "Iron Lungs",
+  "count": 1,
+  "ctx": "AGILITY}],position:{row:1,col:0}},{id:\"ag_iron_lungs\",name:\"Iron Lungs\",description:\"+15 max stamina, 10% stamina efficiency\",icon:\"📦\",skill:l.AGILITY,tier:ne.T"
+ },
+ {
+  "text": "Iron Peaks",
+  "count": 1,
+  "ctx": "1843\",\"composiia_195664\",\"gb_10377\"]},{id:\"mountain\",name:\"Iron Peaks\",description:\"Jagged mountain ranges rich with precious ore veins.\",icon:\"⛰️\",travelTime:9"
+ },
+ {
+  "text": "Light Pack",
+  "count": 1,
+  "ctx": "ORATION}],position:{row:0,col:0}},{id:\"ex_light_pack\",name:\"Light Pack\",description:\"+5% Exploration XP gain\",icon:\"🎒\",skill:l.EXPLORATION,tier:ne.TIER_1,cost:1"
+ },
+ {
+  "text": "Lucky Cast",
+  "count": 1,
+  "ctx": "COOKING}],position:{row:3,col:3}},{id:\"fs_lucky_cast\",name:\"Lucky Cast\",description:\"+1% double catch chance per rank (max 5)\",icon:\"🍀\",skill:l.FISHING,tier:ne."
+ },
+ {
+  "text": "Lucky Lure",
+  "count": 1,
+  "ctx": "FISHING}],position:{row:1,col:3}},{id:\"fs_lucky_lure\",name:\"Lucky Lure\",description:\"5% chance for double fish\",icon:\"🍀\",skill:l.FISHING,tier:ne.TIER_2,cost:2,l"
+ },
+ {
+  "text": "Mana Burst",
+  "count": 1,
+  "ctx": "ifesteal\",value:.02}],specialAttack:{id:\"mana_burst\",name:\"Mana Burst\",description:\"An explosive surge of arcane power dealing 1.8× damage.\",chance:.1,effect:{t"
+ },
+ {
+  "text": "Maple Logs",
+  "count": 1,
+  "ctx": "icon:\"🍃\",category:\"logs\"},maple_logs:{id:\"maple_logs\",name:\"Maple Logs\",description:\"Quality logs from maple trees\",icon:\"🍁\",category:\"logs\"},silvermoss_logs:{i"
+ },
+ {
+  "text": "Maple Tree",
+  "count": 1,
+  "ctx": "ropConfig:zt(),icon:\"🪵\"},maple_tree:{id:\"maple_tree\",name:\"Maple Tree\",description:\"A beautiful maple tree with quality wood\",skill:l.WOODCUTTING,levelRequired:"
+ },
+ {
+  "text": "Mining Hit",
+  "count": 1,
+  "ctx": "tions/chop\",volume:.5,cooldown:300},{id:\"mining_hit\",name:\"Mining Hit\",category:st.ACTIONS,file:\"actions/mine\",volume:.5,cooldown:300},{id:\"fishing_catch\",name:"
+ },
+ {
+  "text": "Modal Open",
+  "count": 1,
+  "ctx": "n_start\",volume:.4,cooldown:100},{id:\"ui_modal_open\",name:\"Modal Open\",category:st.UI,file:\"ui/modal_open\",volume:.4,formats:[\"wav\"]},{id:\"ui_modal_close\",name:"
+ },
+ {
+  "text": "Motherlode",
+  "count": 1,
+  "ctx": ".MINING}],position:{row:2,col:0}},{id:\"mn_motherlode\",name:\"Motherlode\",description:\"10% chance for double resources, +5% resource gain\",icon:\"🌿\",skill:l.MINING"
+ },
+ {
+  "text": "Ore Seeker",
+  "count": 1,
+  "ctx": ".MINING}],position:{row:0,col:0}},{id:\"mn_ore_seeker\",name:\"Ore Seeker\",description:\"+5% Mining resource gain\",icon:\"🪨\",skill:l.MINING,tier:ne.TIER_1,cost:1,lev"
+ },
+ {
+  "text": "Quick Cast",
+  "count": 1,
+  "ctx": "2}}]},Ow={skill:l.FISHING,nodes:[{id:\"fs_quick_cast\",name:\"Quick Cast\",description:\"+5% Fishing Action Speed\",icon:\"⚡\",skill:l.FISHING,tier:ne.TIER_1,cost:1,lev"
+ },
+ {
+  "text": "Quick Cook",
+  "count": 1,
+  "ctx": "2}}]},Rw={skill:l.COOKING,nodes:[{id:\"ck_quick_cook\",name:\"Quick Cook\",description:\"+5% Cooking Action Speed\",icon:\"⚡\",skill:l.COOKING,tier:ne.TIER_1,cost:1,lev"
+ },
+ {
+  "text": "Raise Roof",
+  "count": 1,
+  "ctx": "ildProgress:12,icon:\"🧱\"},raise_roof:{id:\"raise_roof\",name:\"Raise Roof\",description:\"Add a sturdy roof using quality timber and iron supports.\",skill:l.CONSTRUCT"
+ },
+ {
+  "text": "Rapid Reel",
+  "count": 1,
+  "ctx": "FISHING}],position:{row:0,col:4}},{id:\"fs_rapid_reel\",name:\"Rapid Reel\",description:\"+8% Fishing Action Speed\",icon:\"💨\",skill:l.FISHING,tier:ne.TIER_2,cost:2,le"
+ },
+ {
+  "text": "Raw Minnow",
+  "count": 1,
+  "ctx": ",icon:\"🪨\",category:\"ore\"},raw_minnow:{id:\"raw_minnow\",name:\"Raw Minnow\",description:\"Tiny pond fish, good practice for new anglers\",icon:\"🐟\",category:\"fish\"},ra"
+ },
+ {
+  "text": "Raw Salmon",
+  "count": 1,
+  "ctx": "icon:\"🎣\",category:\"fish\"},raw_salmon:{id:\"raw_salmon\",name:\"Raw Salmon\",description:\"Prized fish with rich, flavorful meat\",icon:\"🐟\",category:\"fish\"},raw_tuna:{"
+ },
+ {
+  "text": "Raw Shrimp",
+  "count": 1,
+  "ctx": "icon:\"🐠\",category:\"fish\"},raw_shrimp:{id:\"raw_shrimp\",name:\"Raw Shrimp\",description:\"Fresh shrimp, can be cooked for food\",icon:\"🦐\",category:\"fish\"},raw_sardine"
+ },
+ {
+  "text": "Recognized",
+  "count": 1,
+  "ctx": ":\"custom\",targetValue:9}],order:38},{id:\"recognized\",name:\"Recognized\",description:\"Reach Known reputation with any faction (500 rep)\",category:he.PROGRESSION,t"
+ },
+ {
+  "text": "Relic Ring",
+  "count": 1,
+  "ctx": "}],icon:\"🌀\"},craft_relic_ring:{id:\"craft_relic_ring\",name:\"Relic Ring\",description:\"Set ancient relics into a void bar band to make an Astral Ring.\",skill:l.CRA"
+ },
+ {
+  "text": "Rich Veins",
+  "count": 1,
+  "ctx": ".MINING}],position:{row:1,col:0}},{id:\"mn_rich_veins\",name:\"Rich Veins\",description:\"+8% resource gain, +5% mastery XP\",icon:\"📦\",skill:l.MINING,tier:ne.TIER_2,c"
+ },
+ {
+  "text": "Rock Solid",
+  "count": 1,
+  "ctx": "gon_tree\"],targetValue:8}],order:10},{id:\"rock_solid\",name:\"Rock Solid\",description:\"Reach mastery 99 on all rocks\",category:he.MASTERY,tier:me.GOLD,icon:\"🪨\",co"
+ },
+ {
+  "text": "Shark Spot",
+  "count": 1,
+  "ctx": "ropConfig:Dt(),icon:\"🦞\"},shark_spot:{id:\"shark_spot\",name:\"Shark Spot\",description:\"Massive predator from the deepest oceans\",skill:l.FISHING,levelRequired:85,a"
+ },
+ {
+  "text": "Silver Ore",
+  "count": 1,
+  "ctx": ",icon:\"🟤\",category:\"ore\"},silver_ore:{id:\"silver_ore\",name:\"Silver Ore\",description:\"Lustrous ore prized for crafting fine jewelry\",icon:\"🔘\",category:\"ore\"},coa"
+ },
+ {
+  "text": "Soul Drain",
+  "count": 1,
+  "ctx": "ifesteal\",value:.02}],specialAttack:{id:\"soul_drain\",name:\"Soul Drain\",description:\"A surge of essence that deals 1.8× damage.\",chance:.1,effect:{type:\"bonus_da"
+ },
+ {
+  "text": "Spiderling",
+  "count": 1,
+  "ctx": "oursPerPet:Go},pet_broodmother:{id:\"pet_broodmother\",name:\"Spiderling\",description:\"One of the Broodmother's young, still too small to bite.\",source:{kind:\"dung"
+ }
+]

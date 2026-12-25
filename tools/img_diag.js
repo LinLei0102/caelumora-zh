@@ -1,0 +1,1 @@
+(() => { const imgs=[...document.querySelectorAll("img")]; return {total:imgs.length, broken:imgs.filter(i=>i.complete&&i.naturalWidth===0).map(i=>({src:i.getAttribute("src"),cls:i.className,rect:i.getBoundingClientRect().width})), sample:imgs.slice(0,25).map(i=>i.getAttribute("src"))}; })()

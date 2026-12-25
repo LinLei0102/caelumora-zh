@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "Companion Resonance",
+  "count": 2,
+  "ctx": "anion_empathy:\"Bond XP Rate\",companion_resonance:\"Companion Resonance\",void_potency:\"Void Potency\",gem_socket_power:\"Socket Power\",shard_magnetism:\"Shard Magnet"
+ },
+ {
+  "text": "dungeon completions",
+  "count": 2,
+  "ctx": ",{style:{color:\"var(--text-secondary)\"},children:\"dungeon completions\"}),\" \",\"(varies per dungeon)\"]}),e.jsxs(\"li\",{children:[\"• The \",e.jsx(\"strong\",{style:{co"
+ },
+ {
+  "text": "Enchanted Equipment",
+  "count": 2,
+  "ctx": ":\"combat\",order:15},{id:\"enchanting_intro\",title:\"Enchanted Equipment\",description:\"You have your first enchantable item! Use the Enchanting skill to roll rando"
+ },
+ {
+  "text": "Faction Trade Value",
+  "count": 2,
+  "ctx": ",quest_bounty:\"Quest Bounty\",faction_trade_value:\"Faction Trade Value\",adaptability:\"XP per Saved Loadout\",army_slayer:\"Army Slayer\",loot_luck:\"Plunder (extra l"
+ },
+ {
+  "text": "noopener,noreferrer",
+  "count": 2,
+  "ctx": "ow.open(\"https://discord.gg/svHrA7UrsC\",\"_blank\",\"noopener,noreferrer\"),className:\"w-full h-11 flex items-center justify-center rounded text-[var(--text-seconda"
+ },
+ {
+  "text": "Open Skill Tree (G)",
+  "count": 2,
+  "ctx": "points to spend)`:\"Open Combat skill tree\",title:\"Open Skill Tree (G)\",style:{position:\"relative\",display:\"inline-flex\",alignItems:\"center\",gap:6,padding:\"5px 1"
+ },
+ {
+  "text": "Reputation Affinity",
+  "count": 2,
+  "ctx": "ial_mastery:\"Racial Mastery\",reputation_affinity:\"Reputation Affinity\",territorial_influence:\"Territorial Influence (area presence)\",construction_efficiency:\"Bu"
+ },
+ {
+  "text": "Resource Multiplier",
+  "count": 2,
+  "ctx": "D,{content:e.jsx(te,{breakdown:n.resources,label:\"Resource Multiplier\",format:\"multiplier\"}),position:\"top\",maxWidth:\"280px\",children:e.jsx(\"span\",{style:{displ"
+ },
+ {
+  "text": " · insufficient gold",
+  "count": 2,
+  "ctx": "t.rentGold,\"g rent per cast\",t.hasGoldForRent?\"\":\" · insufficient gold\"]}),t.isRefused&&o.jsx(\"p\",{className:\"text-xs font-semibold text-red-300\",children:\"🚫 RE"
+ },
+ {
+  "text": "(varies per dungeon)",
+  "count": 2,
+  "ctx": "condary)\"},children:\"dungeon completions\"}),\" \",\"(varies per dungeon)\"]}),e.jsxs(\"li\",{children:[\"• The \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},"
+ },
+ {
+  "text": "▼ Show bonus details",
+  "count": 2,
+  "ctx": "var(--text-muted)\"},children:S?\"▲ Hide details\":\"▼ Show bonus details\"}),S&&e.jsxs(\"div\",{className:\"px-4 pb-3 space-y-3\",children:[E&&e.jsxs(\"div\",{children:[e"
+ },
+ {
+  "text": "Blessing Points (BP)",
+  "count": 2,
+  "ctx": "{style:{color:\"var(--text-secondary)\"},children:\"Blessing Points (BP)\"}),\" per combat action. You can have up to\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-s"
+ },
+ {
+  "text": "Class Proc Amplifier",
+  "count": 2,
+  "ctx": "classMastery:\"Class Mastery\",classProcAmplifier:\"Class Proc Amplifier\",racialPotency:\"Racial Potency\",racialProcAmplifier:\"Racial Proc Amplifier\",diplomaticFavo"
+ },
+ {
+  "text": "Defeat 1,000 enemies",
+  "count": 2,
+  "ctx": ":2},{id:\"gladiator\",name:\"Gladiator\",description:\"Defeat 1,000 enemies\",category:he.COMBAT,tier:me.SILVER,icon:\"🛡️\",conditions:[{type:\"statistic\",statisticKey:\""
+ },
+ {
+  "text": "Dismiss notification",
+  "count": 2,
+  "ctx": ".jsx(\"button\",{onClick:()=>t(e.id),\"aria-label\":\"Dismiss notification\",className:\"transition-colors text-xl leading-none flex-shrink-0\",style:{color:\"var(--text"
+ },
+ {
+  "text": "Operation Momentum ×",
+  "count": 2,
+  "ctx": "\"var(--text-primary)\",marginBottom:4},children:[\"Operation Momentum ×\",c]}),e.jsxs(\"p\",{style:{margin:\"0 0 6px\",color:\"var(--text-secondary)\"},children:[\"Builds"
+ },
+ {
+  "text": "Selling disabled in ",
+  "count": 2,
+  "ctx": "i:warning\",size:\"sm\"}),e.jsxs(\"span\",{children:[\"Selling disabled in \",N.charAt(0).toUpperCase()+N.slice(1),\" mode\"]})]}),o&&k&&e.jsxs(\"div\",{className:\"mb-2 px"
+ },
+ {
+  "text": "Socket Amplification",
+  "count": 2,
+  "ctx": "ion:\"Gem Cutting Precision\",socketAmplification:\"Socket Amplification\",jewelryMasteryRate:\"Jewelry Mastery Rate\",blessingPotency:\"Blessing Potency\",specialAttac"
+ },
+ {
+  "text": "Star Scroll Required",
+  "count": 2,
+  "ctx": "llCount??0)<1){Ye({type:\"enchant_warning\",title:\"Star Scroll Required\",message:\"Apply a Star Scroll first\"});return}if(i.voidEnchanted){Ye({type:\"enchant_warnin"
+ },
+ {
+  "text": "Traveler's Resonance",
+  "count": 2,
+  "ctx": "\",aetherSurge:\"Aether Surge\",travelersResonance:\"Traveler's Resonance\",chainReward:\"Chain Reward\",logisticsMastery:\"Logistics Mastery\",vein_richness:\"Vein Richn"
+ },
+ {
+  "text": "XP per Saved Loadout",
+  "count": 2,
+  "ctx": "_trade_value:\"Faction Trade Value\",adaptability:\"XP per Saved Loadout\",army_slayer:\"Army Slayer\",loot_luck:\"Plunder (extra loot roll)\",aether_yield:\"Aether Yiel"
+ },
+ {
+  "text": "Chronicle and Records",
+  "count": 2,
+  "ctx": "onLog\",order:8.1},{id:\"statistics_intro\",title:\"Chronicle and Records\",description:\"The Chronicle shows your play history, and the Records tab holds detailed st"
+ },
+ {
+  "text": "Cook 1,000 food items",
+  "count": 2,
+  "ctx": "ast_preparer\",name:\"Feast Preparer\",description:\"Cook 1,000 food items\",category:he.RESOURCES,tier:me.BRONZE,icon:\"🍽️\",conditions:[{type:\"statistic\",statisticKe"
+ },
+ {
+  "text": "Gain 100,000 total XP",
+  "count": 2,
+  "ctx": "{id:\"xp_grinder\",name:\"XP Grinder\",description:\"Gain 100,000 total XP\",category:he.PROGRESSION,tier:me.SILVER,icon:\"⚡\",conditions:[{type:\"total_xp\",targetValue:"
+ },
+ {
+  "text": "No gems match filters",
+  "count": 2,
+  "ctx": "ren:[o.jsx(\"div\",{className:\"text-sm\",children:\"No gems match filters\"}),o.jsx(\"div\",{className:\"text-xs mt-1\",style:{color:\"var(--text-muted)\"},children:\"Try a"
+ },
+ {
+  "text": "Permanent +2% XP gain",
+  "count": 2,
+  "ctx": "plier_upgrade_1\",name:\"Knowledge I\",description:\"Permanent +2% XP gain\",icon:\"📚\",category:je.UPGRADES,itemType:we.XP_MULTIPLIER,cost:{gold:52500},reward:{upgrad"
+ },
+ {
+  "text": "Racial Proc Amplifier",
+  "count": 2,
+  "ctx": "alPotency:\"Racial Potency\",racialProcAmplifier:\"Racial Proc Amplifier\",diplomaticFavor:\"Diplomatic Favor\",factionResonance:\"Faction Resonance\",territorialDomina"
+ },
+ {
+  "text": "Sovereign's Boon (XP)",
+  "count": 2,
+  "ctx": " p=g*100;s.push(J(\"area\",g,`+${p.toFixed(2)}%`,\"Sovereign's Boon (XP)\"))}return s}function tS(e,t={}){const s=[];if(s.push(J(\"global_base_rate\",.1,\"+10.00%\",\"Gl"
+ },
+ {
+  "text": "Welcome to Caelumora!",
+  "count": 2,
+  "ctx": "100,unlockSkill:null}},hl=[{id:\"welcome\",title:\"Welcome to Caelumora!\",description:\"This tutorial will guide you through the basics. Skip it from this card; res"
+ },
+ {
+  "text": " hours at total level ",
+  "count": 2,
+  "ctx": "Efficiency),I=De(B),G=Ie(B),he=`Your cap is ${I} hours at total level ${B}.`+(G?` It rises to ${G.hours} hours at total level ${G.totalLevel}.`:\"\"),{updateSetti"
+ },
+ {
+  "text": "⚡ Instant Mastery (99)",
+  "count": 2,
+  "ctx": "})]})]})]});if(!n)return e.jsxs(f,{...y,title:\"⚡ Instant Mastery (99)\",maxWidth:\"lg\",children:[v,e.jsxs(\"div\",{className:\"space-y-6\",children:[e.jsx(\"div\",{clas"
+ },
+ {
+  "text": "A fierce pack predator",
+  "count": 2,
+  "ctx": ":1}])},wolf:{id:\"wolf\",name:\"Wolf\",description:\"A fierce pack predator\",icon:\"🐺\",levelRequired:20,areaRequired:\"forest\",baseInterval:4725,baseSkillXp:40,baseMas"
+ },
+ {
+  "text": "Achievement unlocked: ",
+  "count": 2,
+  "ctx": "se\"achievement_unlock\":{const t=Ws(r);return t?`Achievement unlocked: ${t.name}`:`Achievement unlocked: ${r}`}case\"title_earned\":return`Title earned: ${r}`;case"
+ },
+ {
+  "text": "Area Signature Rewards",
+  "count": 2,
+  "ctx": "tyle:{color:\"var(--text-secondary)\"},children:\"Area Signature Rewards\"}),\" \",\"section for details.\"]})})]}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded"
+ },
+ {
+  "text": "Double Resource Chance",
+  "count": 2,
+  "ctx": "tion:\"Gold per Action\",double_resource_chance:\"Double Resource Chance\",preserve_input_chance:\"Preserve Input Chance\",triple_resource_chance:\"Triple Resource Cha"
+ },
+ {
+  "text": "Objective Acceleration",
+  "count": 2,
+  "ctx": "ency:\"Quest Efficiency\",objectiveAcceleration:\"Objective Acceleration\",vendorBargain:\"Vendor Bargain\",dealbroker:\"Dealbroker\",quickChange:\"Quick Change\",loadout"
+ },
+ {
+  "text": "Purchase limit reached",
+  "count": 2,
+  "ctx": "oid 0:g.id;if(!p)return{canPurchase:!1,reason:\"Purchase limit reached\"};if((t.inventory[p]??0)>0||Object.values(t.equipment).includes(p)||Object.values(t.enchan"
+ },
+ {
+  "text": "Triple Resource Chance",
+  "count": 2,
+  "ctx": "Preserve Input Chance\",triple_resource_chance:\"Triple Resource Chance\",stamina_no_cost_duration:\"Stamina Duration (s)\",health_regen:\"Health Regen/s (out of comb"
+ },
+ {
+  "text": " reached mastery level ",
+  "count": 2,
+  "ctx": ":\"⭐ Mastery Level Up!\",message:`${e.actionName} reached mastery level ${e.newLevel}`,duration:5e3,dedupKey:`mastery_level_up:${e.actionName}`}},mastery_99:{toNo"
+ },
+ {
+  "text": "+8% Mining Action Speed",
+  "count": 2,
+  "ctx": "power_strike\",name:\"Power Strike\",description:\"+8% Mining Action Speed\",icon:\"💨\",skill:l.MINING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"mn_effici"
+ },
+ {
+  "text": "10 Prestige Points (PP)",
+  "count": 2,
+  "ctx": "tyle:{color:\"rgba(77,217,208,0.9)\"},children:\"10 Prestige Points (PP)\"}),\" \",\"- up to 210 PP per skill - which you spend on permanent bonuses.\"]})]}),e.jsxs(\"di"
+ },
+ {
+  "text": "A meteor has landed in ",
+  "count": 2,
+  "ctx": "title:\"⭐ A Star Has Fallen!\",message:e.isHere?`A meteor has landed in ${e.areaName}, right where you are! Mine star fragments in Mining (15 min).`:`A meteor has"
+ },
+ {
+  "text": "Gain 1,000,000 total XP",
+  "count": 2,
+  "ctx": "illionaire\",name:\"XP Millionaire\",description:\"Gain 1,000,000 total XP\",category:he.PROGRESSION,tier:me.GOLD,icon:\"💫\",conditions:[{type:\"total_xp\",targetValue:1"
+ },
+ {
+  "text": "Move to Backpack (Full)",
+  "count": 2,
+  "ctx": "e:\"ctx-menu-row ctx-menu-item\",children:V<=0?\"Move to Backpack (Full)\":\"Move to Backpack\"}),Y.rerollCount>0&&e.jsxs(e.Fragment,{children:[e.jsx(\"div\",{className"
+ },
+ {
+  "text": "Unlocks at total level ",
+  "count": 2,
+  "ctx": "t B=j(C.id),K=Te.find(J=>J.key===C.id),_=B&&K?`Unlocks at total level ${Ct[K.featureId].unlockLevel}`:void 0,D=[\"panel-tabs-item\",n===C.id?\"is-active\":\"\"].filte"
+ },
+ {
+  "text": "+8% Agility Action Speed",
+  "count": 2,
+  "ctx": "}},{id:\"ag_sprint\",name:\"Sprint\",description:\"+8% Agility Action Speed\",icon:\"💨\",skill:l.AGILITY,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"ag_warm_"
+ },
+ {
+  "text": "+8% Cooking Action Speed",
+  "count": 2,
+  "ctx": "_rapid_roast\",name:\"Rapid Roast\",description:\"+8% Cooking Action Speed\",icon:\"💨\",skill:l.COOKING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"ck_quick"
+ },
+ {
+  "text": "−5% max · above 50% only",
+  "count": 2,
+  "ctx": ",style:{color:\"var(--text-muted)\"},children:\"−5% max · above 50% only\"})]}),e.jsxs(\"tr\",{className:\"border-b border-[#0a1222]/60\",children:[e.jsx(\"td\",{classNam"
+ },
+ {
+  "text": "Discover 50% of any area",
+  "count": 2,
+  "ctx": "re_50\",name:\"Cartographer's Eye\",description:\"Discover 50% of any area\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"🗺️\",conditions:[{type:ge.AREA_DISCOVERY_PERCENT"
+ },
+ {
+  "text": "+8% Crafting Action Speed",
+  "count": 2,
+  "ctx": "ick_stitch\",name:\"Quick Stitch\",description:\"+8% Crafting Action Speed\",icon:\"💨\",skill:l.CRAFTING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"cr_nimb"
+ },
+ {
+  "text": "+8% Smithing Action Speed",
+  "count": 2,
+  "ctx": "d_forging\",name:\"Rapid Forging\",description:\"+8% Smithing Action Speed\",icon:\"💨\",skill:l.SMITHING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"sm_quic"
+ },
+ {
+  "text": "A small, cunning creature",
+  "count": 2,
+  "ctx": "blin:{id:\"goblin\",name:\"Goblin\",description:\"A small, cunning creature\",icon:\"👺\",levelRequired:10,baseInterval:4050,baseSkillXp:25,baseMasteryXp:8,damage:5,heal"
+ },
+ {
+  "text": "A weak but feisty chicken",
+  "count": 2,
+  "ctx": "en:{id:\"chicken\",name:\"Chicken\",description:\"A weak but feisty chicken\",icon:\"🐔\",levelRequired:1,baseInterval:2700,baseSkillXp:10,baseMasteryXp:5,damage:2,healt"
+ },
+ {
+  "text": "Apply a Star Scroll first",
+  "count": 2,
+  "ctx": "ning\",title:\"Star Scroll Required\",message:\"Apply a Star Scroll first\"});return}if(i.voidEnchanted){Ye({type:\"enchant_warning\",title:\"Already Applied\",message:\""
+ },
+ {
+  "text": "+8% Fletching Action Speed",
+  "count": 2,
+  "ctx": "ssembly\",name:\"Rapid Assembly\",description:\"+8% Fletching Action Speed\",icon:\"💨\",skill:l.FLETCHING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"fl_qui"
+ },
+ {
+  "text": "An elite corrupted warrior",
+  "count": 2,
+  "ctx": "rk_knight\",name:\"Dark Knight\",description:\"An elite corrupted warrior\",icon:\"⚔️\",levelRequired:75,areaRequired:\"caverns\",baseInterval:10125,baseSkillXp:250,base"
+ },
+ {
+  "text": "audio/ogg; codecs=\"vorbis\"",
+  "count": 2,
+  "ctx": "').replace(/^no$/,\"\"),ogg:!!t.canPlayType('audio/ogg; codecs=\"vorbis\"').replace(/^no$/,\"\"),oga:!!t.canPlayType('audio/ogg; codecs=\"vorbis\"').replace(/^no$/,\"\"),"
+ },
+ {
+  "text": "Click anywhere to continue",
+  "count": 2,
+  "ctx": "t-muted)\",animationDelay:\"0.4s\"},children:\"Click anywhere to continue\"})]})})}function BD({skill:e,level:t,onDismiss:s}){const[n,r]=O.useState([]);O.useEffect(("
+ },
+ {
+  "text": "← Back to Factions & Guilds",
+  "count": 2,
+  "ctx": "tyle.color=\"var(--text-muted)\"},children:\"← Back to Factions & Guilds\"})}),e.jsx(\"div\",{className:\"card--tome-tier mb-2\",style:{\"--tier-rgb\":I[d]},children:e.js"
+ },
+ {
+  "text": "+8% Enchanting Action Speed",
+  "count": 2,
+  "ctx": "enchant\",name:\"Rapid Enchant\",description:\"+8% Enchanting Action Speed\",icon:\"💨\",skill:l.ENCHANTING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"en_fo"
+ },
+ {
+  "text": "audio/webm; codecs=\"vorbis\"",
+  "count": 2,
+  "ctx": "ace(/^no$/,\"\"),weba:!!(!m&&t.canPlayType('audio/webm; codecs=\"vorbis\"').replace(/^no$/,\"\")),webm:!!(!m&&t.canPlayType('audio/webm; codecs=\"vorbis\"').replace(/^n"
+ },
+ {
+  "text": "Complete 50 Cooking actions",
+  "count": 2,
+  "ctx": "ooking_5\",name:\"Kitchen Prep\",description:\"Complete 50 Cooking actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"🍳\",conditions:[{type:ge.COMPLETE_ACTIONS,targetVa"
+ },
+ {
+  "text": "Faction Presence & Conflict",
+  "count": 2,
+  "ctx": "version:\"0.98.0\",date:\"2026-03-31\",title:\"Faction Presence & Conflict\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Each area now has a living factio"
+ },
+ {
+  "text": "Loadout name cannot exceed ",
+  "count": 2,
+  "ctx": "f(a.length>pi){os(\"error\",\"Name Too Long\",`Loadout name cannot exceed ${pi} characters.`);return}if(r.some(u=>u.name===a)){os(\"error\",\"Duplicate Name\",\"A loadou"
+ },
+ {
+  "text": "Star Scroll already applied",
+  "count": 2,
+  "ctx": "warning\",title:\"Already Applied\",message:\"Star Scroll already applied\"});return}if(a<0||a>=c.properties.length)return;if(yt(i.playerInventory,i.inventory,\"star_"
+ },
+ {
+  "text": "+8% Woodcutting Action Speed",
+  "count": 2,
+  "ctx": "id_swing\",name:\"Rapid Swing\",description:\"+8% Woodcutting Action Speed\",icon:\"💨\",skill:l.WOODCUTTING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"wc_s"
+ },
+ {
+  "text": "A balanced weapon for combat",
+  "count": 2,
+  "ctx": "word\",name:\"Training Sword\",description:\"A balanced weapon for combat\",icon:\"⚔️\",slot:\"mainHand\",levelRequired:1,skillRequired:l.COMBAT,toolFor:l.COMBAT,combatS"
+ },
+ {
+  "text": "A massive regenerating giant",
+  "count": 2,
+  "ctx": "oll:{id:\"troll\",name:\"Troll\",description:\"A massive regenerating giant\",icon:\"🧟\",levelRequired:60,areaRequired:\"desert\",baseInterval:8775,baseSkillXp:175,baseMa"
+ },
+ {
+  "text": "Leg armor forged from bronze",
+  "count": 2,
+  "ctx": "egs\",name:\"Bronze Platelegs\",description:\"Leg armor forged from bronze\",icon:\"👖\",slot:\"legs\",levelRequired:15,setId:\"bronze_set\",combatStats:{evasion:2,armor:10"
+ },
+ {
+  "text": "Path: chosen at total level ",
+  "count": 2,
+  "ctx": "olor:\"var(--text-secondary)\"},children:[\"Path: chosen at total level \",cs]})]}),e.jsx(lr,{}),e.jsx(\"div\",{className:\"flex-1 min-h-0 overflow-y-auto\",children:e."
+ },
+ {
+  "text": "Body armor forged from bronze",
+  "count": 2,
+  "ctx": "dy\",name:\"Bronze Platebody\",description:\"Body armor forged from bronze\",icon:\"🦺\",slot:\"body\",levelRequired:18,setId:\"bronze_set\",combatStats:{evasion:1,armor:15"
+ },
+ {
+  "text": "Loadout name cannot be empty.",
+  "count": 2,
+  "ctx": "rim();if(!a){os(\"error\",\"Invalid Name\",\"Loadout name cannot be empty.\");return}if(a.length>pi){os(\"error\",\"Name Too Long\",`Loadout name cannot exceed ${pi} char"
+ },
+ {
+  "text": "This resource cannot be sold.",
+  "count": 2,
+  "ctx": "unsellable:{title:\"Cannot Sell\",message:\"This resource cannot be sold.\"},auto_sell_locked:{title:\"🔒 Locked Feature\",message:\"Auto-sell requires the Auto-Merchan"
+ },
+ {
+  "text": "You don't have a Void Scroll.",
+  "count": 2,
+  "ctx": "orTitle:\"No Void Scrolls\",errorMessage:\"You don't have a Void Scroll.\"});return}const d=s.getSkillLevel(l.ENCHANTING),u=Kn(d),m=s.getGemBonuses(l.ENCHANTING).en"
+ },
+ {
+  "text": "An enchanted trade good that sells for more than its inputs",
+  "count": 8,
+  "ctx": "cription:\"An enchanted trade good that sells for more than its inputs\",skill:l.ENCHANTING,levelRequired:25,baseInterval:6075,baseSkillXp:70,baseMasteryXp:14,gol"
+ },
+ {
+  "text": "Enchanting practice: sells for less than its inputs",
+  "count": 7,
+  "ctx": "her\",description:\"Enchanting practice: sells for less than its inputs\",skill:l.ENCHANTING,levelRequired:25,baseInterval:6075,baseSkillXp:70,baseMasteryXp:14,gol"
+ },
+ {
+  "text": "8% chance to preserve inputs, +5% mastery XP",
+  "count": 5,
+  "ctx": "asoned Chef\",description:\"8% chance to preserve inputs, +5% mastery XP\",icon:\"📦\",skill:l.COOKING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"ck_caref"
+ },
+ {
+  "text": "(prefers-reduced-motion: reduce)",
+  "count": 3,
+  "ctx": ".i,msLeft:wf(i.endTime,a)}}const Ax=\"(prefers-reduced-motion: reduce)\";function W6(){return typeof window>\"u\"||typeof window.matchMedia!=\"function\"?!1:window.ma"
+ },
+ {
+  "text": "+8% resource gain, +5% mastery XP",
+  "count": 3,
+  "ctx": "name:\"Bountiful Waters\",description:\"+8% resource gain, +5% mastery XP\",icon:\"📦\",skill:l.FISHING,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"fs_big_c"
+ },
+ {
+  "text": "Increase bank capacity by 10 slots (permanent)",
+  "count": 3,
+  "ctx": "pansion I\",description:\"Increase bank capacity by 10 slots (permanent)\",icon:\"📦\",category:je.UPGRADES,itemType:we.BANK_SLOT,cost:{gold:17500},reward:{upgradeId:"
+ },
+ {
+  "text": "+10% Enchanting XP in this area",
+  "count": 2,
+  "ctx": "ll:l.ENCHANTING,value:.1,description:\"+10% Enchanting XP in this area\"},prerequisite:null,requiredActionsPerTier:[{tier:1,actionRequirements:[]},{tier:2,actionR"
+ },
+ {
+  "text": "+3% Construction build progress",
+  "count": 2,
+  "ctx": "level:65,kind:\"build\",value:Mt,label:\"+3% Construction build progress\"},{skill:l.CONSTRUCTION,level:35,kind:\"build\",value:Mt,label:\"+3% Construction build progr"
+ },
+ {
+  "text": "No base fail chance (Mastered!)",
+  "count": 2,
+  "ctx": "sh(T_[n.level]),n.level===50&&a.push(\"No base fail chance (Mastered!)\"),a.length>0&&(r=`${r}, ${a.join(\", \")}`)}return{level:n.level,text:r}})}function iD({acti"
+ },
+ {
+  "text": "Out of food. Restock to resume.",
+  "count": 2,
+  "ctx": "sit or sell to free a slot.\",no_food:\"Out of food. Restock to resume.\",knocked_out:\"Knocked out\",tool_missing:\"Equip a weapon to resume\",area_unavailable:\"Trave"
+ },
+ {
+  "text": "A professional apron for cooking",
+  "count": 2,
+  "ctx": "ron\",name:\"Chef's Apron\",description:\"A professional apron for cooking\",icon:\"👔\",slot:\"body\",levelRequired:18,skillRequired:l.CRAFTING,bonuses:[{type:\"skill_spe"
+ },
+ {
+  "text": "An ancient wand of immense power",
+  "count": 2,
+  "ctx": "_wand\",name:\"Elder Wand\",description:\"An ancient wand of immense power\",icon:\"🪄\",slot:\"mainHand\",levelRequired:75,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "Save file is empty or unreadable",
+  "count": 2,
+  "ctx": "ring\"||e.length===0)throw new Error(\"Save file is empty or unreadable\");try{return{saveData:JSON.parse(e),source:\"json\"}}catch{}const t=sc.decompressFromUTF16(e"
+ },
+ {
+  "text": "Sturdy footwear forged from iron",
+  "count": 2,
+  "ctx": "boots\",name:\"Iron Boots\",description:\"Sturdy footwear forged from iron\",icon:\"👢\",slot:\"boots\",levelRequired:35,setId:\"iron_set\",combatStats:{evasion:7,armor:8,a"
+ },
+ {
+  "text": "Travel here to place a building.",
+  "count": 2,
+  "ctx": "\",{className:\"text-[11px]\",children:\"Travel here to place a building.\"}),position:\"top\",maxWidth:\"200px\",block:!0,children:o.jsxs(\"div\",{className:\"w-full flex "
+ },
+ {
+  "text": "reduction = armor / (armor + 100)",
+  "count": 2,
+  "ctx": "r:\"rgba(250,204,21,0.9)\"},children:\"reduction = armor / (armor + 100)\"}),\". Final damage = base × (1 - reduction).\"]}),e.jsxs(\"p\",{className:\"text-[10px] mt-1\","
+ },
+ {
+  "text": "Reinforced leg armor made of iron",
+  "count": 2,
+  "ctx": "\",name:\"Iron Platelegs\",description:\"Reinforced leg armor made of iron\",icon:\"👖\",slot:\"legs\",levelRequired:33,setId:\"iron_set\",combatStats:{evasion:3,armor:22,a"
+ },
+ {
+  "text": "% of players would have one by now",
+  "count": 2,
+  "ctx": "ldren:[Math.floor(o.dryMeter*100),\"% of players would have one by now\",i!==void 0&&e.jsxs(\"span\",{style:{color:\"rgba(251,191,36,0.8)\"},children:[\" \",\"· guarante"
+ },
+ {
+  "text": "An amulet crafted from pure silver",
+  "count": 2,
+  "ctx": "\",name:\"Silver Amulet\",description:\"An amulet crafted from pure silver\",icon:\"📿\",slot:\"amulet\",skillRequired:l.CRAFTING,levelRequired:25,combatStats:{evasion:4,"
+ },
+ {
+  "text": "An elegant ring forged from silver",
+  "count": 2,
+  "ctx": "ng\",name:\"Silver Ring\",description:\"An elegant ring forged from silver\",icon:\"💍\",slot:\"ring\",skillRequired:l.COMBAT,levelRequired:27,combatStats:{evasion:0,armo"
+ },
+ {
+  "text": "Light armor crafted from wolf hide",
+  "count": 2,
+  "ctx": "y\",name:\"Leather Body\",description:\"Light armor crafted from wolf hide\",icon:\"🦺\",slot:\"body\",skillRequired:l.CRAFTING,levelRequired:30,combatStats:{evasion:10,a"
+ },
+ {
+  "text": "Prized crustacean from deep waters",
+  "count": 2,
+  "ctx": "\",name:\"Lobster Spot\",description:\"Prized crustacean from deep waters\",skill:l.FISHING,levelRequired:75,areaRequired:\"caverns\",baseInterval:10125,baseSkillXp:25"
+ },
+ {
+  "text": "Protective gloves forged from iron",
+  "count": 2,
+  "ctx": ",name:\"Iron Gauntlets\",description:\"Protective gloves forged from iron\",icon:\"🧤\",slot:\"gloves\",levelRequired:33,setId:\"iron_set\",combatStats:{evasion:2,armor:12"
+ },
+ {
+  "text": "Sturdy footwear forged from bronze",
+  "count": 2,
+  "ctx": "s\",name:\"Bronze Boots\",description:\"Sturdy footwear forged from bronze\",icon:\"👢\",slot:\"boots\",levelRequired:18,setId:\"bronze_set\",combatStats:{evasion:5,armor:4"
+ },
+ {
+  "text": "Try adjusting your filter settings",
+  "count": 2,
+  "ctx": "lor:\"var(--text-muted)\"},children:\"Try adjusting your filter settings\"})]})}):p>0?o.jsx(\"div\",{style:{height:S,position:\"relative\"},children:o.jsx(\"div\",{style:"
+ },
+ {
+  "text": "A sturdy iron helmet for protection",
+  "count": 2,
+  "ctx": "t\",name:\"Iron Helmet\",description:\"A sturdy iron helmet for protection\",icon:\"🪖\",slot:\"helmet\",levelRequired:32,setId:\"iron_set\",combatStats:{evasion:4,armor:18"
+ },
+ {
+  "text": "An exquisite ring crafted from gold",
+  "count": 2,
+  "ctx": "ing\",name:\"Gold Ring\",description:\"An exquisite ring crafted from gold\",icon:\"💍\",slot:\"ring\",levelRequired:43,skillRequired:l.COMBAT,combatStats:{evasion:0,armo"
+ },
+ {
+  "text": "A protective headgear made of bronze",
+  "count": 2,
+  "ctx": "name:\"Bronze Helmet\",description:\"A protective headgear made of bronze\",icon:\"🪖\",slot:\"helmet\",levelRequired:12,setId:\"bronze_set\",combatStats:{evasion:3,armor:"
+ },
+ {
+  "text": "A simple shield carved from hardwood",
+  "count": 2,
+  "ctx": "name:\"Wooden Shield\",description:\"A simple shield carved from hardwood\",icon:\"🛡️\",slot:\"offHand\",levelRequired:5,skillRequired:l.CRAFTING,combatStats:{evasion:5"
+ },
+ {
+  "text": "Heavy armor crafted from iron plates",
+  "count": 2,
+  "ctx": "ame:\"Iron Platebody\",description:\"Heavy armor crafted from iron plates\",icon:\"🦺\",slot:\"body\",levelRequired:35,setId:\"iron_set\",combatStats:{evasion:2,armor:22,a"
+ },
+ {
+  "text": "Protective gloves forged from bronze",
+  "count": 2,
+  "ctx": "e:\"Bronze Gauntlets\",description:\"Protective gloves forged from bronze\",icon:\"🧤\",slot:\"gloves\",levelRequired:18,setId:\"bronze_set\",combatStats:{evasion:1,armor:"
+ },
+ {
+  "text": "Reinforced gloves crafted from steel",
+  "count": 2,
+  "ctx": "me:\"Steel Gauntlets\",description:\"Reinforced gloves crafted from steel\",icon:\"🧤\",slot:\"gloves\",levelRequired:48,setId:\"steel_set\",combatStats:{evasion:4,armor:2"
+ },
+ {
+  "text": "Right-click or Shift+F10 for options",
+  "count": 2,
+  "ctx": "r:\"var(--text-muted)\"},children:\"Right-click or Shift+F10 for options\"})]});return e.jsx(Oe,{content:N,position:\"top\",children:e.jsxs(\"div\",{onContextMenu:o=>{o"
+ },
+ {
+  "text": "` as selector refers to no known node",
+  "count": 2,
+  "ctx": "D)throw new Error(\"`\".concat(P,\"` as selector refers to no known node\"))}return F},g=function(P){var $=P.activeElement;return $?$.shadowRoot&&$.shadowRoot.activ"
+ },
+ {
+  "text": "A basic amulet imbued with weak magic",
+  "count": 2,
+  "ctx": "ame:\"Simple Amulet\",description:\"A basic amulet imbued with weak magic\",icon:\"📿\",slot:\"amulet\",levelRequired:8,skillRequired:l.CRAFTING,combatStats:{evasion:2,a"
+ },
+ {
+  "text": "A deadly blade forged from stormforge",
+  "count": 2,
+  "ctx": "\"Stormforge Dagger\",description:\"A deadly blade forged from stormforge\",icon:\"🗡️\",slot:\"mainHand\",levelRequired:87,skillRequired:l.COMBAT,toolFor:l.COMBAT,comba"
+ },
+ {
+  "text": "A magical ring that enhances learning",
+  "count": 2,
+  "ctx": "me:\"Ring of Wisdom\",description:\"A magical ring that enhances learning\",icon:\"💍\",slot:\"ring\",levelRequired:60,skillRequired:l.CRAFTING,combatStats:{evasion:0,ar"
+ },
+ {
+  "text": "A simple ring made of polished copper",
+  "count": 2,
+  "ctx": ",name:\"Copper Ring\",description:\"A simple ring made of polished copper\",icon:\"💍\",slot:\"ring\",levelRequired:10,skillRequired:l.COMBAT,combatStats:{evasion:0,armo"
+ },
+ {
+  "text": "A sturdy mining tool forged from iron",
+  "count": 2,
+  "ctx": "ame:\"Iron Pickaxe\",description:\"A sturdy mining tool forged from iron\",icon:\"⛏️\",slot:\"mainHand\",levelRequired:25,toolFor:l.MINING,setId:\"iron_set\",bonuses:[{ty"
+ },
+ {
+  "text": "Could not find the specified loadout.",
+  "count": 2,
+  "ctx": "os(\"error\",\"Loadout Not Found\",\"Could not find the specified loadout.\");return}const i=(t().getEnchantmentBonuses().quickChange??0)>0,c=[];let d=0,u=0;for(const"
+ },
+ {
+  "text": "Prized fish with rich, flavorful meat",
+  "count": 2,
+  "ctx": "name:\"Salmon Spot\",description:\"Prized fish with rich, flavorful meat\",skill:l.FISHING,levelRequired:45,areaRequired:\"forest\",baseInterval:7425,baseSkillXp:100,"
+ },
+ {
+  "text": "Sturdy footwear reinforced with steel",
+  "count": 2,
+  "ctx": ",name:\"Steel Boots\",description:\"Sturdy footwear reinforced with steel\",icon:\"👢\",slot:\"boots\",levelRequired:50,setId:\"steel_set\",combatStats:{evasion:10,armor:1"
+ },
+ {
+  "text": "Territorial Influence (area presence)",
+  "count": 2,
+  "ctx": "ffinity\",territorial_influence:\"Territorial Influence (area presence)\",construction_efficiency:\"Building Progress\",quest_bounty:\"Quest Bounty\",faction_trade_val"
+ },
+ {
+  "text": "A basic mining tool forged from bronze",
+  "count": 2,
+  "ctx": ":\"Bronze Pickaxe\",description:\"A basic mining tool forged from bronze\",icon:\"⛏️\",slot:\"mainHand\",levelRequired:1,toolFor:l.MINING,setId:\"bronze_set\",bonuses:[{t"
+ },
+ {
+  "text": "A luxurious amulet made from pure gold",
+  "count": 2,
+  "ctx": "name:\"Gold Amulet\",description:\"A luxurious amulet made from pure gold\",icon:\"📿\",slot:\"amulet\",levelRequired:40,skillRequired:l.CRAFTING,combatStats:{evasion:6,"
+ },
+ {
+  "text": "Blessed amulet that attracts resources",
+  "count": 2,
+  "ctx": "Amulet of Fortune\",description:\"Blessed amulet that attracts resources\",icon:\"📿\",slot:\"amulet\",levelRequired:55,skillRequired:l.CRAFTING,combatStats:{evasion:7,"
+ },
+ {
+  "text": "CONGRATULATIONS! You've reached 99 in ",
+  "count": 2,
+  "ctx": "PP per level!`:e.newLevel===99?`CONGRATULATIONS! You've reached 99 in ${t}. Prestige it from the sidebar to keep leveling to 120.`:e.newLevel===75?`Amazing! You"
+ },
+ {
+  "text": "Permanent -5% travel time (cumulative)",
+  "count": 2,
+  "ctx": "e:\"Swift Roads II\",description:\"Permanent -5% travel time (cumulative)\",icon:\"🛤️\",category:je.UPGRADES,itemType:we.TRAVEL_SPEED,cost:{gold:25e3},reward:{upgrade"
+ },
+ {
+  "text": "Swift boots forged from starsilver ore",
+  "count": 2,
+  "ctx": "\"Starsilver Boots\",description:\"Swift boots forged from starsilver ore\",icon:\"👢\",slot:\"boots\",levelRequired:76,setId:\"starsilver_set\",combatStats:{evasion:16,ar"
+ },
+ {
+  "text": "Freshwater fish from rivers and streams",
+  "count": 2,
+  "ctx": "ame:\"Trout Spot\",description:\"Freshwater fish from rivers and streams\",skill:l.FISHING,levelRequired:30,areaRequired:\"coastal\",baseInterval:6075,baseSkillXp:60,"
+ },
+ {
+  "text": "A fearsome amulet crafted from orc tusks",
+  "count": 2,
+  "ctx": "ame:\"Orc Trophy\",description:\"A fearsome amulet crafted from orc tusks\",icon:\"📿\",slot:\"amulet\",levelRequired:45,skillRequired:l.COMBAT,combatStats:{evasion:5,ar"
+ },
+ {
+  "text": "A loadout with this name already exists.",
+  "count": 2,
+  "ctx": "os(\"error\",\"Duplicate Name\",\"A loadout with this name already exists.\");return}const i=n.equipment,c={};for(const u of Yf)c[u]=i[u]??null;const d={id:GM(),name:"
+ },
+ {
+  "text": "A simple leather belt with one tool loop",
+  "count": 2,
+  "ctx": "ame:\"Basic Belt\",description:\"A simple leather belt with one tool loop\",icon:\"🪢\",slot:\"belt\",levelRequired:60,skillRequired:l.CRAFTING,bonuses:[]},reinforced_be"
+ },
+ {
+  "text": "Durable leg armor made from steel plates",
+  "count": 2,
+  "ctx": "Steel Platelegs\",description:\"Durable leg armor made from steel plates\",icon:\"👖\",slot:\"legs\",levelRequired:47,setId:\"steel_set\",combatStats:{evasion:5,armor:35,"
+ },
+ {
+  "text": "Massive predator from the deepest oceans",
+  "count": 2,
+  "ctx": "me:\"Shark Spot\",description:\"Massive predator from the deepest oceans\",skill:l.FISHING,levelRequired:85,areaRequired:\"caverns\",baseInterval:12150,baseSkillXp:35"
+ },
+ {
+  "text": "A shield capable of withstanding any blow",
+  "count": 2,
+  "ctx": "rmforge Shield\",description:\"A shield capable of withstanding any blow\",icon:\"🛡️\",slot:\"offHand\",levelRequired:95,setId:\"stormforge_set\",combatStats:{evasion:20"
+ },
+ {
+  "text": "A devastating blade forged from stormforge",
+  "count": 2,
+  "ctx": "e Greatsword\",description:\"A devastating blade forged from stormforge\",icon:\"⚔️\",slot:\"mainHand\",levelRequired:87,skillRequired:l.COMBAT,toolFor:l.COMBAT,combat"
+ },
+ {
+  "text": "A sturdy woodcutting tool forged from iron",
+  "count": 2,
+  "ctx": "\"Iron Hatchet\",description:\"A sturdy woodcutting tool forged from iron\",icon:\"🪓\",slot:\"mainHand\",levelRequired:25,toolFor:l.WOODCUTTING,setId:\"iron_set\",bonuses"
+ },
+ {
+  "text": "A basic woodcutting tool forged from bronze",
+  "count": 2,
+  "ctx": "onze Hatchet\",description:\"A basic woodcutting tool forged from bronze\",icon:\"🪓\",slot:\"mainHand\",levelRequired:1,toolFor:l.WOODCUTTING,setId:\"bronze_set\",bonuse"
+ },
+ {
+  "text": "A heavier hammer for more precise metalwork",
+  "count": 2,
+  "ctx": "\"Iron Hammer\",description:\"A heavier hammer for more precise metalwork\",icon:\"🔨\",slot:\"mainHand\",levelRequired:25,toolFor:l.SMITHING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "A large sea snake lurking in coastal waters",
+  "count": 2,
+  "ctx": "\"Sea Serpent\",description:\"A large sea snake lurking in coastal waters\",icon:\"🐍\",levelRequired:25,areaRequired:\"coastal\",baseInterval:5400,baseSkillXp:50,baseMa"
+ },
+ {
+  "text": "A powerful amulet infused with dark essence",
+  "count": 2,
+  "ctx": "\"Dark Amulet\",description:\"A powerful amulet infused with dark essence\",icon:\"🔮\",slot:\"amulet\",levelRequired:75,skillRequired:l.CRAFTING,combatStats:{evasion:8,"
+ },
+ {
+  "text": "An armored crustacean guardian on the shore",
+  "count": 2,
+  "ctx": "Crab Warrior\",description:\"An armored crustacean guardian on the shore\",icon:\"🦀\",levelRequired:18,areaRequired:\"coastal\",baseInterval:4050,baseSkillXp:35,baseMa"
+ },
+ {
+  "text": "Dexterous gauntlets crafted from starsilver",
+  "count": 2,
+  "ctx": "er Gauntlets\",description:\"Dexterous gauntlets crafted from starsilver\",icon:\"🧤\",slot:\"gloves\",levelRequired:74,setId:\"starsilver_set\",combatStats:{evasion:8,ar"
+ },
+ {
+  "text": "A blade of legendary sharpness and lightness",
+  "count": 2,
+  "ctx": "lver Blade\",description:\"A blade of legendary sharpness and lightness\",icon:\"⚔️\",slot:\"mainHand\",levelRequired:50,skillRequired:l.COMBAT,toolFor:l.COMBAT,combat"
+ },
+ {
+  "text": "A sharper iron blade for precision fletching",
+  "count": 2,
+  "ctx": "rving Knife\",description:\"A sharper iron blade for precision fletching\",icon:\"🔪\",slot:\"mainHand\",levelRequired:25,toolFor:l.FLETCHING,bonuses:[{type:\"skill_spee"
+ },
+ {
+  "text": "A featherlight rod with unmatched sensitivity",
+  "count": 2,
+  "ctx": "ishing Rod\",description:\"A featherlight rod with unmatched sensitivity\",icon:\"🎣\",slot:\"mainHand\",levelRequired:72,toolFor:l.FISHING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "A mystical hammer that shapes metal with ease",
+  "count": 2,
+  "ctx": "ver Hammer\",description:\"A mystical hammer that shapes metal with ease\",icon:\"🔨\",slot:\"mainHand\",levelRequired:72,toolFor:l.SMITHING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "A staff forged from aetherite and aurora wood",
+  "count": 2,
+  "ctx": "lder Staff\",description:\"A staff forged from aetherite and aurora wood\",icon:\"🪄\",slot:\"mainHand\",levelRequired:90,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "An imposing shield forged from hardened steel",
+  "count": 2,
+  "ctx": "eel Shield\",description:\"An imposing shield forged from hardened steel\",icon:\"🛡️\",slot:\"offHand\",levelRequired:42,setId:\"steel_set\",combatStats:{evasion:10,armo"
+ },
+ {
+  "text": "Boots forged from stormforge that never yield",
+  "count": 2,
+  "ctx": "orge Boots\",description:\"Boots forged from stormforge that never yield\",icon:\"👢\",slot:\"boots\",levelRequired:91,setId:\"stormforge_set\",combatStats:{evasion:28,ar"
+ },
+ {
+  "text": "Featherlight grips with supernatural adhesion",
+  "count": 2,
+  "ctx": "bing Grips\",description:\"Featherlight grips with supernatural adhesion\",icon:\"🧤\",slot:\"gloves\",levelRequired:72,toolFor:l.AGILITY,bonuses:[{type:\"skill_speed\",v"
+ },
+ {
+  "text": "Backpack full. Deposit or sell to free a slot.",
+  "count": 2,
+  "ctx": "st Ct={inventory_full:\"Backpack full. Deposit or sell to free a slot.\",no_food:\"Out of food. Restock to resume.\",knocked_out:\"Knocked out\",tool_missing:\"Equip a"
+ },
+ {
+  "text": "Boots so light they make every step effortless",
+  "count": 2,
+  "ctx": "rer Boots\",description:\"Boots so light they make every step effortless\",icon:\"🥾\",slot:\"boots\",levelRequired:72,toolFor:l.EXPLORATION,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "Gauntlets of legendary strength and durability",
+  "count": 2,
+  "ctx": "Gauntlets\",description:\"Gauntlets of legendary strength and durability\",icon:\"🧤\",slot:\"gloves\",levelRequired:89,setId:\"stormforge_set\",combatStats:{evasion:14,a"
+ },
+ {
+  "text": "Indestructible grips that cling to any surface",
+  "count": 2,
+  "ctx": "ing Grips\",description:\"Indestructible grips that cling to any surface\",icon:\"🧤\",slot:\"gloves\",levelRequired:87,toolFor:l.AGILITY,bonuses:[{type:\"skill_speed\",v"
+ },
+ {
+  "text": "A hatchet that cleaves through the oldest trees",
+  "count": 2,
+  "ctx": " Hatchet\",description:\"A hatchet that cleaves through the oldest trees\",icon:\"🪓\",slot:\"mainHand\",levelRequired:87,toolFor:l.WOODCUTTING,bonuses:[{type:\"skill_sp"
+ },
+ {
+  "text": "A perfectly balanced hammer for expert smithing",
+  "count": 2,
+  "ctx": "l Hammer\",description:\"A perfectly balanced hammer for expert smithing\",icon:\"🔨\",slot:\"mainHand\",levelRequired:42,toolFor:l.SMITHING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "Lightweight leg armor fashioned from starsilver",
+  "count": 2,
+  "ctx": "latelegs\",description:\"Lightweight leg armor fashioned from starsilver\",icon:\"👖\",slot:\"legs\",levelRequired:78,setId:\"starsilver_set\",combatStats:{evasion:10,arm"
+ },
+ {
+  "text": "A stronger needle that handles tougher materials",
+  "count": 2,
+  "ctx": " Needle\",description:\"A stronger needle that handles tougher materials\",icon:\"🪡\",slot:\"mainHand\",levelRequired:25,toolFor:l.CRAFTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "Premium body armor crafted from reinforced steel",
+  "count": 2,
+  "ctx": "atebody\",description:\"Premium body armor crafted from reinforced steel\",icon:\"🦺\",slot:\"body\",levelRequired:50,setId:\"steel_set\",combatStats:{evasion:3,armor:30,"
+ },
+ {
+  "text": "A finely forged steel blade with deadly precision",
+  "count": 2,
+  "ctx": "sword\",description:\"A finely forged steel blade with deadly precision\",icon:\"⚔️\",slot:\"mainHand\",levelRequired:30,skillRequired:l.COMBAT,toolFor:l.COMBAT,combat"
+ },
+ {
+  "text": "A heavy iron skillet that distributes heat evenly",
+  "count": 2,
+  "ctx": "killet\",description:\"A heavy iron skillet that distributes heat evenly\",icon:\"🍳\",slot:\"mainHand\",levelRequired:25,toolFor:l.COOKING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "A magical skillet that heats perfectly every time",
+  "count": 2,
+  "ctx": "killet\",description:\"A magical skillet that heats perfectly every time\",icon:\"🍳\",slot:\"mainHand\",levelRequired:72,toolFor:l.COOKING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "An animated pile of bones: relentless but brittle",
+  "count": 2,
+  "ctx": "eleton\",description:\"An animated pile of bones: relentless but brittle\",icon:\"💀\",levelRequired:15,baseInterval:3375,baseSkillXp:30,baseMasteryXp:7,damage:6,heal"
+ },
+ {
+  "text": "Armored boots for exploring dangerous territories",
+  "count": 2,
+  "ctx": " Boots\",description:\"Armored boots for exploring dangerous territories\",icon:\"🥾\",slot:\"boots\",levelRequired:42,toolFor:l.EXPLORATION,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "Boots reinforced with iron for longer expeditions",
+  "count": 2,
+  "ctx": " Boots\",description:\"Boots reinforced with iron for longer expeditions\",icon:\"🥾\",slot:\"boots\",levelRequired:25,toolFor:l.EXPLORATION,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "A remarkably light yet resilient starsilver shield",
+  "count": 2,
+  "ctx": "hield\",description:\"A remarkably light yet resilient starsilver shield\",icon:\"🛡️\",slot:\"offHand\",levelRequired:80,setId:\"starsilver_set\",combatStats:{evasion:14"
+ },
+ {
+  "text": "A weapon forged from void essence, quick and sharp",
+  "count": 2,
+  "ctx": "Blade\",description:\"A weapon forged from void essence, quick and sharp\",icon:\"🌌\",slot:\"mainHand\",levelRequired:100,skillRequired:l.COMBAT,toolFor:l.COMBAT,comba"
+ },
+ {
+  "text": "An indestructible skillet that cooks to perfection",
+  "count": 2,
+  "ctx": "illet\",description:\"An indestructible skillet that cooks to perfection\",icon:\"🍳\",slot:\"mainHand\",levelRequired:87,toolFor:l.COOKING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "A legendary hammer that shapes any metal flawlessly",
+  "count": 2,
+  "ctx": "mmer\",description:\"A legendary hammer that shapes any metal flawlessly\",icon:\"🔨\",slot:\"mainHand\",levelRequired:87,toolFor:l.SMITHING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "A lightweight hatchet that fells trees effortlessly",
+  "count": 2,
+  "ctx": "chet\",description:\"A lightweight hatchet that fells trees effortlessly\",icon:\"🪓\",slot:\"mainHand\",levelRequired:72,toolFor:l.WOODCUTTING,bonuses:[{type:\"skill_sp"
+ },
+ {
+  "text": "An impossibly fine needle that pierces any material",
+  "count": 2,
+  "ctx": "edle\",description:\"An impossibly fine needle that pierces any material\",icon:\"🪡\",slot:\"mainHand\",levelRequired:72,toolFor:l.CRAFTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "Exceptional body armor forged from starsilver alloy",
+  "count": 2,
+  "ctx": "body\",description:\"Exceptional body armor forged from starsilver alloy\",icon:\"🦺\",slot:\"body\",levelRequired:82,setId:\"starsilver_set\",combatStats:{evasion:6,armo"
+ },
+ {
+  "text": "A lightweight helmet forged from mystical starsilver",
+  "count": 2,
+  "ctx": "met\",description:\"A lightweight helmet forged from mystical starsilver\",icon:\"🪖\",slot:\"helmet\",levelRequired:72,setId:\"starsilver_set\",combatStats:{evasion:12,a"
+ },
+ {
+  "text": "A reinforced fishing rod with an iron reel mechanism",
+  "count": 2,
+  "ctx": "Rod\",description:\"A reinforced fishing rod with an iron reel mechanism\",icon:\"🎣\",slot:\"mainHand\",levelRequired:25,toolFor:l.FISHING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "A reliable pan for cooking: required to prepare food",
+  "count": 2,
+  "ctx": "Pan\",description:\"A reliable pan for cooking: required to prepare food\",icon:\"🍳\",slot:\"mainHand\",levelRequired:1,skillRequired:l.COOKING,toolFor:l.COOKING,bonus"
+ },
+ {
+  "text": "A well-fed pig, entirely unbothered by your approach",
+  "count": 2,
+  "ctx": "Pig\",description:\"A well-fed pig, entirely unbothered by your approach\",icon:\"🐷\",levelRequired:5,baseInterval:3375,baseSkillXp:17,baseMasteryXp:6,damage:3,healt"
+ },
+ {
+  "text": "Grips made from dragon hide that defy gravity itself",
+  "count": 2,
+  "ctx": "ips\",description:\"Grips made from dragon hide that defy gravity itself\",icon:\"🐲\",slot:\"gloves\",levelRequired:95,toolFor:l.AGILITY,bonuses:[{type:\"skill_speed\",v"
+ },
+ {
+  "text": "A hammer of draconic power that perfects every strike",
+  "count": 2,
+  "ctx": "er\",description:\"A hammer of draconic power that perfects every strike\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,toolFor:l.SMITHING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "A mystical pickaxe that cuts through rock like butter",
+  "count": 2,
+  "ctx": "e\",description:\"A mystical pickaxe that cuts through rock like butter\",icon:\"⛏️\",slot:\"mainHand\",levelRequired:72,toolFor:l.MINING,bonuses:[{type:\"skill_speed\","
+ },
+ {
+  "text": "A blade that never dulls, perfect for master fletchers",
+  "count": 2,
+  "ctx": "e\",description:\"A blade that never dulls, perfect for master fletchers\",icon:\"🔪\",slot:\"mainHand\",levelRequired:72,toolFor:l.FLETCHING,bonuses:[{type:\"skill_spee"
+ },
+ {
+  "text": "A short iron blade favored by rogues for quick strikes",
+  "count": 2,
+  "ctx": "r\",description:\"A short iron blade favored by rogues for quick strikes\",icon:\"🗡️\",slot:\"mainHand\",levelRequired:15,skillRequired:l.COMBAT,toolFor:l.COMBAT,comba"
+ },
+ {
+  "text": "An animated stone creature from deep within Iron Peaks",
+  "count": 2,
+  "ctx": "m\",description:\"An animated stone creature from deep within Iron Peaks\",icon:\"🗿\",levelRequired:50,areaRequired:\"mountain\",baseInterval:8100,baseSkillXp:130,base"
+ },
+ {
+  "text": "A blazing hatchet that cuts through any tree in moments",
+  "count": 2,
+  "ctx": "\",description:\"A blazing hatchet that cuts through any tree in moments\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,toolFor:l.WOODCUTTING,bonuses:[{type:\"skill_sp"
+ },
+ {
+  "text": "A legendary rod that draws fish from the deepest waters",
+  "count": 2,
+  "ctx": "\",description:\"A legendary rod that draws fish from the deepest waters\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,toolFor:l.FISHING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "A sweeping slash that deals bonus damage to the target.",
+  "count": 2,
+  "ctx": ",description:\"A sweeping slash that deals bonus damage to the target.\",chance:.1,effect:{type:\"bonus_damage\",multiplier:1.5}};case\"ranged\":return{id:\"snipe_subs"
+ },
+ {
+  "text": "Virtually impenetrable leg armor forged from stormforge",
+  "count": 2,
+  "ctx": "\",description:\"Virtually impenetrable leg armor forged from stormforge\",icon:\"👖\",slot:\"legs\",levelRequired:93,setId:\"stormforge_set\",combatStats:{evasion:16,arm"
+ },
+ {
+  "text": "−XP (Smithing, Crafting, Cooking, Fletching, Enchanting)",
+  "count": 2,
+  "ctx": "\"},children:\"−XP (Smithing, Crafting, Cooking, Fletching, Enchanting)\"}),e.jsx(\"td\",{className:\"py-1\",style:{color:\"var(--text-muted)\"},children:\"−5% max · abov"
+ },
+ {
+  "text": "A dark spirit born from shadow magic deep in the caverns",
+  "count": 2,
+  "ctx": ",description:\"A dark spirit born from shadow magic deep in the caverns\",icon:\"🌑\",levelRequired:65,areaRequired:\"caverns\",baseInterval:8775,baseSkillXp:195,baseM"
+ },
+ {
+  "text": "A massive venomous scorpion that burrows in desert sands",
+  "count": 2,
+  "ctx": ",description:\"A massive venomous scorpion that burrows in desert sands\",icon:\"🦂\",levelRequired:38,areaRequired:\"desert\",baseInterval:5400,baseSkillXp:80,baseMas"
+ },
+ {
+  "text": "A rugged cabin stocked with supplies for the battlefield.",
+  "count": 2,
+  "ctx": "escription:\"A rugged cabin stocked with supplies for the battlefield.\",icon:\"⚔️\",areaId:\"home\",skill:l.COMBAT,benefitType:\"xp_bonus\",baseValue:.05}),Ts({id:\"fis"
+ },
+ {
+  "text": "A simple wand carved from wood, suitable for novice mages",
+  "count": 2,
+  "ctx": "description:\"A simple wand carved from wood, suitable for novice mages\",icon:\"🪄\",slot:\"mainHand\",levelRequired:1,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comba"
+ },
+ {
+  "text": "Gloves woven with starsilver thread for potent channeling",
+  "count": 2,
+  "ctx": "description:\"Gloves woven with starsilver thread for potent channeling\",icon:\"🧤\",slot:\"gloves\",levelRequired:72,toolFor:l.ENCHANTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "The ultimate tool belt with three loops: carry everything",
+  "count": 2,
+  "ctx": "description:\"The ultimate tool belt with three loops: carry everything\",icon:\"🪢\",slot:\"belt\",levelRequired:99,skillRequired:l.CRAFTING,bonuses:[]},cooking_apron"
+ },
+ {
+  "text": "You were knocked out and had to retreat from the dungeon.",
+  "count": 2,
+  "ctx": "!\",message:\"You were knocked out and had to retreat from the dungeon.\",duration:5e3}},knocked_out:{toNotification:e=>e.type!==\"knocked_out\"?null:{type:\"toast\",s"
+ },
+ {
+  "text": "A blade of legendary hardness for the finest craftsmanship",
+  "count": 2,
+  "ctx": "escription:\"A blade of legendary hardness for the finest craftsmanship\",icon:\"🔪\",slot:\"mainHand\",levelRequired:87,toolFor:l.FLETCHING,bonuses:[{type:\"skill_spee"
+ },
+ {
+  "text": "A rod strong enough to reel in the mightiest sea creatures",
+  "count": 2,
+  "ctx": "escription:\"A rod strong enough to reel in the mightiest sea creatures\",icon:\"🎣\",slot:\"mainHand\",levelRequired:87,toolFor:l.FISHING,bonuses:[{type:\"skill_speed\""
+ },
+ {
+  "text": "A virtually unbreakable needle for the most demanding work",
+  "count": 2,
+  "ctx": "escription:\"A virtually unbreakable needle for the most demanding work\",icon:\"🪡\",slot:\"mainHand\",levelRequired:87,toolFor:l.CRAFTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "+8% Combat Action Speed (attack speed cannot go below 1.0s)",
+  "count": 2,
+  "ctx": "scription:\"+8% Combat Action Speed (attack speed cannot go below 1.0s)\",icon:\"💨\",skill:l.COMBAT,tier:ne.TIER_2,cost:2,levelRequired:25,prerequisites:[\"cb_battle"
+ },
+ {
+  "text": "A monstrous arachnid that weaves webs between ancient trees",
+  "count": 2,
+  "ctx": "scription:\"A monstrous arachnid that weaves webs between ancient trees\",icon:\"🕷️\",levelRequired:35,areaRequired:\"forest\",baseInterval:5400,baseSkillXp:75,baseMa"
+ },
+ {
+  "text": "Gloves of draconic power for channeling the strongest magic",
+  "count": 2,
+  "ctx": "scription:\"Gloves of draconic power for channeling the strongest magic\",icon:\"🐲\",slot:\"gloves\",levelRequired:95,toolFor:l.ENCHANTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "A legendary longbow carved from the oldest tree in existence",
+  "count": 2,
+  "ctx": "cription:\"A legendary longbow carved from the oldest tree in existence\",icon:\"🌲\",slot:\"mainHand\",levelRequired:115,skillRequired:l.FLETCHING,toolFor:l.COMBAT,co"
+ },
+ {
+  "text": "Gloves forged from stormforge for supreme magical channeling",
+  "count": 2,
+  "ctx": "cription:\"Gloves forged from stormforge for supreme magical channeling\",icon:\"🧤\",slot:\"gloves\",levelRequired:87,toolFor:l.ENCHANTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "The ultimate pickaxe, forged from dragonfire and ancient ore",
+  "count": 2,
+  "ctx": "cription:\"The ultimate pickaxe, forged from dragonfire and ancient ore\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,toolFor:l.MINING,bonuses:[{type:\"skill_speed\","
+ },
+ {
+  "text": "A sturdy belt with two tool loops, reinforced with starsilver",
+  "count": 2,
+  "ctx": "ription:\"A sturdy belt with two tool loops, reinforced with starsilver\",icon:\"🪢\",slot:\"belt\",levelRequired:80,skillRequired:l.CRAFTING,bonuses:[]},master_belt:{"
+ },
+ {
+  "text": "A sturdy smithing hammer: required to work metal at the forge",
+  "count": 2,
+  "ctx": "ription:\"A sturdy smithing hammer: required to work metal at the forge\",icon:\"🔨\",slot:\"mainHand\",levelRequired:1,skillRequired:l.SMITHING,toolFor:l.SMITHING,bon"
+ },
+ {
+  "text": "A devastating crossbow fashioned from crystallized arcane wood",
+  "count": 2,
+  "ctx": "iption:\"A devastating crossbow fashioned from crystallized arcane wood\",icon:\"💠\",slot:\"mainHand\",levelRequired:92,skillRequired:l.FLETCHING,toolFor:l.COMBAT,com"
+ },
+ {
+  "text": "A lightweight starsilver blade that strikes with blinding speed",
+  "count": 2,
+  "ctx": "ption:\"A lightweight starsilver blade that strikes with blinding speed\",icon:\"🗡️\",slot:\"mainHand\",levelRequired:50,skillRequired:l.COMBAT,toolFor:l.COMBAT,comba"
+ },
+ {
+  "text": "A needle infused with draconic magic for the finest artisanship",
+  "count": 2,
+  "ctx": "ption:\"A needle infused with draconic magic for the finest artisanship\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,toolFor:l.CRAFTING,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "A precision shot that deals massive damage, bypassing defenses.",
+  "count": 2,
+  "ctx": "tion:\"A precision shot that deals massive damage, bypassing defenses.\",chance:.05,effect:{type:\"bonus_damage\",multiplier:3}};case\"magic\":return{id:\"chain_lightn"
+ },
+ {
+  "text": "A creature older than recorded history, encrusted in living stone",
+  "count": 2,
+  "ctx": "ion:\"A creature older than recorded history, encrusted in living stone\",icon:\"🦕\",levelRequired:108,areaRequired:\"arcane\",baseInterval:16200,baseSkillXp:850,base"
+ },
+ {
+  "text": "An undead sorcerer who traded mortality for power over the arcane",
+  "count": 2,
+  "ctx": "ion:\"An undead sorcerer who traded mortality for power over the arcane\",icon:\"🧙\",levelRequired:90,areaRequired:\"arcane\",baseInterval:12150,baseSkillXp:420,baseM"
+ },
+ {
+  "text": "This selection is permanent until you respec via Prestige Points.",
+  "count": 2,
+  "ctx": "en:\"This selection is permanent until you respec via Prestige Points.\"}),e.jsxs(\"div\",{className:\"flex gap-2 pt-1\",children:[e.jsx(\"button\",{onClick:G,className"
+ },
+ {
+  "text": "A bolt of lightning that arcs through the target for heavy damage.",
+  "count": 2,
+  "ctx": "n:\"A bolt of lightning that arcs through the target for heavy damage.\",chance:.08,effect:{type:\"bonus_damage\",multiplier:2}}}}function b1(e,t){const s={...b2};f"
+ },
+ {
+  "text": "A cloak woven from shadow cloth that bends light around the wearer",
+  "count": 2,
+  "ctx": "on:\"A cloak woven from shadow cloth that bends light around the wearer\",icon:\"🌑\",slot:\"body\",levelRequired:75,skillRequired:l.CRAFTING,combatStats:{evasion:20,a"
+ },
+ {
+  "text": "A powerful ring that enhances physical stamina and reduces fatigue",
+  "count": 2,
+  "ctx": "on:\"A powerful ring that enhances physical stamina and reduces fatigue\",icon:\"💍\",slot:\"ring\",levelRequired:60,skillRequired:l.AGILITY,combatStats:{evasion:2,arm"
+ },
+ {
+  "text": "A slender staff carved from aurora logs, suitable for novice mages",
+  "count": 2,
+  "ctx": "on:\"A slender staff carved from aurora logs, suitable for novice mages\",icon:\"🪄\",slot:\"mainHand\",levelRequired:20,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "Legendary boots that carry you across any terrain at blazing speed",
+  "count": 2,
+  "ctx": "on:\"Legendary boots that carry you across any terrain at blazing speed\",icon:\"🐲\",slot:\"boots\",levelRequired:95,toolFor:l.EXPLORATION,bonuses:[{type:\"skill_speed"
+ },
+ {
+  "text": "A blade forged in dragonfire that carves with supernatural precision",
+  "count": 2,
+  "ctx": ":\"A blade forged in dragonfire that carves with supernatural precision\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,toolFor:l.FLETCHING,bonuses:[{type:\"skill_spee"
+ },
+ {
+  "text": "A fully-equipped kitchen with ovens, prep surfaces, and spice racks.",
+  "count": 2,
+  "ctx": ":\"A fully-equipped kitchen with ovens, prep surfaces, and spice racks.\",icon:\"🍳\",areaId:\"coastal\",skill:l.COOKING,benefitType:\"resource_bonus\",baseValue:.05,pro"
+ },
+ {
+  "text": "A purpose-built workshop with jigs, vices, and feathering equipment.",
+  "count": 2,
+  "ctx": ":\"A purpose-built workshop with jigs, vices, and feathering equipment.\",icon:\"🏹\",areaId:\"forest\",skill:l.FLETCHING,benefitType:\"speed_bonus\",baseValue:.03,proce"
+ },
+ {
+  "text": "A sturdy dock extending into the water, giving better access to fish.",
+  "count": 2,
+  "ctx": "\"A sturdy dock extending into the water, giving better access to fish.\",icon:\"🎣\",areaId:\"coastal\",skill:l.FISHING,benefitType:\"resource_bonus\",baseValue:.05}),T"
+ },
+ {
+  "text": "A wand of crystallized void radiating terrifying power between worlds",
+  "count": 2,
+  "ctx": "\"A wand of crystallized void radiating terrifying power between worlds\",icon:\"🪄\",slot:\"mainHand\",levelRequired:95,skillRequired:l.CRAFTING,toolFor:l.COMBAT,comb"
+ },
+ {
+  "text": "Heavy armor reinforced with dragon scales and bound with dark essence",
+  "count": 2,
+  "ctx": "\"Heavy armor reinforced with dragon scales and bound with dark essence\",icon:\"🐉\",slot:\"body\",levelRequired:85,skillRequired:l.CRAFTING,combatStats:{evasion:6,ar"
+ },
+ {
+  "text": "A master forge with bellows, anvils, and a full set of smithing tools.",
+  "count": 2,
+  "ctx": "A master forge with bellows, anvils, and a full set of smithing tools.\",icon:\"🔨\",areaId:\"mountain\",skill:l.SMITHING,benefitType:\"speed_bonus\",baseValue:.04,proc"
+ }
+]

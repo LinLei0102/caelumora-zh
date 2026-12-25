@@ -1,0 +1,1102 @@
+[
+ {
+  "text": " over raw price",
+  "count": 1,
+  "ctx": "le:{color:\"var(--text-secondary)\"},children:\"+25%\"}),\" over raw price\"]}),e.jsxs(\"li\",{children:[\"• Crafted items: \",e.jsx(\"strong\",{style:{color:\"var(--text-se"
+ },
+ {
+  "text": " pt every 5s · ",
+  "count": 1,
+  "ctx": "{U<60?`${U}m`:`${Math.ceil(U/60)}h`}`:\"~∞\";return`+${$} pt every 5s · ${X} to parity at current pace`}return Z>0&&Z<=1440?`+${$} pt every 5s · ETA ${Z<60?`${Z}m"
+ },
+ {
+  "text": " running action",
+  "count": 1,
+  "ctx": "gba(250,204,21,0.9)\"},children:\"evicts the oldest\"}),\" running action\"]}),e.jsx(\"p\",{children:\"• Auto-resume from resource checks also respects the limit\"})]})]"
+ },
+ {
+  "text": " that ran cost ",
+  "count": 1,
+  "ctx": "edGold.toLocaleString();n.push(e.refundedGold?`The ${s} that ran cost ${i} gold.`:`The ${s} that ran cost the full ${i} gold.`)}if(e.refundedGold){const i=e.ref"
+ },
+ {
+  "text": "__reactHandles$",
+  "count": 1,
+  "ctx": ",pu=\"__reactEvents$\"+ln,Ic=\"__reactListeners$\"+ln,Fc=\"__reactHandles$\"+ln;function gt(e){var t=e[Ie];if(t)return t;for(var n=e.parentNode;n;){if(t=n[We]||n[Ie])"
+ },
+ {
+  "text": ", Collection at",
+  "count": 1,
+  "ctx": "hop.unlockLevel,\", Tasks at\",\" \",R.tasks.unlockLevel,\", Collection at\",\" \",R.completionLog.unlockLevel,\", Chronicle and Records at\",\" \",R.statistics.unlockLevel"
+ },
+ {
+  "text": ", reaching 0 HP",
+  "count": 1,
+  "ctx": ":{color:\"rgba(251,146,60,0.9)\"},children:\"dungeon\"}),\", reaching 0 HP\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(248,113,113,0.9)\"},children:\"fails the run entirel"
+ },
+ {
+  "text": ": Travel to the",
+  "count": 1,
+  "ctx": "or:\"var(--text-secondary)\"},children:\"Assistant 1\"}),\": Travel to the\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(167,139,250,0.9)\"},children:\"Arcane Sanctum\"}),\" f"
+ },
+ {
+  "text": ". Prestige does",
+  "count": 1,
+  "ctx": "tyle:{color:\"rgba(250,204,21,0.9)\"},children:\"120\"}),\". Prestige does\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(74,222,128,0.9)\"},children:\"NOT reset\"}),\" the ski"
+ },
+ {
+  "text": "· Treasury 0.5×",
+  "count": 1,
+  "ctx": "oute===\"local_shop\"?`· ${r.shopName} T${r.shopTier}`:\"· Treasury 0.5×\"})]})})}function er({routing:t,currentArea:r,unit:n,goldBonusMult:l}){var y;const a=((y=js"
+ },
+ {
+  "text": "' applied, but ",
+  "count": 1,
+  "ctx": "}u>0?os(\"warning\",\"Loadout Applied\",`Loadout '${a.name}' applied, but ${u} slot${u>1?\"s\":\"\"} stayed as ${u>1?\"they were\":\"it was\"}: no room in your backpack or "
+ },
+ {
+  "text": "(Backpack full)",
+  "count": 1,
+  "ctx": "u-row ctx-menu-item\",children:[\"Withdraw All \",Be?\"\":\"(Backpack full)\"]}),e.jsx(\"button\",{onClick:()=>{M(v.resource.id,1),D()},disabled:!Be,className:\"ctx-menu-"
+ },
+ {
+  "text": "[role=\"dialog\"]",
+  "count": 1,
+  "ctx": "OutsideClick:!0,fallbackFocus:c?\"[data-modal-close]\":'[role=\"dialog\"]'},children:o.jsx(\"div\",{className:\"fixed inset-0 bg-black bg-opacity-90 backdrop-blur-sm f"
+ },
+ {
+  "text": "][type=\"radio\"]",
+  "count": 1,
+  "ctx": ".querySelectorAll(\"input[name=\"+JSON.stringify(\"\"+t)+'][type=\"radio\"]'),t=0;t<n.length;t++){var r=n[t];if(r!==e&&r.form===e.form){var l=nl(r);if(!l)throw Error("
+ },
+ {
+  "text": "% faster travel",
+  "count": 1,
+  "ctx": "yle:{color:\"rgba(74,222,128,0.85)\"},children:[\"+\",de,\"% faster travel\"]}),ce>0&&o.jsxs(\"div\",{className:\"text-xs mt-0.5\",style:{color:\"rgba(253,186,116,0.85)\"},"
+ },
+ {
+  "text": "% from mastery)",
+  "count": 1,
+  "ctx": ",222,128,0.9)\"},children:[\" \",\"(-\",Math.round(W*100),\"% from mastery)\"]})]}),X>0?o.jsxs(\"p\",{className:\"text-xs\",style:{color:\"rgba(248,113,113,0.9)\"},children:"
+ },
+ {
+  "text": "% of tasks done",
+  "count": 1,
+  "ctx": "enter\",style:{color:\"var(--text-muted)\"},children:[u,\"% of tasks done\"]})]}),e.jsx(\"div\",{className:\"h-[500px]\",children:e.jsx(A,{})})]})}export{_ as TaskBadge,"
+ },
+ {
+  "text": "% Resource Gain",
+  "count": 1,
+  "ctx": "`${s}${t}% XP Gain`;case\"resource_gain\":return`${s}${t}% Resource Gain${e.skill?` (${e.skill})`:\"\"}`;case\"mastery_xp\":return`${s}${t}% Mastery XP`;case\"stamina_"
+ },
+ {
+  "text": "• Aether costs ",
+  "count": 1,
+  "ctx": "var(--text-muted)\"},children:[e.jsxs(\"li\",{children:[\"• Aether costs \",e.jsx(\"strong\",{style:{color:\"rgba(251,191,36,0.9)\"},children:\"×2\"}),\" outside the Arcane"
+ },
+ {
+  "text": "• Cooked food: ",
+  "count": 1,
+  "ctx": "\"}),\" over base ore price\"]}),e.jsxs(\"li\",{children:[\"• Cooked food: \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"+25%\"}),\" over raw price\""
+ },
+ {
+  "text": "• Stack shape: ",
+  "count": 1,
+  "ctx": "):s.panelDescription]},s.id)),e.jsxs(\"li\",{children:[\"• Stack shape: \",e.jsx(\"code\",{className:\"font-mono\",children:hr}),\". The Chain Reward window is per-area "
+ },
+ {
+  "text": "• You can place",
+  "count": 1,
+  "ctx": "e buildings placed there.\"]}),e.jsxs(\"li\",{children:[\"• You can place\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"only one of each buil"
+ },
+ {
+  "text": "+10 max stamina",
+  "count": 1,
+  "ctx": "rance_training\",name:\"Endurance Training\",description:\"+10 max stamina\",icon:\"🛡️\",skill:l.AGILITY,tier:ne.TIER_1,cost:1,levelRequired:5,prerequisites:[],bonuses"
+ },
+ {
+  "text": "+2% Crafting XP",
+  "count": 1,
+  "ctx": "CRAFTING,level:120,name:\"Master Artisan\",description:\"+2% Crafting XP\",appliesTo:l.CRAFTING,bonusType:\"xp\",value:.02,implemented:!0},{id:\"construction_120\",skil"
+ },
+ {
+  "text": "+2% Spell Power",
+  "count": 1,
+  "ctx": "d:1e3,bonusType:\"attack_power\",value:.02,description:\"+2% Spell Power\"},{xpRequired:1e4,bonusType:\"penetration\",value:.05,description:\"+5% Penetration\"},{xpRequ"
+ },
+ {
+  "text": "+20 max stamina",
+  "count": 1,
+  "ctx": "l:l.AGILITY,level:110,name:\"Second Wind\",description:\"+20 max stamina\",appliesTo:l.AGILITY,bonusType:\"stamina\",value:20,implemented:!0},{id:\"agility_120\",skill:"
+ },
+ {
+  "text": "+3% Crafting XP",
+  "count": 1,
+  "ctx": ",{skill:l.CRAFTING,level:65,kind:\"xp\",value:Mt,label:\"+3% Crafting XP\"},{skill:l.SMITHING,level:62,kind:\"xp\",value:Mt,label:\"+3% Smithing XP\"},{skill:l.CONSTRUC"
+ },
+ {
+  "text": "+3% Smithing XP",
+  "count": 1,
+  "ctx": ",{skill:l.SMITHING,level:62,kind:\"xp\",value:Mt,label:\"+3% Smithing XP\"},{skill:l.CONSTRUCTION,level:65,kind:\"build\",value:Mt,label:\"+3% Construction build progr"
+ },
+ {
+  "text": "+5% Penetration",
+  "count": 1,
+  "ctx": "ed:1e4,bonusType:\"penetration\",value:.05,description:\"+5% Penetration\"},{xpRequired:5e4,bonusType:\"crit_chance\",value:.03,description:\"+3% Crit Chance\"},{xpRequ"
+ },
+ {
+  "text": "+8% Spell Power",
+  "count": 1,
+  "ctx": "d:2e5,bonusType:\"attack_power\",value:.08,description:\"+8% Spell Power\"},{xpRequired:1e6,bonusType:\"attack_power\",value:0,description:\"Unlock: Chain Lightning\"}]"
+ },
+ {
+  "text": "⏸️ Stop Resting",
+  "count": 1,
+  "ctx": "\"rgba(77,217,208,0.85)\"},children:k.isManuallyResting?\"⏸️ Stop Resting\":\"💤 Take a Break\"})}),k.isManuallyResting&&o.jsx(\"div\",{className:\"text-[10px] animate-pu"
+ },
+ {
+  "text": "⚡ Stamina Drain",
+  "count": 1,
+  "ctx": ":[o.jsx(\"span\",{className:\"text-sm\",style:N,children:\"⚡ Stamina Drain\"}),o.jsxs(\"span\",{className:\"text-sm font-semibold\",style:{color:\"rgba(74,222,128,0.9)\"},c"
+ },
+ {
+  "text": "🎫 Golden Ticket",
+  "count": 1,
+  "ctx": "oe({type:\"shop_purchase_error\",severity:\"info\",title:\"🎫 Golden Ticket\",message:\"All daily tasks are already complete!\"}),!1}else if(a.id!==\"improved_auto_eat\"&&"
+ },
+ {
+  "text": "💰 Rent Required",
+  "count": 1,
+  "ctx": "nt_rent\"?null:{type:\"toast\",severity:\"warning\",title:\"💰 Rent Required\",message:`${e.actionName} needs ${e.rentCost}g rent in ${e.areaName}. Build a facility or "
+ },
+ {
+  "text": "📍 First Visit: ",
+  "count": 1,
+  "ctx": "ry awaits.\";return{type:\"toast\",severity:\"info\",title:`📍 First Visit: ${e.areaName}`,message:t,duration:5e3}}},reputation_first_known:{toNotification:e=>e.type!"
+ },
+ {
+  "text": "🗺️ Undiscovered",
+  "count": 1,
+  "ctx": "locked\":return{type:\"toast\",severity:\"warning\",title:\"🗺️ Undiscovered\",message:`You haven't found ${e.areaName} yet.`,duration:4e3}}}},missing_tool:{toNotificat"
+ },
+ {
+  "text": "🥖 Need supplies",
+  "count": 1,
+  "ctx": "_short\":return{type:\"toast\",severity:\"warning\",title:\"🥖 Need supplies\",message:(n=e.missing)!=null&&n.length?`Need ${t(e.missing)} to travel to ${e.areaName}.`:"
+ },
+ {
+  "text": "🛒 Prestige Shop",
+  "count": 1,
+  "ctx": "m mb-1\",style:{color:\"var(--text-primary)\"},children:\"🛒 Prestige Shop\"}),e.jsx(\"p\",{className:\"text-xs mb-1\",children:\"Spend PP on powerful upgrades:\"}),e.jsxs("
+ },
+ {
+  "text": "A large step up",
+  "count": 1,
+  "ctx": "me:\"py-1\",style:{color:\"var(--text-muted)\"},children:\"A large step up\"})]}),e.jsxs(\"tr\",{className:\"border-b border-[#0a1222]/60\",children:[e.jsx(\"td\",{classNam"
+ },
+ {
+  "text": "a rival faction",
+  "count": 1,
+  "ctx": "t.factionName.length>0?t.factionName:re(t.newOwner)||\"a rival faction\";return t.preserved?`Lost ${a} to ${o}: buildings preserved`:(((n=t.destroyedBuildings)==n"
+ },
+ {
+  "text": "Action progress",
+  "count": 1,
+  "ctx": "\"]})]}),o.jsx(\"div\",{role:\"progressbar\",\"aria-label\":\"Action progress\",\"aria-valuemin\":0,\"aria-valuemax\":100,\"aria-valuenow\":Math.round(H*100),className:\"w-full"
+ },
+ {
+  "text": "Active Boosts (",
+  "count": 1,
+  "ctx": "ibold\",style:{color:\"var(--text-primary)\"},children:[\"Active Boosts (\",t.length,\")\"]})]}),e.jsx(\"div\",{className:\"space-y-2\",children:t.map(s=>{const r=v(s),c=u"
+ },
+ {
+  "text": "Aether per cast",
+  "count": 1,
+  "ctx": "e\"}),e.jsx(\"th\",{className:\"text-left py-1\",children:\"Aether per cast\"})]})}),e.jsxs(\"tbody\",{children:[e.jsxs(\"tr\",{className:\"border-b border-[#0a1222]/60\",ch"
+ },
+ {
+  "text": "Agility Courses",
+  "count": 1,
+  "ctx": "span\",{children:\"100%\"})]})]})]})]}),o.jsx(Tn,{title:\"Agility Courses\",actions:s.map(V=>{var Re;const z=k.current>0&&!S(),Y=((Re=u[V.id])==null?void 0:Re.level)"
+ },
+ {
+  "text": "Agility passive",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"Agility passive\"}),\": reduces travel time at the same rate as action speed\"]}),e.jsxs(\"li\",{children:[\"• \""
+ },
+ {
+  "text": "Amplified skill",
+  "count": 1,
+  "ctx": "gory:\"skill\",targetName:_[v]??v,targetIcon:\"\",detail:\"Amplified skill\"}));return P(x,b,f)}if(s.detailId&&s.detailCategory===\"guild\"){const a=ve[s.detailId];if(!"
+ },
+ {
+  "text": "Applies Offline",
+  "count": 1,
+  "ctx": " mb-1\",style:{color:\"rgba(74,222,128,0.9)\"},children:\"Applies Offline\"}),e.jsxs(\"ul\",{className:\"text-[10px] space-y-0.5\",style:{color:\"var(--text-muted)\"},chil"
+ },
+ {
+  "text": "Armor with the ",
+  "count": 1,
+  "ctx": "ic mt-1\",style:{color:\"var(--text-muted)\"},children:[\"Armor with the \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Tenacity\"}),\" \",\"enchantm"
+ },
+ {
+  "text": "Assistant Slot ",
+  "count": 1,
+  "ctx": "em]\",style:{color:\"rgba(218,232,255,0.9)\"},children:[\"Assistant Slot \",s]}),e.jsx(\"div\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:\"Loc"
+ },
+ {
+  "text": "At total level ",
+  "count": 1,
+  "ctx": "2\",reach:{kind:\"always\"}},{id:\"path-at-total-50\",text:`At total level ${gr}, Choose your path asks for your race and class (Insano: at creation).`,source:\"src/d"
+ },
+ {
+  "text": "Available Rocks",
+  "count": 1,
+  "ctx": "children:\"▶\"})]})})]}):void 0;return o.jsx(Tn,{title:\"Available Rocks\",headerSlot:v,actions:s.map(b=>Ik(b,r(b),a(b),t,e)),elsewhere:n,showElsewhere:t.filterByAr"
+ },
+ {
+  "text": "Available Trees",
+  "count": 1,
+  "ctx": ".map(e=>e.id),Gi={[l.WOODCUTTING]:{type:\"area\",title:\"Available Trees\",getActions:xy,actionIds:eF},[l.FISHING]:{type:\"area\",title:\"Available Fishing Spots\",getA"
+ },
+ {
+  "text": "Bank capacity: ",
+  "count": 1,
+  "ctx": "toast\",severity:\"warning\",title:\"📦 Bank Full\",message:`Bank capacity: ${e.usedSlots}/${e.maxSlots} slots. Sell or use some items!`,duration:4e3,dedupKey:\"bank_f"
+ },
+ {
+  "text": "Base Efficiency",
+  "count": 1,
+  "ctx": "ing-wide\",style:{color:\"var(--text-muted)\"},children:\"Base Efficiency\"}),e.jsxs(\"p\",{className:\"text-sm font-medium\",style:{color:\"rgba(250,204,21,0.9)\"},childr"
+ },
+ {
+  "text": "Base equipment ",
+  "count": 1,
+  "ctx": ";return}const u=ht(d.baseItemId);if(!u){console.error(`Base equipment ${d.baseItemId} not found`);return}const m=to(u);if(s.getSkillLevel(m)<u.levelRequired){co"
+ },
+ {
+  "text": "Blessings Guide",
+  "count": 1,
+  "ctx": "mb-1\",style:{color:\"var(--text-secondary)\"},children:\"Blessings Guide\"}),e.jsxs(\"p\",{className:\"text-[10px] mb-2\",style:{color:\"var(--text-muted)\"},children:[\"B"
+ },
+ {
+  "text": "Bond Map legend",
+  "count": 1,
+  "ctx": "e.jsx(\"div\",{className:\"font-semibold mb-1\",children:\"Bond Map legend\"}),e.jsx(\"div\",{children:\"Each cell shows bond level in that skill (0–5).\"}),e.jsx(\"div\",{"
+ },
+ {
+  "text": "Bug Fixes & QoL",
+  "count": 1,
+  "ctx": "\"+0\".']}]},{version:\"0.71.0\",date:\"2026-03-25\",title:\"Bug Fixes & QoL\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Star events now last 15 minutes i"
+ },
+ {
+  "text": "Caverns, Arcane",
+  "count": 1,
+  "ctx": "pr-2\",style:{color:\"var(--text-secondary)\"},children:\"Caverns, Arcane\"}),e.jsx(\"td\",{className:\"py-1\",style:{color:\"var(--text-muted)\"},children:\"Allied: Verdan"
+ },
+ {
+  "text": "Character Class",
+  "count": 1,
+  "ctx": "e.jsx(\"span\",{children:\"⚔️\"}),e.jsx(\"span\",{children:\"Character Class\"})]}),e.jsx(\"div\",{className:\"rounded-lg p-4 space-y-3\",style:{background:\"var(--obsidian-"
+ },
+ {
+  "text": "Character Races",
+  "count": 1,
+  "ctx": "(\"game_modes\"),children:e.jsx(Ar,{})}),e.jsx(i,{label:\"Character Races\",icon:\"🧬\",open:t.has(\"character_races\"),onToggle:()=>n(\"character_races\"),children:e.jsx("
+ },
+ {
+  "text": "Chef's Instinct",
+  "count": 1,
+  "ctx": "ForSkill:l.COMBAT},{source:\"passive_milestone\",label:\"Chef's Instinct\",getValue:e=>e.chefInstinctActive?wm:0,format:e=>`${(e*100).toFixed(2)}% chance +1 food`,o"
+ },
+ {
+  "text": "Christopherderp",
+  "count": 1,
+  "ctx": "eesound.org/people/BBoz87/sounds/816447/\"},{username:\"Christopherderp\",soundId:\"342200\",license:\"CC0\",soundName:\"Menu Button Click\",profileUrl:\"https://freesoun"
+ },
+ {
+  "text": "Class evolved: ",
+  "count": 1,
+  "ctx": "ched level ${t.newLevel}`:r}case\"class_evolved\":return`Class evolved: ${r}`;case\"area_unlocked\":{const t=X(r);return t?`Territory opened: ${t.name}`:`Territory "
+ },
+ {
+  "text": "climb the rungs",
+  "count": 1,
+  "ctx": "0,color:\"var(--text-muted)\"},children:m?\"in dungeon\":\"climb the rungs\"})]}),x(t??\"home\",I,{open:!0,clickable:!0}),P.map(u=>x(u,C.filter(R=>R.areaRequired===u),{"
+ },
+ {
+  "text": "Close inventory",
+  "count": 1,
+  "ctx": "e hover:bg-black/60 text-xs transition-colors\",title:\"Close inventory\",children:\"close\"})]})]})]})}const Xk=\"caelumora-analytics-consent\",Uk=1,Cm=\"G-ZWMKQMTCM4\""
+ },
+ {
+  "text": "Clothing Squeek",
+  "count": 1,
+  "ctx": "rganpurkis\",soundId:\"379971\",license:\"CC0\",soundName:\"Clothing Squeek\",profileUrl:\"https://freesound.org/people/morganpurkis/\",soundUrl:\"https://freesound.org/p"
+ },
+ {
+  "text": "Combat Champion",
+  "count": 1,
+  "ctx": "COMBAT,targetValue:99}],rewards:[{type:\"title\",value:\"Combat Champion\"}],order:19},{id:\"master_smith\",name:\"Master Smith\",description:\"Reach level 99 in Smithin"
+ },
+ {
+  "text": "Combat, Agility",
+  "count": 1,
+  "ctx": "me:\"py-1\",style:{color:\"var(--text-muted)\"},children:\"Combat, Agility\"})]})]})]})}),e.jsxs(\"p\",{className:\"text-[10px] italic mt-1.5\",style:{color:\"var(--text-m"
+ },
+ {
+  "text": "cooldown period",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"cooldown period\"}),\". In a\",\" \",e.jsx(\"strong\",{style:{color:\"rgba(251,146,60,0.9)\"},children:\"dungeon\"}),"
+ },
+ {
+  "text": "Coração de Breu",
+  "count": 1,
+  "ctx": "l:\"smithing\",level:25}},{id:\"composiia_164521\",title:\"Coração de Breu\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Coração de Breu.ogg\"},{id:\"composii"
+ },
+ {
+  "text": "Culinary Master",
+  "count": 1,
+  "ctx": "OOKING,targetValue:99}],rewards:[{type:\"title\",value:\"Culinary Master\"}],order:21},{id:\"master_fletcher\",name:\"Master Fletcher\",description:\"Reach level 99 in F"
+ },
+ {
+  "text": "Currency & Gold",
+  "count": 1,
+  "ctx": "ine_progress\"),children:e.jsx(Dr,{})}),e.jsx(i,{label:\"Currency & Gold\",icon:\"💰\",open:t.has(\"currency\"),onToggle:()=>n(\"currency\"),children:e.jsx(pr,{})}),e.jsx"
+ },
+ {
+  "text": "Current class: ",
+  "count": 1,
+  "ctx": ",children:[\"Your class is locked for this run.\",\" \",d?`Current class: ${((O=M[d])==null?void 0:O.name)??d}.`:\"No class selected.\"]}):e.jsx(\"div\",{className:\"gri"
+ },
+ {
+  "text": "Damage Formulas",
+  "count": 1,
+  "ctx": "ide mb-1\",style:{color:\"var(--text-muted)\"},children:\"Damage Formulas\"}),e.jsxs(\"p\",{className:\"text-[10px] mb-2\",style:{color:\"var(--text-muted)\"},children:[\"C"
+ },
+ {
+  "text": "Deposit amount…",
+  "count": 1,
+  "ctx": "ubtle)\"}})]}),[\"Deposit All to Treasury\",\"Deposit 1\",\"Deposit amount…\"].map((Ie,$e)=>o.jsx(is,{label:Fe?`${Ie} (locked)`:Ie,color:\"var(--text-secondary)\",hoverB"
+ },
+ {
+  "text": "Desert, Caverns",
+  "count": 1,
+  "ctx": "pr-2\",style:{color:\"var(--text-secondary)\"},children:\"Desert, Caverns\"}),e.jsx(\"td\",{className:\"py-1\",style:{color:\"var(--text-muted)\"},children:\"Allied: none ·"
+ },
+ {
+  "text": "Destino Incerto",
+  "count": 1,
+  "ctx": "ill:\"combat\",level:99}},{id:\"composiia_181860\",title:\"Destino Incerto\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Destino Incerto.ogg\"},{id:\"composii"
+ },
+ {
+  "text": "Double Resource",
+  "count": 1,
+  "ctx": "00).toFixed(0)}%`},{key:\"doubleResourceChance\",label:\"Double Resource\",format:s=>`${(s*100).toFixed(0)}%`},{key:\"preserveResourceChance\",label:\"Preserve Input\","
+ },
+ {
+  "text": "Dynamic Pricing",
+  "count": 1,
+  "ctx": "action_shops\"),children:e.jsx(Nr,{})}),e.jsx(i,{label:\"Dynamic Pricing\",icon:\"📈\",open:t.has(\"dynamic_pricing\"),onToggle:()=>n(\"dynamic_pricing\"),children:e.jsx("
+ },
+ {
+  "text": "Each mob has a ",
+  "count": 1,
+  "ctx": "x] mb-2\",style:{color:\"var(--text-muted)\"},children:[\"Each mob has a \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"weakness\"}),\" (+50% damag"
+ },
+ {
+  "text": "Earn 2,000 gold",
+  "count": 1,
+  "ctx": "\"weekly_medium_gold_200\",name:\"Gold Rush\",description:\"Earn 2,000 gold\",type:be.WEEKLY,difficulty:ye.MEDIUM,icon:\"💰\",conditions:[{type:ge.EARN_GOLD,targetValue:"
+ },
+ {
+  "text": "Earn 5,000 gold",
+  "count": 1,
+  "ctx": ":\"weekly_hard_gold_500\",name:\"Gold Baron\",description:\"Earn 5,000 gold\",type:be.WEEKLY,difficulty:ye.HARD,icon:\"💰\",conditions:[{type:ge.EARN_GOLD,targetValue:5e"
+ },
+ {
+  "text": "Effective Style",
+  "count": 1,
+  "ctx": "er>1,_=f?`+${p.toFixed(2)}%`:`-${p.toFixed(2)}%`,y=f?\"Effective Style\":\"Resistant Style\",v=1-1/e.combatStyleMultiplier;s.push(J(\"combat\",v,_,y))}if(e.assistantS"
+ },
+ {
+  "text": "Enchant Potency",
+  "count": 1,
+  "ctx": "rve_input_chance:\"Preserve Input\",enchanting_potency:\"Enchant Potency\"},f_=[...RA()].map(e=>({value:e,label:IF[e]??U1[e]})).sort((e,t)=>e.label.localeCompare(t."
+ },
+ {
+  "text": "Enchanted items",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"Enchanted items\"}),\" take 1 slot each (shown with a purple border)\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\""
+ },
+ {
+  "text": "Enchanted Items",
+  "count": 1,
+  "ctx": ":[\"Token\",\"Tokens\"],[l.ENCHANTING]:[\"Enchanted Item\",\"Enchanted Items\"],[l.EXPLORATION]:[\"Common Find\",\"Common Finds\"],[l.CONSTRUCTION]:[\"Build Progress\",\"Build"
+ },
+ {
+  "text": "Equipment Bonus",
+  "count": 1,
+  "ctx": "mastery\":return\"Mastery Bonus\";case\"equipment\":return\"Equipment Bonus\";case\"combat_momentum\":return\"Combat Operation\";case\"passive_milestone\":return\"Passive Mil"
+ },
+ {
+  "text": "Equipment Forge",
+  "count": 1,
+  "ctx": "3 pl-2\",style:{color:\"var(--text-primary)\"},children:\"Equipment Forge\"}),o.jsx(\"div\",{className:\"space-y-4 overflow-y-auto max-h-[60vh] pl-2\",children:Rk.map(d="
+ },
+ {
+  "text": "Equipment Slots",
+  "count": 1,
+  "ctx": "ide mb-1\",style:{color:\"var(--text-muted)\"},children:\"Equipment Slots\"}),e.jsxs(\"div\",{className:\"text-[10px] space-y-1\",style:{color:\"var(--text-muted)\"},child"
+ },
+ {
+  "text": "Exploration lv ",
+  "count": 1,
+  "ctx": "an\",{style:{color:\"rgba(248,113,113,0.9)\"},children:[\"Exploration lv \",pe.explorationLevelRequired]})]}),!ke&&pe.prerequisite&&o.jsxs(\"div\",{className:\"text-[10"
+ },
+ {
+  "text": "Faction Network",
+  "count": 1,
+  "ctx": "ldren:\"Max Tier reached\"})]})]})]})}),e.jsx(M,{label:\"Faction Network\"}),e.jsx(\"div\",{className:\"bg-obsidian-raised/60 border border-[#1e2e48]/40 rounded-xl p-4"
+ },
+ {
+  "text": "Faction Systems",
+  "count": 1,
+  "ctx": "=>n(\"quests\"),children:e.jsx($r,{})}),e.jsx(i,{label:\"Faction Systems\",icon:\"⚔️\",open:t.has(\"faction_systems\"),onToggle:()=>n(\"faction_systems\"),children:e.jsx("
+ },
+ {
+  "text": "Fallen star in ",
+  "count": 1,
+  "ctx": ")]})}function eG({view:e,kind:t}){if(t===\"star\")return`Fallen star in ${e.name}`;const s=`${t===\"siege\"?\"Siege\":\"Alert\"} in ${e.name}`;return e.star?`${s}, with"
+ },
+ {
+  "text": "Familiarity is ",
+  "count": 1,
+  "ctx": ",children:\"+20% max\"}),\").\"]}),e.jsxs(\"p\",{children:[\"Familiarity is \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"per-item\"}),\": switching "
+ },
+ {
+  "text": "Feature Unlocks",
+  "count": 1,
+  "ctx": "-1.5\",style:{color:\"var(--text-secondary)\"},children:\"Feature Unlocks\"}),e.jsx(\"p\",{className:\"text-[10px] mb-1.5\",style:{color:\"var(--text-muted)\"},children:\"E"
+ },
+ {
+  "text": "Fishing Fanatic",
+  "count": 1,
+  "ctx": "ISHING,targetValue:99}],rewards:[{type:\"title\",value:\"Fishing Fanatic\"}],order:18},{id:\"combat_champion\",name:\"Combat Champion\",description:\"Reach level 99 in C"
+ },
+ {
+  "text": "Flat Mastery XP",
+  "count": 1,
+  "ctx": "\"text-xs\",style:{color:\"var(--text-muted)\"},children:\"Flat Mastery XP\"}),e.jsxs(\"div\",{className:\"text-lg font-bold\",style:{color:\"rgba(77,217,208,0.9)\"},childr"
+ },
+ {
+  "text": "Forest, Coastal",
+  "count": 1,
+  "ctx": "pr-2\",style:{color:\"var(--text-secondary)\"},children:\"Forest, Coastal\"}),e.jsx(\"td\",{className:\"py-1\",style:{color:\"var(--text-muted)\"},children:\"Allied: Black "
+ },
+ {
+  "text": "g on completion",
+  "count": 1,
+  "ctx": "51,191,36,0.85)\"},children:[\"+\",I,\"g per kill · +\",T,\"g on completion\"]}),e.jsxs(\"span\",{style:{color:\"rgba(248,113,113,0.7)\"},children:[\"-\",X.repCostPerKill,\" "
+ },
+ {
+  "text": "Gems Await You!",
+  "count": 1,
+  "ctx": "\"reachedLevel15\",order:10},{id:\"gem_discovery\",title:\"Gems Await You!\",description:\"Gems are not a random action drop: the Jewelry skill infuses them from raw g"
+ },
+ {
+  "text": "Getting Started",
+  "count": 1,
+  "ctx": "d mb-2\",style:{color:\"var(--text-primary)\"},children:\"Getting Started\"}),e.jsxs(\"p\",{children:[e.jsx(\"span\",{className:\"font-semibold\",style:{color:\"rgba(96,165"
+ },
+ {
+  "text": "Gold per action",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"Gold per action\"}),\" and\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Shop discoun"
+ },
+ {
+  "text": "Golden Ticket: ",
+  "count": 1,
+  "ctx": "null&&A.rewards.gold&&(s.addGold(A.rewards.gold,\"earn\",`Golden Ticket: ${A.name}`),b+=A.rewards.gold)}),oe({type:\"shop_purchase_success\",title:\"🎫 Golden Ticket "
+ },
+ {
+  "text": "Grand Net House",
+  "count": 1,
+  "ctx": "r Fisher's Dock\"],effName:[\"Net House\",\"Trawler Shed\",\"Grand Net House\"],prodIdBase:\"fishing_fishers_dock\",effIdBase:\"fishing_net_house\",prodIcon:\"🎣\",effIcon:\""
+ },
+ {
+  "text": "Grand Rest Area",
+  "count": 1,
+  "ctx": "ng Course\"],effName:[\"Rest Area\",\"Advanced Rest Area\",\"Grand Rest Area\"],prodIdBase:\"agility_training_course\",effIdBase:\"agility_rest_area\",prodIcon:\"🏃\",effIcon"
+ },
+ {
+  "text": "Guaranteed drop",
+  "count": 1,
+  "ctx": "nteed\",\"new\",\"rare\",\"valuable\",\"pet\"],VN={guaranteed:\"Guaranteed drop\",new:\"New item\",rare:\"Rare drop\",valuable:\"Valuable drop\",pet:\"New pet\"},WN=\"Familiar face"
+ },
+ {
+  "text": "Guilds · Member",
+  "count": 1,
+  "ctx": ")},a))})]}),e.jsxs(\"div\",{children:[e.jsx(Y,{label:d?\"Guilds · Member\":\"Guilds\",active:!!d}),e.jsx(\"div\",{className:\"grid grid-cols-1 sm:grid-cols-2 lg:grid-col"
+ },
+ {
+  "text": "Hostile Faction",
+  "count": 1,
+  "ctx": "t _=p*100;s.push(J(\"conflict\",-p,`-${_.toFixed(2)}%`,\"Hostile Faction\"))}}const a=e.factionPresenceSpeedPenalty??0;if(a>0&&e.skill!==l.COMBAT){const p=a*100;s.p"
+ },
+ {
+  "text": "How this works:",
+  "count": 1,
+  "ctx": "sx(\"p\",{style:{color:\"var(--text-primary)\"},children:\"How this works:\"}),o.jsx(\"p\",{style:{color:\"var(--text-secondary)\"},children:\"Attacking a faction also cos"
+ },
+ {
+  "text": "Icon Polish III",
+  "count": 1,
+  "ctx": "cons.\"]}]},{version:\"0.95.3\",date:\"2026-03-31\",title:\"Icon Polish III\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Sidebar navigation icons (Areas, "
+ },
+ {
+  "text": "incoming damage",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"incoming damage\"}),\" (how much you take per hit). Both are detailed below.\"]}),e.jsxs(\"div\",{className:\"mb"
+ },
+ {
+  "text": "Instant Mastery",
+  "count": 1,
+  "ctx": "return null;const z=o===\"xp_potion_500k\"?\"XP Potion\":\"Instant Mastery\",y={isOpen:c,onClose:K,dismissable:M},v=e.jsx(\"p\",{className:\"text-sm mb-2 px-2\",style:{co"
+ },
+ {
+  "text": "Inventory Slots",
+  "count": 1,
+  "ctx": "ing-wide\",style:{color:\"var(--text-muted)\"},children:\"Inventory Slots\"}),e.jsxs(\"p\",{className:\"text-sm font-medium\",style:{color:\"var(--text-secondary)\"},child"
+ },
+ {
+  "text": "Jeweler Supreme",
+  "count": 1,
+  "ctx": "custom\",targetValue:1}],rewards:[{type:\"title\",value:\"Jeweler Supreme\"},{type:\"bonus\",value:5}],order:18},{id:\"gem_merchant\",name:\"Gem Merchant\",description:\"Se"
+ },
+ {
+  "text": "Jeweler's Bench",
+  "count": 1,
+  "ctx": "m Cutter's Shop\",\"Grand Gem Cutter's Shop\"],effName:[\"Jeweler's Bench\",\"Advanced Jeweler's Bench\",\"Grand Jeweler's Bench\"],prodIdBase:\"jewelry_gem_cutters_shop\""
+ },
+ {
+  "text": "less than 1 min",
+  "count": 1,
+  "ctx": "h.max(0,r-Date.now()),s=Math.ceil(t/6e4);return s<=1?\"less than 1 min\":`${s} min`}function J({label:r}){return e.jsxs(\"div\",{className:\"divider my-4\",style:{\"--"
+ },
+ {
+  "text": "Linha de Frente",
+  "count": 1,
+  "ctx": "\"enchanting\",level:99}},{id:\"composiia_164519\",title:\"Linha de Frente\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Linha de Frente.ogg\",unlockConditio"
+ },
+ {
+  "text": "Loadout Deleted",
+  "count": 1,
+  "ctx": "ts:(i.loadouts??[]).filter(c=>c.id!==s)})),os(\"info\",\"Loadout Deleted\",`'${a.name}' deleted.`))}}}const FM=new Set(Object.values(l)),Qf=10*1024*1024;function DM"
+ },
+ {
+  "text": "Loadout Renamed",
+  "count": 1,
+  "ctx": "rn u[i]={...u[i],name:c},{loadouts:u}}),os(\"success\",\"Loadout Renamed\",`Renamed to '${c}'.`)},updateLoadoutIcon:(s,n)=>{const i=(t().loadouts??[]).findIndex(c=>"
+ },
+ {
+  "text": "Master Fletcher",
+  "count": 1,
+  "ctx": "TCHING,targetValue:99}],rewards:[{type:\"title\",value:\"Master Fletcher\"}],order:22},{id:\"master_artisan\",name:\"Master Artisan\",description:\"Reach level 99 in Cra"
+ },
+ {
+  "text": "Master Gemsmith",
+  "count": 1,
+  "ctx": "\"gems_75\",category:Rt.GEMS,thresholdPercent:75,title:\"Master Gemsmith\",description:\"Discovered 75% of all gem types\",icon:\"✨\",titleTier:\"rare\"},{id:\"gems_100\",c"
+ },
+ {
+  "text": "Master Merchant",
+  "count": 1,
+  "ctx": ",reputation:{entityId:\"merchants\",amount:1500},title:\"Master Merchant\"},chainId:\"merchants_gambit\",chainOrder:3},{id:\"vanguard_rising_1\",name:\"Vanguard Requisit"
+ },
+ {
+  "text": "Mastery Boost (",
+  "count": 1,
+  "ctx": "(P(\"shop_boost\",T.value/100,`+${T.value.toFixed(1)}%`,`Mastery Boost (${pe(T)})`));return{entries:N,flatTotal:s.masteryXpFlat}},[s,a,m,R]),J=s.offlineEfficiency"
+ },
+ {
+  "text": "Mastery Level: ",
+  "count": 1,
+  "ctx": "-xs\",style:{color:\"rgba(147,197,253,0.9)\"},children:[\"Mastery Level: \",s]})})]})}const Sk=O.createContext(\"wide\");function D7(e){if(e.isAreaLocked){const t=e.ar"
+ },
+ {
+  "text": "Max mastery on ",
+  "count": 1,
+  "ctx": "eString()} total XP`;case\"action_mastery_count\":return`Max mastery on ${a} actions`;case\"enemy_kill_count\":if(i){const r=m(i);return`Kill ${(r==null?void 0:r.na"
+ },
+ {
+  "text": "Milestone Bonus",
+  "count": 1,
+  "ctx": "eft py-1\",style:{color:\"var(--text-muted)\"},children:\"Milestone Bonus\"})]})}),e.jsx(\"tbody\",{children:t.milestones.map((a,n)=>e.jsxs(\"tr\",{className:\"border-b b"
+ },
+ {
+  "text": "Mine 1,000 ores",
+  "count": 1,
+  "ctx": "10},{id:\"strip_miner\",name:\"Strip Miner\",description:\"Mine 1,000 ores\",category:he.RESOURCES,tier:me.BRONZE,icon:\"⛏️\",conditions:[{type:\"statistic\",statisticKey"
+ },
+ {
+  "text": "Mode Comparison",
+  "count": 1,
+  "ctx": "-1.5\",style:{color:\"var(--text-secondary)\"},children:\"Mode Comparison\"}),e.jsx(\"div\",{className:\"overflow-x-auto\",children:e.jsxs(\"table\",{className:\"w-full tex"
+ },
+ {
+  "text": "Mounts & Travel",
+  "count": 1,
+  "ctx": "nk_inventory\"),children:e.jsx(Kt,{})}),e.jsx(i,{label:\"Mounts & Travel\",icon:\"🐴\",open:t.has(\"mounts_travel\"),onToggle:()=>n(\"mounts_travel\"),children:e.jsx(Fr,{"
+ },
+ {
+  "text": "Needs resources",
+  "count": 1,
+  "ctx": "sufficient_resources:{icon:\"📦\",iconKey:\"ui:fetch\",text:\"Needs resources\"},no_food:{icon:\"🍖\",iconKey:\"ui:food\",text:\"No food\"},knocked_out:{icon:\"💫\",iconKey:\"ui:"
+ },
+ {
+  "text": "Neutral ground.",
+  "count": 1,
+  "ctx": "] mt-0.5\",style:{color:\"var(--text-muted)\"},children:\"Neutral ground.\"}),!i&&e.unlockLine&&o.jsx(\"div\",{className:\"text-[11px] mt-0.5\",style:{color:\"var(--text-"
+ },
+ {
+  "text": "Next at Combat ",
+  "count": 1,
+  "ctx": ":11,color:\"var(--text-muted)\",marginTop:10},children:\"Next at Combat \"+k+\": \"+c.join(\", \")})]})}const Ot={armor:\"Armor\",evasion:\"Evasion\",accuracy:\"Accuracy\",at"
+ },
+ {
+  "text": "Next rotation: ",
+  "count": 1,
+  "ctx": "hrink-0\",style:{color:\"var(--text-muted)\"},children:[\"Next rotation: \",Me(c)]})]})}function We({factionId:o,playerTier:u,gameMode:i,inventoryState:k,bankInvento"
+ },
+ {
+  "text": "No active buffs",
+  "count": 1,
+  "ctx": "-sm py-4\",style:{color:\"var(--text-muted)\"},children:\"No active buffs\"}):e.jsx(\"div\",{children:e.jsxs(\"div\",{className:\"space-y-3\",children:[t.global.length>0&&"
+ },
+ {
+  "text": "No Stamina Cost",
+  "count": 1,
+  "ctx": "ts:v}}const vk={no_stamina_cost:{source:\"gems\",label:\"No Stamina Cost\"},race_adaptation:{source:\"race\",label:\"Adaptation\"}},Pa={void_amplify:{fields:[\"activeVoi"
+ },
+ {
+  "text": "No Star Scrolls",
+  "count": 1,
+  "ctx": "_scroll\")<1){Ye({type:\"star_scroll_error\",errorTitle:\"No Star Scrolls\",errorMessage:\"You don't have a Star Scroll.\"});return}const u=s.getSkillLevel(l.ENCHANTIN"
+ },
+ {
+  "text": "Open Skill Tree",
+  "count": 1,
+  "ctx": "n:()=>{te(G),de(\"skillTree\")},enabled:ve,description:\"Open Skill Tree\"},{keys:[\"w\"],action:()=>i(\"wiki\"),description:\"Open Wiki\"},{keys:[\"q\"],action:()=>{Ra(C.g"
+ },
+ {
+  "text": "Open What's New",
+  "count": 1,
+  "ctx": "=>i(\"settings\",{initialTab:\"whats-new\"}),description:\"Open What's New\"},{keys:[\"?\"],action:()=>i(\"settings\",{initialTab:\"how-to-play\"}),description:\"Open How to"
+ },
+ {
+  "text": "outgoing damage",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"outgoing damage\"}),\" (how fast you kill mobs) and\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)"
+ },
+ {
+  "text": "Ownership Floor",
+  "count": 1,
+  "ctx": "-1.5\",style:{color:\"var(--text-secondary)\"},children:\"Ownership Floor\"}),e.jsxs(\"p\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[\"Owning"
+ },
+ {
+  "text": "Passive trickle",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"Passive trickle\"}),\": +1 Aether per 60 seconds while you're in the Arcane Sanctum (scales with the\",\" \",e."
+ },
+ {
+  "text": "Pause assistant",
+  "count": 1,
+  "ctx": "-text-secondary)\"},\"aria-label\":n?\"Resume assistant\":\"Pause assistant\",children:e.jsx(\"span\",{\"aria-hidden\":\"true\",className:\"text-sm leading-none\",children:n?\""
+ },
+ {
+  "text": "Pick a building",
+  "count": 1,
+  "ctx": "pe),title:n!==null?`Pick a building for slot ${n+1}`:\"Pick a building\",emptyMessage:\"No buildings match these filters.\",mode:\"modal\",modalMaxWidth:\"max-w-4xl\",h"
+ },
+ {
+  "text": "Plano Celestial",
+  "count": 1,
+  "ctx": "ll:\"cooking\",level:75}},{id:\"composiia_181859\",title:\"Plano Celestial\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Plano Celestial.ogg\"},{id:\"composii"
+ },
+ {
+  "text": "presence points",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"presence points\"}),\" in areas where they operate. Presence is shown as a percentage derived from points, w"
+ },
+ {
+  "text": "Prestige (flat)",
+  "count": 1,
+  "ctx": ".prestigeMasteryXpFlat,`+${e.prestigeMasteryXpFlat}`,\"Prestige (flat)\")),e.skillTreeMasteryXpBonus>0){const i=e.skillTreeMasteryXpBonus*100;s.push(J(\"skill_tree"
+ },
+ {
+  "text": "Prestige Awaits",
+  "count": 1,
+  "ctx": "ink:\"systems\",order:17},{id:\"prestige_preview\",title:\"Prestige Awaits\",description:\"You're nearing level 99. At 99, open Prestige in the sidebar to prestige tha"
+ },
+ {
+  "text": "Prestige bonus:",
+  "count": 1,
+  "ctx": "-[10px]\",style:{color:\"var(--text-muted)\"},children:[\"Prestige bonus:\",\" \",e.jsx(\"span\",{className:\"font-mono\",style:{color:\"rgba(167,139,250,0.9)\"},children:\"m"
+ },
+ {
+  "text": "Prestige locked",
+  "count": 1,
+  "ctx": "{type:\"toast\",severity:\"info\",priority:\"low\",title:g?\"Prestige locked\":\"Level locked\",message:g?`${wk(zs(e.skill),u)} (you are ${r}).`:`${e.name} requires level"
+ },
+ {
+  "text": "Prestige Points",
+  "count": 1,
+  "ctx": "\"text-sm\",style:{color:\"var(--text-muted)\"},children:\"Prestige Points\"}),e.jsxs(\"div\",{className:\"text-2xl font-bold\",style:{color:\"rgba(77,217,208,0.95)\"},chil"
+ },
+ {
+  "text": "PRESTIGE REALM!",
+  "count": 1,
+  "ctx": "adow-[0_0_60px_rgba(34,211,238,0.6)]\"}:t===100?{title:\"PRESTIGE REALM!\",subtitle:`Level 100 ${i}: earning 10 PP per level now!`,emoji:\"🔱\",color:\"rgba(167,139,25"
+ },
+ {
+  "text": "Price Modifiers",
+  "count": 1,
+  "ctx": "-1.5\",style:{color:\"var(--text-secondary)\"},children:\"Price Modifiers\"}),e.jsxs(\"ul\",{className:\"text-[10px] space-y-0.5\",style:{color:\"var(--text-muted)\"},chil"
+ },
+ {
+  "text": "Processing rent",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"rgba(252,211,77,0.85)\"},children:\"Processing rent\"}),\" in non-friendly areas: 5g (lv ≤30), 20g (31–60), 100g (61–99), 500g (100+) per cast, "
+ },
+ {
+  "text": "QoL & Bug Fixes",
+  "count": 1,
+  "ctx": "lots.\"]}]},{version:\"0.25.0\",date:\"2026-02-28\",title:\"QoL & Bug Fixes\",sections:[{type:\"highlights\",title:\"Highlights\",items:[\"Equipment comparison tooltip now "
+ },
+ {
+  "text": "Quest Abandoned",
+  "count": 1,
+  "ctx": "andoned\"?null:{type:\"toast\",severity:\"warning\",title:\"Quest Abandoned\",message:`Quest ${e.questId} abandoned`,duration:3e3}},quest_claimed:{toNotification:e=>e."
+ },
+ {
+  "text": "Quest Complete!",
+  "count": 1,
+  "ctx": "mpleted\"?null:{type:\"toast\",severity:\"success\",title:\"Quest Complete!\",message:`${e.questName} · ${e.rewards}`,duration:5e3}},quest_abandoned:{toNotification:e="
+ },
+ {
+  "text": "Rankable Nodes:",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"rgba(147,197,253,0.9)\"},children:\"Rankable Nodes:\"}),\" Some nodes can be upgraded multiple times. Each rank multiplies the base bonus value."
+ },
+ {
+  "text": "Requires Level ",
+  "count": 1,
+  "ctx": "killName,e.levelRequired)} (you are ${e.skillLevel})`:`Requires Level ${e.levelRequired} (you are ${e.skillLevel})`;return{kind:\"level\",label:t?G7(e.requiredLev"
+ },
+ {
+  "text": "Resistant Style",
+  "count": 1,
+  "ctx": "ixed(2)}%`:`-${p.toFixed(2)}%`,y=f?\"Effective Style\":\"Resistant Style\",v=1-1/e.combatStyleMultiplier;s.push(J(\"combat\",v,_,y))}if(e.assistantSpeedBonus>0){const"
+ },
+ {
+  "text": "Resource Master",
+  "count": 1,
+  "ctx": "100\",category:Rt.RESOURCES,thresholdPercent:100,title:\"Resource Master\",description:\"Discovered all resources\",icon:\"💎\",titleTier:\"epic\"},{id:\"actions_25\",categ"
+ },
+ {
+  "text": "Rings (Jewelry)",
+  "count": 1,
+  "ctx": "nd:\"Main Hand\",offHand:\"Off Hand\",ring:\"Rings\",ring2:\"Rings (Jewelry)\",necklace:\"Necklaces\",legs:\"Legs\",gloves:\"Gloves\",boots:\"Boots\"};return e.jsx(\"div\",{class"
+ },
+ {
+  "text": "Sanctum trickle",
+  "count": 1,
+  "ctx": "der\",style:{color:\"rgba(196,181,253,0.85)\"},children:\"Sanctum trickle\"}),o.jsxs(\"span\",{className:\"text-xs font-mono tabular-nums\",style:{color:\"rgba(196,181,25"
+ },
+ {
+  "text": "Save Management",
+  "count": 1,
+  "ctx": "d mb-4\",style:{color:\"var(--text-primary)\"},children:\"Save Management\"}),e.jsxs(\"div\",{className:\"space-y-3\",children:[e.jsx(\"button\",{onClick:()=>{var q;const "
+ },
+ {
+  "text": "Search items...",
+  "count": 1,
+  "ctx": "-1\",children:e.jsx(W,{value:o,onChange:x,placeholder:\"Search items...\"})}),e.jsxs(\"label\",{className:\"flex items-center gap-2 cursor-pointer whitespace-nowrap\","
+ },
+ {
+  "text": "Session started",
+  "count": 1,
+  "ctx": "ed\":return\"Task completed\";case\"session_start\":return\"Session started\";case\"action_summary\":{const t=F(r);if(!t)return r;const l=f(Math.round(t.xp)),a=Object.en"
+ },
+ {
+  "text": "siege advancing",
+  "count": 1,
+  "ctx": "28,28,0.5)\",bg:\"rgba(127,29,29,0.22)\"}},mB={accruing:\"siege advancing\",draining:\"siege collapsing\",stalled:\"siege stalled\"};function pB({area:e,onOpen:t,onClose"
+ },
+ {
+  "text": "Siege Collapsed",
+  "count": 1,
+  "ctx": "er_collapsed\"?{type:\"toast\",severity:\"success\",title:\"Siege Collapsed\",message:`The siege on ${t} has collapsed: ${e.factionName||\"the rival faction\"}'s push br"
+ },
+ {
+  "text": "Skill not found",
+  "count": 1,
+  "ctx": "t(),a=r.skills[n];if(!a)return{canPrestige:!1,reason:\"Skill not found\"};const i=ze(a.xp);return((d=r.prestige.prestigedSkills)==null?void 0:d[n])??!1?{canPresti"
+ },
+ {
+  "text": "Skilled Veteran",
+  "count": 1,
+  "ctx": "ills_75\",category:Rt.SKILLS,thresholdPercent:75,title:\"Skilled Veteran\",description:\"Achieved 75% of all skill milestones\",icon:\"🌟\",titleTier:\"rare\"},{id:\"skill"
+ },
+ {
+  "text": "Socket (locked)",
+  "count": 1,
+  "ctx": ")\",onClick:()=>{at&&A(at),le()}}):o.jsx(is,{label:Fe?\"Socket (locked)\":\"Socket to Gem Slot\",color:\"rgba(77,217,208,0.85)\",hoverBg:\"rgba(77,217,208,0.06)\",disabl"
+ },
+ {
+  "text": "Special Attack:",
+  "count": 1,
+  "ctx": "d mb-1\",style:{color:\"rgba(251,146,60,0.9)\"},children:\"Special Attack:\"}),e.jsxs(\"p\",{className:\"text-xs\",style:{color:\"rgba(253,186,116,0.9)\"},children:[\"💥 \",s"
+ },
+ {
+  "text": "Special Effects",
+  "count": 1,
+  "ctx": "mibold\",style:{color:\"var(--text-primary)\"},children:\"Special Effects\"}),s.specialEffects.map((W,X)=>o.jsxs(\"div\",{className:\"flex items-center gap-1.5\",childre"
+ },
+ {
+  "text": "Specialty Skill",
+  "count": 1,
+  "ctx": "a.specialtySkill)??[]).filter(v=>v!==a.id),b=[{label:\"Specialty Skill\",value:_[a.specialtySkill]??a.specialtySkill},{label:\"Specialty Proc\",value:a.specialtyPro"
+ },
+ {
+  "text": "Strike Enchants",
+  "count": 1,
+  "ctx": "-1.5\",style:{color:\"var(--text-secondary)\"},children:\"Strike Enchants\"}),e.jsxs(\"ul\",{className:\"text-[10px] space-y-1\",style:{color:\"var(--text-muted)\"},childr"
+ },
+ {
+  "text": "Structure Tiers",
+  "count": 1,
+  "ctx": "-1.5\",style:{color:\"var(--text-secondary)\"},children:\"Structure Tiers\"}),e.jsx(\"div\",{className:\"overflow-x-auto\",children:e.jsxs(\"table\",{className:\"w-full tex"
+ },
+ {
+  "text": "Sunny Afternoon",
+  "count": 1,
+  "ctx": " Bernardes/Sacred Garden.ogg\"},{id:\"gb_108444\",title:\"Sunny Afternoon\",artist:\"Guilherme Bernardes\",file:\"./bg-sounds/artist/Guilherme Bernardes/Sunny Afternoon"
+ },
+ {
+  "text": "Supplies needed",
+  "count": 1,
+  "ctx": "ing-wide\",style:{color:\"var(--text-muted)\"},children:\"Supplies needed\"}),o.jsx(\"div\",{className:\"space-y-2\",children:A.map(F=>{var te,_e;const re=((te=F.res)==n"
+ },
+ {
+  "text": "Synergy Effects",
+  "count": 1,
+  "ctx": "ide mb-1\",style:{color:\"var(--text-muted)\"},children:\"Synergy Effects\"}),e.jsx(\"div\",{className:\"space-y-1.5\",children:s.synergyEffects.map((r,l)=>e.jsxs(\"div\","
+ },
+ {
+  "text": "Task Conditions",
+  "count": 1,
+  "ctx": "-1.5\",style:{color:\"var(--text-secondary)\"},children:\"Task Conditions\"}),e.jsxs(\"ul\",{className:\"text-[10px] space-y-0.5\",style:{color:\"var(--text-muted)\"},chil"
+ },
+ {
+  "text": "Tasks Unlocked!",
+  "count": 1,
+  "ctx": "beforePathOnly:!0,order:7.5},{id:\"tasks_intro\",title:\"Tasks Unlocked!\",description:\"Complete daily and weekly tasks to earn gold rewards (press T). Tasks refres"
+ },
+ {
+  "text": "The Grandmaster",
+  "count": 1,
+  "ctx": "kills\",targetValue:99}],rewards:[{type:\"title\",value:\"The Grandmaster\"},{type:\"bonus\",value:5}],order:99},{id:\"first_void_echo\",name:\"Touched by the Void\",descr"
+ },
+ {
+  "text": "the quest giver",
+  "count": 1,
+  "ctx": "e:\"goods\",skill:\"skill\",enemy_name:\"monsters\",issuer:\"the quest giver\"};function fe(e){const i=e.objectiveSlots.map(t=>t.type).join(\" \");return{id:e.id,name:e.n"
+ },
+ {
+  "text": "Time equipped: ",
+  "count": 1,
+  "ctx": "text-xs\",style:{color:\"var(--text-muted)\"},children:[\"Time equipped: \",Je(I)]}),g<10&&e.jsxs(\"p\",{className:\"text-xs\",style:{color:\"var(--text-muted)\"},children"
+ },
+ {
+  "text": "Total Completed",
+  "count": 1,
+  "ctx": "}),e.jsx(\"div\",{className:\"text-xs\",style:r,children:\"Total Completed\"})]}),e.jsxs(\"div\",{className:\"rounded-lg p-3\",style:x,children:[e.jsx(\"div\",{className:\"t"
+ },
+ {
+  "text": "Total PP Earned",
+  "count": 1,
+  "ctx": "e:f(t.points),color:\"text-cyan-400\"}),e.jsx($,{label:\"Total PP Earned\",value:f(t.totalPointsEarned),color:\"text-cyan-300\"}),e.jsx($,{label:\"Prestige Count\",valu"
+ },
+ {
+  "text": "Total Purchases",
+  "count": 1,
+  "ctx": "me:\"grid grid-cols-3 gap-2\",children:[e.jsx($,{label:\"Total Purchases\",value:f(s.totalShopPurchases),color:\"text-orange-400\"}),e.jsx($,{label:\"Active Boosts\",va"
+ },
+ {
+  "text": "Total XP earned",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"Total XP earned\"}),\": skill XP and mastery XP\"]}),e.jsxs(\"p\",{children:[\"• \",e.jsx(\"strong\",{style:{color:"
+ },
+ {
+  "text": "Total XP Gained",
+  "count": 1,
+  "ctx": "pleted\",value:f(s.actionsCompleted)}),e.jsx($,{label:\"Total XP Gained\",value:f(s.totalXpGained)}),e.jsx($,{label:\"Levels Gained\",value:f(s.levelsGained)}),e.jsx"
+ },
+ {
+  "text": "trend indicator",
+  "count": 1,
+  "ctx": "ong\",{style:{color:\"var(--text-secondary)\"},children:\"trend indicator\"}),\" (▲ rising / ▼ falling / ● stable) so you can see whether a faction is gaining or losi"
+ },
+ {
+  "text": "triple resource",
+  "count": 1,
+  "ctx": "\",{children:[\"Gem \",e.jsx(\"strong\",{style:u,children:\"triple resource\"}),\" chance\"]}),e.jsxs(\"li\",{children:[\"Mastery 99 milestone \",e.jsx(\"strong\",{style:u,chi"
+ },
+ {
+  "text": "Type RESET here",
+  "count": 1,
+  "ctx": "\",value:O,onChange:t=>ee(t.target.value),placeholder:\"Type RESET here\",className:\"w-full px-3 py-2 rounded text-sm focus:outline-none focus-visible:ring-2 focus"
+ },
+ {
+  "text": "Vanguard Rising",
+  "count": 1,
+  "ctx": "hants_gambit:\"The Merchant's Gambit\",vanguard_rising:\"Vanguard Rising\",accord_wild:\"Accord of the Wild\"}[e]??e}function _e({chainId:e,quests:a,completedIds:r,ac"
+ },
+ {
+  "text": "Vendor Insight:",
+  "count": 1,
+  "ctx": "px]\",style:{color:\"rgba(192,132,252,0.9)\"},children:[\"Vendor Insight:\",\" \",e.jsxs(\"span\",{className:\"font-mono tabular-nums\",children:[\"+\",(c.vendorInsight*100)"
+ },
+ {
+  "text": "View Reputation",
+  "count": 1,
+  "ctx": "191, 36\",\"--chip-text-rgb\":\"253, 230, 138\"},children:\"View Reputation\"})]})]})]}),i===\"difficulty\"&&e.jsxs(\"div\",{className:\"pt-2\",children:[e.jsxs(\"h3\",{classN"
+ },
+ {
+  "text": "weakness (1.5x)",
+  "count": 1,
+  "ctx": "rong\",{style:{color:\"rgba(74,222,128,0.9)\"},children:\"weakness (1.5x)\"}),\": each hit deals 50% more damage → kills are faster\"]}),e.jsxs(\"p\",{children:[\"Against"
+ },
+ {
+  "text": "Weapon Affinity",
+  "count": 1,
+  "ctx": "x(\"span\",{style:{color:\"var(--text-muted)\"},children:\"Weapon Affinity\"}),e.jsx(\"span\",{className:\"capitalize\",style:{color:\"rgba(252,211,77,0.9)\"},children:i.we"
+ },
+ {
+  "text": "Withdraw Amount",
+  "count": 1,
+  "ctx": "),O&&e.jsx(Bs,{isOpen:!0,title:O.action===\"withdraw\"?\"Withdraw Amount\":\"Sell Amount\",label:`How many ${O.item.resource.name}?`,defaultValue:O.defaultValue,max:O"
+ },
+ {
+  "text": "Worked Examples",
+  "count": 1,
+  "ctx": "mb-2\",style:{color:\"var(--text-secondary)\"},children:\"Worked Examples\"}),e.jsxs(\"div\",{className:\"bg-blue-900/20 border border-blue-700/30 rounded p-2 mb-1.5\",c"
+ },
+ {
+  "text": "You arrived at ",
+  "count": 1,
+  "ctx": "rity:\"success\",priority:\"low\",title:\"Arrived\",message:`You arrived at ${e.areaName}!`,duration:3e3}},assistant_recruited:{toNotification:e=>e.type!==\"assistant_"
+ },
+ {
+  "text": "You must be in ",
+  "count": 1,
+  "ctx": " Combat level. Level up Combat to engage.`,wrong_area:`You must be in ${e.areaName} to launch an operation against ${e.factionName}.`,no_army:`${e.factionName} "
+ },
+ {
+  "text": " · ★ unique gear",
+  "count": 1,
+  "ctx": "ave\":\"waves\"]}),a.completionReward.uniqueEquipment&&\" · ★ unique gear\"]}),c&&e.jsxs(\"div\",{style:{display:\"flex\",gap:3,marginTop:5,alignItems:\"center\"},children"
+ },
+ {
+  "text": " (Backpack full)",
+  "count": 1,
+  "ctx": ".5 text-xs font-medium\",children:[\"Withdraw 1\",n?\"\":\" (Backpack full)\"]}),e.jsxs(\"button\",{onClick:i,disabled:N<=0||!n,className:\"tinted-chip tinted-chip--ghost"
+ },
+ {
+  "text": " 18h18v1.6h-18zM",
+  "count": 1,
+  "ctx": "${r(E-35.5-(s+13)*.16)} ${s}h11`).join(\"\"),wd=`M${E+7} 18h18v1.6h-18zM${E+10} 23h13v1.6h-13zM${E+8} 29h10v1.6h-10z`,Ud=[[-1800,-470,118],[-312,-226,88],[286,470"
+ },
+ {
+  "text": " 23h13v1.6h-13zM",
+  "count": 1,
+  "ctx": " ${s}h11`).join(\"\"),wd=`M${E+7} 18h18v1.6h-18zM${E+10} 23h13v1.6h-13zM${E+8} 29h10v1.6h-10z`,Ud=[[-1800,-470,118],[-312,-226,88],[286,470,104],[470,1800,122]],e"
+ },
+ {
+  "text": " dmg a tick for ",
+  "count": 1,
+  "ctx": ":\"hits\"}`;case\"bleed\":return`Bleed: ${s.damagePerTick} dmg a tick for ${s.ticks} ticks`;case\"stun\":return`Skip ${s.skipMobAttacks} enemy attack(s)`;case\"double_"
+ },
+ {
+  "text": " Equipment Guide",
+  "count": 1,
+  "ctx": "econdary)\"},children:[e.jsx(\"span\",{children:\"🛡️\"}),\" Equipment Guide\"]}),e.jsx(\"span\",{className:\"text-xs\",style:{color:\"var(--text-muted)\"},children:t?\"▲\":\"▼\""
+ },
+ {
+  "text": " has collapsed: ",
+  "count": 1,
+  "ctx": "ss\",title:\"Siege Collapsed\",message:`The siege on ${t} has collapsed: ${e.factionName||\"the rival faction\"}'s push broke on its own.`,duration:5e3}:{type:\"toast"
+ },
+ {
+  "text": " Hostile faction",
+  "count": 1,
+  "ctx": "o.jsx(ue,{icon:\"🛑\",iconKey:\"ui:warning\",size:\"sm\"}),\" Hostile faction\"]}),o.jsxs(\"span\",{children:[\"+\",Math.round((k.hostileMultiplier-1)*100),\"%\"]})]})]})]}),Z"
+ },
+ {
+  "text": " in inventory + ",
+  "count": 1,
+  "ctx": "F.bankCount} in bank`:F.source===\"both\"?`${F.invCount} in inventory + ${F.bankCount} in bank`:`Only ${F.invCount+F.bankCount} available, need ${F.amount}`,class"
+ },
+ {
+  "text": " more seen since",
+  "count": 1,
+  "ctx": "51,191,36,0.8)\"},children:[\" \",\"· \",f(n.duplicates),\" more seen since\"]})]})]},n.id))})]})}function Vr(){const s=p(a=>a.lootLog),r=p(a=>a.pets),n=p(a=>a.dungeon"
+ },
+ {
+  "text": " passive applied",
+  "count": 1,
+  "ctx": "ue,{icon:\"🏃\",iconKey:\"agility\",size:\"sm\"}),\" Lv.\",p,\" passive applied\"]})]})]}),A.length===0&&I&&o.jsxs(\"div\",{className:\"rounded-lg p-3\",\"data-testid\":\"travel-"
+ },
+ {
+  "text": " Prestige Combat",
+  "count": 1,
+  "ctx": " \",e.jsx(z,{icon:\"🔒\",iconKey:\"ui:locked\",size:\"sm\"}),\" Prestige Combat\"]}),v&&!A&&` · 🔒 lv ${K}`]}),R&&!E&&d&&e.jsxs(\"div\",{title:B,style:y,children:[e.jsx(z,{i"
+ },
+ {
+  "text": " requires level ",
+  "count": 1,
+  "ctx": "ge:g?`${wk(zs(e.skill),u)} (you are ${r}).`:`${e.name} requires level ${u} (you are ${r}).`,duration:3500});return}d({type:\"toast\",severity:\"info\",priority:\"low"
+ },
+ {
+  "text": " sky-sheet--over",
+  "count": 1,
+  "ctx": "l\":\"Summary\",tabIndex:-1,className:`sky-sheet${g?\"\":\" sky-sheet--over\"}`,children:[e.jsx(pc,{skill:s,bare:!0}),n&&e.jsx(\"p\",{className:\"sky-sheet__notice\",child"
+ },
+ {
+  "text": " Task Complete! ",
+  "count": 1,
+  "ctx": "{type:\"toast\",severity:\"success\",title:`${e.emoji} ${t} Task Complete! ${e.emoji}`,message:`${e.taskName}\n💰 +${e.goldReward} gold${e.boostLabel}`,duration:e.dur"
+ },
+ {
+  "text": " uses Health and",
+  "count": 1,
+  "ctx": "{color:\"var(--text-secondary)\"},children:\"Combat\"}),\" uses Health and\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"Agility\"}),\" uses Sta"
+ },
+ {
+  "text": ", and your saved",
+  "count": 1,
+  "ctx": "lor:\"var(--text-secondary)\"},children:\"ore veins\"}),\", and your saved\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"loadouts\"}),\". Use th"
+ },
+ {
+  "text": ": Combat XP only",
+  "count": 1,
+  "ctx": "color:\"var(--text-secondary)\"},children:\"Enemies\"}),\": Combat XP only\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": "\"] is negative (",
+  "count": 1,
+  "ctx": "mber`):Number.isFinite(c)?c<0&&t.push(`inventory[\"${i}\"] is negative (${c})`):t.push(`inventory[\"${i}\"] is not finite (${c})`)}if(n.currency&&typeof n.currency="
+ }
+]

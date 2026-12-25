@@ -1,0 +1,13 @@
+{
+  "Camel": "骆驼",
+  "Horse": "马",
+  "Calm": "平静",
+  "Insano": "疯狂",
+  "(11 stat + Belt)": "（11 项属性 + 腰带）",
+  "Complete {amount} {skill} actions for {issuer}.": "为 {issuer} 完成 {amount} 次 {skill} 行动。",
+  "Deliver {amount} {resource} to {issuer}.": "向 {issuer} 交付 {amount} 份 {resource}。",
+  "Fulfill a large order of materials and crafted goods for {issuer}.": "为 {issuer} 完成一大批材料与制成品订单。",
+  "Hunt down {amount} {enemy_name} for {issuer}.": "为 {issuer} 猎杀 {amount} 只 {enemy_name}。",
+  "Reach a higher level of {skill} proficiency for {issuer}.": "为 {issuer} 将 {skill} 熟练度提升至更高等级。",
+  "Travel to a remote location and complete tasks for {issuer}.": "前往偏远地点为 {issuer} 完成任务。"
+}

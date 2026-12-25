@@ -1,0 +1,1 @@
+(() => { const b=[...document.querySelectorAll("button")].find(x=>x.textContent.trim()==="简体中文"); if(b){b.click();return "switch-zh";} return localStorage.setItem("caelumora_lang","zh")||"set-zh"; })()

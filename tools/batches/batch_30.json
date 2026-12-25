@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "Drop on an empty slot to move; drop on an occupied slot to swap positions.",
+  "count": 1,
+  "ctx": "on an empty slot to move; drop on an occupied slot to swap positions.\"]}]},{version:\"2.17.44\",date:\"2026-05-16\",title:\"v2.17.44 — Altar Action Visible\",sections"
+ },
+ {
+  "text": "Dungeon completion toast now lists all rewards (guaranteed + random loot).",
+  "count": 1,
+  "ctx": "on completion toast now lists all rewards (guaranteed + random loot).\",\"Combat statistics panel visible on both Mobs and Dungeons tabs.\",\"Attack bars visible du"
+ },
+ {
+  "text": "Dungeon grid: 2-column layout, no collapsible — cards visible immediately.",
+  "count": 1,
+  "ctx": "on grid: 2-column layout, no collapsible — cards visible immediately.\",\"Starting a dungeon now auto-stops any active combat action.\",\"Equipment familiarity now "
+ },
+ {
+  "text": "Dungeon mob kills award mastery XP (2× for wave mobs, 10× for boss kills).",
+  "count": 1,
+  "ctx": "on mob kills award mastery XP (2× for wave mobs, 10× for boss kills).\",\"Equipment now provides combat-specific bonuses: Crit Chance, Lifesteal, Damage Reduction"
+ },
+ {
+  "text": "Enchanting tab bar now matches the Smithing tab style (blue active state).",
+  "count": 1,
+  "ctx": "nting tab bar now matches the Smithing tab style (blue active state).\",\"Action lists in all skill grids now scroll independently — the control panels above stay"
+ },
+ {
+  "text": "Equipment and mob names in dungeon UI: properly formatted with title case.",
+  "count": 1,
+  "ctx": "ment and mob names in dungeon UI: properly formatted with title case.\",\"Action display: now shows fight during dungeon runs (was blank).\",\"Gem card overlap in m"
+ },
+ {
+  "text": "Faction Presence bars and Conflict badge in Area sidebar and detail panel.",
+  "count": 1,
+  "ctx": "on Presence bars and Conflict badge in Area sidebar and detail panel.\",\"Passive drift: presence returns toward equilibrium at 0.5%/min (offline drift included)."
+ },
+ {
+  "text": "Fishing lv100: Void Sea — catches raw void fish (used by Cooking 100/108).",
+  "count": 1,
+  "ctx": "ng lv100: Void Sea — catches raw void fish (used by Cooking 100/108).\",\"Fishing lv108: Deep Net Fishing — catches raw abyssal carp (used by Cooking 108 Grand Fe"
+ },
+ {
+  "text": "Forge a fearsome helmet by stitching dragon scales over a stormforge frame",
+  "count": 1,
+  "ctx": " a fearsome helmet by stitching dragon scales over a stormforge frame\",skill:l.CRAFTING,levelRequired:88,baseInterval:8100,baseSkillXp:380,baseMasteryXp:38,gold"
+ },
+ {
+  "text": "Imbue equipment with basic knowledge magic. Biased toward XP gain bonuses.",
+  "count": 1,
+  "ctx": " equipment with basic knowledge magic. Biased toward XP gain bonuses.\",skill:l.ENCHANTING,levelRequired:5,baseInterval:5e3,baseSkillXp:35,baseMasteryXp:9,costs:"
+ },
+ {
+  "text": "Increases evasion chance in combat, reducing how often monsters land hits.",
+  "count": 1,
+  "ctx": "ases evasion chance in combat, reducing how often monsters land hits.\",penetrationBonus:\"Increases armor penetration in combat, bypassing a portion of monster d"
+ },
+ {
+  "text": "Install precision metalwork: starsilver fittings set into starwood frames.",
+  "count": 1,
+  "ctx": "ll precision metalwork: starsilver fittings set into starwood frames.\",skill:l.CONSTRUCTION,levelRequired:75,baseInterval:15795,baseSkillXp:400,baseMasteryXp:52"
+ },
+ {
+  "text": "New content was added. Complete all achievements to reclaim Completionist.",
+  "count": 1,
+  "ctx": "ontent was added. Complete all achievements to reclaim Completionist.\",duration:8e3}},achievement_true_endgame_revoked:{toNotification:e=>e.type!==\"achievement_"
+ },
+ {
+  "text": "No blessings unlocked yet. Reach Combat level 30 to unlock the first tier.",
+  "count": 1,
+  "ctx": "essings unlocked yet. Reach Combat level 30 to unlock the first tier.\"}),a.map(i=>{const p=i.id===h,d=i.id===j,w=d;return e.jsxs(\"button\",{type:\"button\",onClick"
+ },
+ {
+  "text": "Play time statistics now accumulate correctly during active play sessions.",
+  "count": 1,
+  "ctx": "time statistics now accumulate correctly during active play sessions.\"]}]},{version:\"0.29.0\",date:\"2026-03-02\",title:\"UX Polish\",sections:[{type:\"changed\",title"
+ },
+ {
+  "text": "Prestige amplifier scales 1.25× → 1.75× from level 99 to 120 (currently lv",
+  "count": 1,
+  "ctx": "ige amplifier scales 1.25× → 1.75× from level 99 to 120 (currently lv\",s.skillLevel,\")\"]}),e.jsxs(\"button\",{type:\"button\",onClick:()=>o(d=>!d),className:\"mt-2 w"
+ },
+ {
+  "text": "RDT drop notification styling — amber/gold border with \"Rare Drop!\" label.",
+  "count": 1,
+  "ctx": "rop notification styling — amber/gold border with \"Rare Drop!\" label.']},{type:\"changed\",title:\"Changed\",items:[\"Faction presence conflict now builds armies ove"
+ },
+ {
+  "text": "Set an astral crystal into a void bar band: amplifies all resource yields.",
+  "count": 1,
+  "ctx": "n astral crystal into a void bar band: amplifies all resource yields.\",skill:l.CRAFTING,levelRequired:108,areaRequired:\"arcane\",baseInterval:13500,baseSkillXp:8"
+ },
+ {
+  "text": "Sieges progress while you are offline too, and your defenses keep working.",
+  "count": 1,
+  "ctx": "s progress while you are offline too, and your defenses keep working.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Territory warnings now describe real, reachable thr"
+ },
+ {
+  "text": "Structure bonuses appear as their own row in all Bonus Breakdown tooltips.",
+  "count": 1,
+  "ctx": "ture bonuses appear as their own row in all Bonus Breakdown tooltips.\",\"XP table extended through level 120 — level 99 is no longer the hard XP cap.\"]},{type:\"c"
+ },
+ {
+  "text": "Style advantage now affects damage (1.5× / 0.75×) instead of attack speed.",
+  "count": 1,
+  "ctx": " advantage now affects damage (1.5× / 0.75×) instead of attack speed.\",\"Hard Mode enrages enemies: +50% HP, damage, accuracy, armor, and evasion as a real trade"
+ },
+ {
+  "text": "The Chronicle now spells out which faction seized each territory, by name.",
+  "count": 1,
+  "ctx": "hronicle now spells out which faction seized each territory, by name.\"]}]},{version:\"2.24.5\",date:\"2026-06-14\",title:\"v2.24.5 — Two Decimals\",sections:[{type:\"f"
+ },
+ {
+  "text": "The dismiss timer resets on each merge so accumulated totals stay visible.",
+  "count": 1,
+  "ctx": "ismiss timer resets on each merge so accumulated totals stay visible.\",\"Max simultaneous notification cards reduced from 5 → 3 (matching the 3-action concurrent"
+ },
+ {
+  "text": "The rarest of trees: a single log carries more energy than a whole forest.",
+  "count": 1,
+  "ctx": "arest of trees: a single log carries more energy than a whole forest.\",skill:l.WOODCUTTING,levelRequired:115,areaRequired:\"arcane\",baseInterval:18900,baseSkillX"
+ },
+ {
+  "text": "Tier 3 Capstones: mutually exclusive powerful bonuses — choose your build.",
+  "count": 1,
+  "ctx": "3 Capstones: mutually exclusive powerful bonuses — choose your build.\",\"Unique Bonuses: double resource chance, preserve input chance, combat damage reduction, "
+ },
+ {
+  "text": "Very fast actions now show their real rate. What they pay has not changed.",
+  "count": 1,
+  "ctx": "fast actions now show their real rate. What they pay has not changed.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"The last tier of markets and trade posts can be rea"
+ },
+ {
+  "text": "Wanted this week sells at full price; last week's set on cooldown at 0.7×.",
+  "count": 1,
+  "ctx": "d this week sells at full price; last week's set on cooldown at 0.7×.\",\"Other accepted resources sell at 0.5× — come back later for the bonus.\",\"Sell tab now sh"
+ },
+ {
+  "text": "Wiki descriptions for the revived enchantments now match their real scope.",
+  "count": 1,
+  "ctx": "descriptions for the revived enchantments now match their real scope.\"]}]},{version:\"2.21.0\",date:\"2026-06-12\",title:\"v2.21.0 — The Frontier Breathes\",sections:"
+ },
+ {
+  "text": ": Ignores part of the mob's armor, so your hits land closer to full damage.",
+  "count": 1,
+  "ctx": "res part of the mob's armor, so your hits land closer to full damage.\"]}),e.jsxs(\"p\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[e.jsx("
+ },
+ {
+  "text": ". Each completion contributes build progress to the buildings placed there.",
+  "count": 1,
+  "ctx": " completion contributes build progress to the buildings placed there.\"]}),e.jsxs(\"li\",{children:[\"• You can place\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-"
+ },
+ {
+  "text": "• Jewelry infusion creates gems too, so your collection is not capped at 13",
+  "count": 1,
+  "ctx": "lry infusion creates gems too, so your collection is not capped at 13\"}),e.jsx(\"li\",{children:\"• Most gems have 1 fixed attribute + 2 random attributes\"}),e.jsx"
+ },
+ {
+  "text": "• Shared-table drops are yours as rolled, and a Rare Drop Table hit shows a",
+  "count": 1,
+  "ctx": "ed-table drops are yours as rolled, and a Rare Drop Table hit shows a\",\" \",e.jsx(\"strong\",{style:de,children:\"gold border\"}),\" in the reward pop-up.\"]})]})]}),e"
+ },
+ {
+  "text": "A bolt of crystallized energy that shatters on impact, dealing 2.2× damage.",
+  "count": 1,
+  "ctx": " of crystallized energy that shatters on impact, dealing 2.2× damage.\",chance:.1,effect:{type:\"bonus_damage\",multiplier:2.2}}},world_tree_longbow:{id:\"world_tre"
+ },
+ {
+  "text": "A gold circlet set with an astral crystal or fishing pearls (Jewelry skill)",
+  "count": 1,
+  "ctx": "d circlet set with an astral crystal or fishing pearls (Jewelry skill)\",icon:\"👑\",category:\"equipment\"},fishing_rod:{id:\"fishing_rod\",name:\"Quality Fishing Rod\","
+ },
+ {
+  "text": "A sealed vault from Vanguard reserves: refined aetherite bars, not raw ore.",
+  "count": 1,
+  "ctx": "led vault from Vanguard reserves: refined aetherite bars, not raw ore.\",icon:\"🔴\",factionId:\"iron_vanguard\",tier:\"exclusive\",cost:5e3,dailyStock:1,reward:{resour"
+ },
+ {
+  "text": "All three passive bonuses appear in the Bonus Breakdown tooltip under Race.",
+  "count": 1,
+  "ctx": "ree passive bonuses appear in the Bonus Breakdown tooltip under Race.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Dwarf Earthblood passive now grants +1% speed to al"
+ },
+ {
+  "text": "Armour forged from primordial stone and void bars: virtually indestructible",
+  "count": 1,
+  "ctx": "r forged from primordial stone and void bars: virtually indestructible\",icon:\"🦺\",slot:\"body\",levelRequired:115,skillRequired:l.SMITHING,combatStats:{evasion:15,"
+ },
+ {
+  "text": "Bank Equipment tab now shows bows and other ranged weapons alongside armor.",
+  "count": 1,
+  "ctx": "quipment tab now shows bows and other ranged weapons alongside armor.\"]},{type:\"fixed\",title:\"Fixed\",items:['Mastery tasks now correctly track \"actions reaching"
+ },
+ {
+  "text": "Bind a primordial soul into void bars to forge a talisman of immense power.",
+  "count": 1,
+  "ctx": " primordial soul into void bars to forge a talisman of immense power.\",skill:l.CRAFTING,levelRequired:115,areaRequired:\"arcane\",baseInterval:16200,baseSkillXp:1"
+ },
+ {
+  "text": "Construction and Jewelry added to Instant Mastery / XP Potion skill picker.",
+  "count": 1,
+  "ctx": "uction and Jewelry added to Instant Mastery / XP Potion skill picker.\",\"Resource and equipment discovery tracking on every action completion.\"]},{type:\"changed\""
+ },
+ {
+  "text": "Damage reduction now correctly applied during enemy attacks (was bypassed).",
+  "count": 1,
+  "ctx": " reduction now correctly applied during enemy attacks (was bypassed).\",\"Knockout handling: cooldown timestamps now set correctly across all combat paths.\",\"Knoc"
+ },
+ {
+  "text": "Disabled action buttons in pickers now explain when refusal is the blocker.",
+  "count": 1,
+  "ctx": "ed action buttons in pickers now explain when refusal is the blocker.\",\"Player-built facilities still process freely regardless of faction reputation.\"]}]},{ver"
+ },
+ {
+  "text": "Enchanting: Enchant Shield (lv 79) — ward a mithril shield with magic logs.",
+  "count": 1,
+  "ctx": "ting: Enchant Shield (lv 79) — ward a mithril shield with magic logs.\",\"Enchanting: Enchant Dragon Weapon (lv 90) — pinnacle enchanting combining magic longbow "
+ },
+ {
+  "text": "Equipment: Void Sword (mainHand, lv100) — −8% Combat speed, +12% Combat XP.",
+  "count": 1,
+  "ctx": "ent: Void Sword (mainHand, lv100) — −8% Combat speed, +12% Combat XP.\",\"Equipment: Void Shield (offHand, lv100) — +10% Combat XP.\",\"Equipment: Void Bow (mainHan"
+ },
+ {
+  "text": "Increases critical strike damage, added on top of the base 1.5x multiplier.",
+  "count": 1,
+  "ctx": "ses critical strike damage, added on top of the base 1.5x multiplier.\",challenge_mastery:\"Increases mastery XP, in Hardcore and Insano modes only. Worth nothing"
+ },
+ {
+  "text": "Light chest armor crafted from bandit spoils. A lucky hand and nimble step.",
+  "count": 1,
+  "ctx": " chest armor crafted from bandit spoils. A lucky hand and nimble step.\",icon:\"🎒\",slot:\"body\",skillRequired:l.CRAFTING,levelRequired:35,combatStats:{evasion:14,a"
+ },
+ {
+  "text": "Reach level 10 for the first bonus - level 50 removes the base fail chance!",
+  "count": 1,
+  "ctx": "level 10 for the first bonus - level 50 removes the base fail chance!\"})]})]}),o.jsxs(\"div\",{children:[o.jsx(\"h4\",{className:\"text-sm font-semibold mb-2\",style:"
+ },
+ {
+  "text": "Regenerative builder. Out-of-combat regen and 5× construction-point bursts.",
+  "count": 1,
+  "ctx": "erative builder. Out-of-combat regen and 5× construction-point bursts.\"},{name:\"Ogre\",icon:\"🍖\",theme:\"Double-resource chance across the board: high-variance gat"
+ },
+ {
+  "text": "Reset tutorial progress? This will restart the tutorial from the beginning.",
+  "count": 1,
+  "ctx": "tutorial progress? This will restart the tutorial from the beginning.\")&&ge()},className:\"tinted-chip tinted-chip--ghost w-full py-2.5 text-sm font-medium\",chil"
+ },
+ {
+  "text": "Shop at total level 25, Tasks 40, Collection 75, Chronicle and Records 100.",
+  "count": 1,
+  "ctx": "t total level 25, Tasks 40, Collection 75, Chronicle and Records 100.\",\"Shop boosts open at total level 75 and Shop upgrades at 100.\",\"Saves already past an old"
+ },
+ {
+  "text": "Star events badge the notification bell again. They're rare and actionable.",
+  "count": 1,
+  "ctx": "vents badge the notification bell again. They're rare and actionable.\"]}]},{version:\"2.17.30\",date:\"2026-05-12\",title:\"v2.17.30 — Wiki Tidy\",sections:[{type:\"ch"
+ },
+ {
+  "text": "Territory Advantages strip is now a collapsible Bonuses chip in the header.",
+  "count": 1,
+  "ctx": "ory Advantages strip is now a collapsible Bonuses chip in the header.\"]}]},{version:\"2.19.0\",date:\"2026-05-20\",title:\"v2.19.0 — Sovereign’s Boon Per-Area\",secti"
+ },
+ {
+  "text": "The \"Next Rewards\" XP display and actual XP awarded are now always in sync.",
+  "count": 1,
+  "ctx": "ext Rewards\" XP display and actual XP awarded are now always in sync.',\"Equipment familiarity bonus now correctly boosts both XP and Mastery XP in actual reward"
+ },
+ {
+  "text": "The bank sell tooltip and the faction shop preview show the conflict price.",
+  "count": 1,
+  "ctx": "nk sell tooltip and the faction shop preview show the conflict price.\"]},{type:\"changed\",title:\"Changed\",items:[\"Hardcore and Insano rules now apply offline, an"
+ },
+ {
+  "text": "The Welcome Back summary now reports territory changes while you were away.",
+  "count": 1,
+  "ctx": "lcome Back summary now reports territory changes while you were away.\",\"Lost an area offline? The summary names who took it and which buildings were razed or pr"
+ },
+ {
+  "text": "The World Overview button now uses a globe icon that matches the area list.",
+  "count": 1,
+  "ctx": "rld Overview button now uses a globe icon that matches the area list.\"]}]},{version:\"2.24.1\",date:\"2026-06-12\",title:\"v2.24.1 — The Winding Road\",sections:[{typ"
+ },
+ {
+  "text": "Toasts are announced to screen readers, and errors are announced as alerts.",
+  "count": 1,
+  "ctx": " are announced to screen readers, and errors are announced as alerts.\",\"Trend arrows and the gem tier badge sit beside colour, so colour is not the only cue.\"]}"
+ },
+ {
+  "text": "Your starter hatchet, pickaxe and fishing rod now appear in the Collection.",
+  "count": 1,
+  "ctx": "tarter hatchet, pickaxe and fishing rod now appear in the Collection.\",\"Item, tip and wiki text now matches what items and systems actually do.\"]}]},{version:\"2"
+ },
+ {
+  "text": ": always drops, a drop table, tertiary drops, and a shared table from level ",
+  "count": 1,
+  "ctx": "s drops, a drop table, tertiary drops, and a shared table from level \",s.minLevel,\".\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:u,children:\"Dungeons\""
+ },
+ {
+  "text": ": How fast you attack (seconds per hit). Lower is faster. It cannot go below",
+  "count": 1,
+  "ctx": "ast you attack (seconds per hit). Lower is faster. It cannot go below\",\" \",(A/1e3).toFixed(1),\"s; speed bonuses past that point have no effect.\"]}),e.jsxs(\"p\",{"
+ },
+ {
+  "text": "[contenteditable]:not([contenteditable=\"false\"]):not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "teditable]:not([contenteditable=\"false\"]):not([inert]):not([inert] *)',\"details>summary:first-of-type:not([inert]):not([inert] *)\",\"details:not([inert]):not([in"
+ },
+ {
+  "text": "• BP drains per combat action: each blessing has a per-action cost (2–20 BP)",
+  "count": 1,
+  "ctx": "ains per combat action: each blessing has a per-action cost (2–20 BP)\"}),e.jsx(\"li\",{children:\"• When BP runs out, active blessings deactivate automatically\"}),"
+ },
+ {
+  "text": "A bow carved from void ash, capable of launching arrows at incredible speed.",
+  "count": 1,
+  "ctx": "carved from void ash, capable of launching arrows at incredible speed.\",icon:\"🏹\",category:\"equipment\"},void_arrows:{id:\"void_arrows\",name:\"Void Arrows\",descript"
+ },
+ {
+  "text": "A large carp from deep ocean trenches. Caught using advanced net techniques.",
+  "count": 1,
+  "ctx": "e carp from deep ocean trenches. Caught using advanced net techniques.\",icon:\"🐟\",category:\"fish\"},fishing_pearl:{id:\"fishing_pearl\",name:\"Fishing Pearl\",descrip"
+ },
+ {
+  "text": "A star falls only in an area you have opened. With only Home open, it waits.",
+  "count": 1,
+  "ctx": "falls only in an area you have opened. With only Home open, it waits.\",\"Markets lower faction shop prices in their area: 10% at tier 2 and 30% at tier 3.\",'Smal"
+ },
+ {
+  "text": "Active Buffs modal now shows your active shop boosts and permanent upgrades.",
+  "count": 1,
+  "ctx": "Buffs modal now shows your active shop boosts and permanent upgrades.\",\"Exploration Tokens and Construction Points now display in the top currency bar.\",\"Bank, "
+ },
+ {
+  "text": "Agility lv115: Endurance Trial — stamina cost 190, yields 18 agility tokens.",
+  "count": 1,
+  "ctx": " lv115: Endurance Trial — stamina cost 190, yields 18 agility tokens.\",\"Smithing lv108: Forge Void Sword — 3× void bar → Void Sword.\",\"Smithing lv108: Forge Voi"
+ },
+ {
+  "text": "All jewelry items now contribute defensive combat stats (evasion, accuracy).",
+  "count": 1,
+  "ctx": "elry items now contribute defensive combat stats (evasion, accuracy).\"]},{type:\"added\",title:\"Added\",items:[\"Combat stats for all 8 prestige equipment items (Vo"
+ },
+ {
+  "text": "Armour forged from primordial stone and void bars. Virtually indestructible.",
+  "count": 1,
+  "ctx": " forged from primordial stone and void bars. Virtually indestructible.\",icon:\"🦺\",category:\"equipment\"},void_warlord_helm:{id:\"void_warlord_helm\",name:\"Void Warl"
+ },
+ {
+  "text": "Bind bone magic into a bronze helmet, making a valuable enchanted trade good",
+  "count": 1,
+  "ctx": "ne magic into a bronze helmet, making a valuable enchanted trade good\",skill:l.ENCHANTING,levelRequired:8,baseInterval:4725,baseSkillXp:28,baseMasteryXp:7,costs"
+ },
+ {
+  "text": "Blessing armor / evasion / attack power entries show \"+15%\" instead of \"+0\".",
+  "count": 1,
+  "ctx": "g armor / evasion / attack power entries show \"+15%\" instead of \"+0\".']}]},{version:\"0.71.0\",date:\"2026-03-25\",title:\"Bug Fixes & QoL\",sections:[{type:\"highligh"
+ },
+ {
+  "text": "Channel intermediate knowledge magic. May roll 1–2 properties with XP focus.",
+  "count": 1,
+  "ctx": " intermediate knowledge magic. May roll 1–2 properties with XP focus.\",skill:l.ENCHANTING,levelRequired:35,baseInterval:6500,baseSkillXp:100,baseMasteryXp:20,co"
+ },
+ {
+  "text": "Choose your path is previewed at total level 40 and hidden while you choose.",
+  "count": 1,
+  "ctx": "your path is previewed at total level 40 and hidden while you choose.\",\"The Dungeons step appears at Combat 40.\",\"Desktop saves mirror to Steam Cloud and restor"
+ },
+ {
+  "text": "Combat stats (evasion) for all 19 jewelry items (amulets, rings, necklaces).",
+  "count": 1,
+  "ctx": "stats (evasion) for all 19 jewelry items (amulets, rings, necklaces).\",\"Accuracy bonus on combat-themed amulets (Orc Trophy, Dark Amulet, Dragon Amulet).\"]},{ty"
+ },
+ {
+  "text": "Combat stats for all 8 prestige equipment items (Void and Primordial tiers).",
+  "count": 1,
+  "ctx": "stats for all 8 prestige equipment items (Void and Primordial tiers).\",\"Special attacks for prestige weapons: Void Rend, Void Volley, Primordial Bolt.\",\"Combat "
+ },
+ {
+  "text": "Complete transparency: see exactly which bonuses are affecting your actions.",
+  "count": 1,
+  "ctx": "e transparency: see exactly which bonuses are affecting your actions.\",\"9 bonus sources tracked: mastery, equipment, equipment familiarity, prestige, achievemen"
+ },
+ {
+  "text": "Discovery Log now correctly shows skill levels 100–120 for prestiged skills.",
+  "count": 1,
+  "ctx": "ry Log now correctly shows skill levels 100–120 for prestiged skills.\",\"Bond Level-Up notification no longer spams at max bond level (5).\",\"Existing saves now r"
+ },
+ {
+  "text": "Enchanting lv100: Void Enchantment — consumes 3× void essence → Void Scroll.",
+  "count": 1,
+  "ctx": "ing lv100: Void Enchantment — consumes 3× void essence → Void Scroll.\",\"Enchanting lv108: Void Scroll — consumes 5× void essence + 10× star fragment → Void Scro"
+ },
+ {
+  "text": "Equipment: Dragon Amulet (Amulet, +25% XP, +15% Mastery XP, +10% Resources).",
+  "count": 1,
+  "ctx": "nt: Dragon Amulet (Amulet, +25% XP, +15% Mastery XP, +10% Resources).\",'Achievement: True Endgame — reach level 99 in all 10 skills, grants title \"The Grandmast"
+ },
+ {
+  "text": "Equipment: Primordial Talisman (ring, lv115) — +10% mastery XP (all skills).",
+  "count": 1,
+  "ctx": "nt: Primordial Talisman (ring, lv115) — +10% mastery XP (all skills).\",\"Equipment: Primordial Plate (body, lv115) — +15% Combat XP.\",\"Equipment: Void Warlord He"
+ },
+ {
+  "text": "Fishing lv115: Leviathan Bait — catches raw leviathan (used by Cooking 115).",
+  "count": 1,
+  "ctx": " lv115: Leviathan Bait — catches raw leviathan (used by Cooking 115).\",\"Cooking lv100: Cooked Void Fish — Health 100, Stamina 110.\",\"Cooking lv108: Grand Feast "
+ },
+ {
+  "text": "Food & stamina configuration panel in Agility and Combat is now collapsible.",
+  "count": 1,
+  "ctx": "stamina configuration panel in Agility and Combat is now collapsible.\",\"Task cards with a single condition no longer show a redundant Overall Progress bar.\",\"Eq"
+ },
+ {
+  "text": "Fuse frost, fire, and earth energies into an orb of combined elemental power",
+  "count": 1,
+  "ctx": "ost, fire, and earth energies into an orb of combined elemental power\",skill:l.ENCHANTING,levelRequired:90,baseInterval:9450,baseSkillXp:400,baseMasteryXp:42,go"
+ },
+ {
+  "text": "Map cards with the details of a territory, and how to discover the next one.",
+  "count": 1,
+  "ctx": "ds with the details of a territory, and how to discover the next one.\",\"A card on each built plot of the settlement, with Upgrade and Demolish.\",\"Arrows in the "
+ },
+ {
+  "text": "Merchants members get their shop discount, 3% at Known up to 18% at Exalted.",
+  "count": 1,
+  "ctx": "ts members get their shop discount, 3% at Known up to 18% at Exalted.\",\"Merchants members earn up to 8% more gold per action. Exiled members gain armour and lif"
+ },
+ {
+  "text": "Misattributed migration comment in a test fixture (said v100, actually v98).",
+  "count": 1,
+  "ctx": "ibuted migration comment in a test fixture (said v100, actually v98).\"]}]},{version:\"2.17.52\",date:\"2026-05-16\",title:\"v2.17.52 — Drag Cancel Fix\",sections:[{ty"
+ },
+ {
+  "text": "Modal stacking order raised so modals always sit above the tutorial overlay.",
+  "count": 1,
+  "ctx": "tacking order raised so modals always sit above the tutorial overlay.\"]}]},{version:\"0.9.1\",date:\"2026-02-08\",title:\"Gem System Polish & Fixes\",sections:[{type:"
+ },
+ {
+  "text": "Multiplies bond XP earned by assistants. Helps level assistant bonds faster.",
+  "count": 1,
+  "ctx": "ies bond XP earned by assistants. Helps level assistant bonds faster.\",assignedSkillFocus:\"Provides a bonus to all stats (speed, XP, resources) for skills with "
+ },
+ {
+  "text": "Notification badge no longer fires for action completions or frequent procs.",
+  "count": 1,
+  "ctx": "ation badge no longer fires for action completions or frequent procs.\",'Travel modal now says \"No supplies needed\" for free trips instead of hiding the cost row"
+ },
+ {
+  "text": "Player and monster attack speed progress bars that fill and trigger attacks.",
+  "count": 1,
+  "ctx": "and monster attack speed progress bars that fill and trigger attacks.\",\"Combat damage splats with animations (13 variants: hit, crit, miss, dodge, execute, life"
+ },
+ {
+  "text": "Recent Discoveries section on the All tab showing the latest 20 items found.",
+  "count": 1,
+  "ctx": "Discoveries section on the All tab showing the latest 20 items found.\",\"22 milestone titles: Collector, Hoarder, Journeyman, Monster Hunter, Explorer, and more."
+ },
+ {
+  "text": "Reduces stamina cost of agility courses. Only active during Agility actions.",
+  "count": 1,
+  "ctx": " stamina cost of agility courses. Only active during Agility actions.\",companionBondRate:\"Multiplies bond XP earned by assistants. Helps level assistant bonds f"
+ },
+ {
+  "text": "Resource Condensation shown in the Bonus Breakdown tooltip resource section.",
+  "count": 1,
+  "ctx": "e Condensation shown in the Bonus Breakdown tooltip resource section.\"]},{type:\"changed\",title:\"Changed\",items:[\"Reset Scroll now fully clears all enchantment p"
+ },
+ {
+  "text": "Save import now rejects broken numbers instead of loading a corrupted value.",
+  "count": 1,
+  "ctx": "port now rejects broken numbers instead of loading a corrupted value.\"]}]},{version:\"2.24.11\",date:\"2026-06-16\",title:\"v2.24.11 — Full Picture\",sections:[{type:"
+ },
+ {
+  "text": "Star Events are a star you can watch fall, in the settlement and on the map.",
+  "count": 1,
+  "ctx": "ents are a star you can watch fall, in the settlement and on the map.\"]},{type:\"added\",title:\"Added\",items:[\"A journey strip while you travel, with your figure "
+ },
+ {
+  "text": "The companion bond enchant pays its full Archmage bonus, online and offline.",
+  "count": 1,
+  "ctx": "panion bond enchant pays its full Archmage bonus, online and offline.\",\"The Economic Efficiency enchant also gets its full Archmage bonus, lowering bank costs i"
+ },
+ {
+  "text": "The crystallised essence of a primordial beast. Used in the finest crafting.",
+  "count": 1,
+  "ctx": "stallised essence of a primordial beast. Used in the finest crafting.\",icon:\"✨\",category:\"combat\"},grand_feast:{id:\"grand_feast\",name:\"Grand Feast\",description:"
+ },
+ {
+  "text": "The picker lists everything you own for that slot, including enchanted gear.",
+  "count": 1,
+  "ctx": "ker lists everything you own for that slot, including enchanted gear.\",\"Items you can't use yet show greyed out with their level requirement.\"]}]},{version:\"2.2"
+ },
+ {
+  "text": "The tutorial, wiki and overviews explain skill unlocks and Choose your path.",
+  "count": 1,
+  "ctx": "orial, wiki and overviews explain skill unlocks and Choose your path.\"]},{type:\"changed\",title:\"Changed\",items:[\"Smithing opens with your first copper ore, Cook"
+ },
+ {
+  "text": "The ultimate melee weapon: an aetherite edge plated in overlapping wyrmscale",
+  "count": 1,
+  "ctx": "timate melee weapon: an aetherite edge plated in overlapping wyrmscale\",icon:\"🐲\",slot:\"mainHand\",levelRequired:95,skillRequired:l.COMBAT,toolFor:l.COMBAT,combat"
+ },
+ {
+  "text": "XP table extended through level 120 — level 99 is no longer the hard XP cap.",
+  "count": 1,
+  "ctx": "e extended through level 120 — level 99 is no longer the hard XP cap.\"]},{type:\"changed\",title:\"Changed\",items:[\"Construction grid wired into routing, sidebar, "
+ },
+ {
+  "text": " stack the same resource in one slot; different resources need separate slots",
+  "count": 1,
+  "ctx": "he same resource in one slot; different resources need separate slots\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},chil"
+ },
+ {
+  "text": "A cloud save that could not be read no longer gets overwritten by a new game.",
+  "count": 1,
+  "ctx": "save that could not be read no longer gets overwritten by a new game.\",\"The stray backslash in Traveler's Resonance is gone from the tutorial.\",\"Focus rings are"
+ },
+ {
+  "text": "A devastating crossbow plated with wyrmscale, drawn through dragon-bone limbs",
+  "count": 1,
+  "ctx": "tating crossbow plated with wyrmscale, drawn through dragon-bone limbs\",icon:\"🐲\",category:\"ranged\"},birch_shortbow:{id:\"birch_shortbow\",name:\"Birch Shortbow\",de"
+ },
+ {
+  "text": "A privacy consent banner on web builds, with a withdrawal toggle in Settings.",
+  "count": 1,
+  "ctx": "y consent banner on web builds, with a withdrawal toggle in Settings.\"]},{type:\"changed\",title:\"Changed\",items:[\"Assistant upkeep is 8% of earned gold per activ"
+ },
+ {
+  "text": "A tear in reality where void entities pour through, led by the Void Overlord.",
+  "count": 1,
+  "ctx": "in reality where void entities pour through, led by the Void Overlord.\",icon:\"🌀\",levelRequired:100,areaRequired:\"arcane\",prestigeRequired:!0,waves:[{mobId:\"void"
+ },
+ {
+  "text": "About modal combines What's New (C) and How to Play (?) into a single button.",
+  "count": 1,
+  "ctx": "dal combines What's New (C) and How to Play (?) into a single button.\",\"Equipment modal gains a Familiarity tab (F) — no more separate modal.\",\"Active Buffs but"
+ },
+ {
+  "text": "An ancient amulet pulsing with draconic energy: the ultimate source of wisdom",
+  "count": 1,
+  "ctx": "ent amulet pulsing with draconic energy: the ultimate source of wisdom\",icon:\"📿\",slot:\"amulet\",levelRequired:99,skillRequired:l.COMBAT,combatStats:{evasion:10,a"
+ },
+ {
+  "text": "Attunement state: swapping skills builds a synergy buff that rewards variety.",
+  "count": 1,
+  "ctx": "ent state: swapping skills builds a synergy buff that rewards variety.\"},{name:\"Alien\",icon:\"👽\",theme:\"Gem amplification: bonuses from socketed gems scale highe"
+ },
+ {
+  "text": "Bonus breakdown tooltips show your race/class name instead of \"Race\"/\"Class\".",
+  "count": 1,
+  "ctx": "eakdown tooltips show your race/class name instead of \"Race\"/\"Class\".',\"Escape closes either picker.\"]},{type:\"changed\",title:\"Changed\",items:[\"Building Board s"
+ },
+ {
+  "text": "Conflict context header: explains what you're defending or trying to capture.",
+  "count": 1,
+  "ctx": " context header: explains what you're defending or trying to capture.\",\"Rival strategy flavor text: see whether a faction is pressing their advantage or holding"
+ },
+ {
+  "text": "Drop ratios among productive entries unchanged; XP and gold awards unchanged.",
+  "count": 1,
+  "ctx": "ios among productive entries unchanged; XP and gold awards unchanged.\"]}]},{version:\"2.17.36\",date:\"2026-05-12\",title:\"v2.17.36 — Loot + Rep Surfacing\",sections"
+ },
+ {
+  "text": "Dungeon mastery XP: wave mobs grant 2× base mastery XP, boss kills grant 10×.",
+  "count": 1,
+  "ctx": "mastery XP: wave mobs grant 2× base mastery XP, boss kills grant 10×.\",\"4 new equipment bonus types: Crit Chance, Lifesteal, Damage Reduction, Attack Speed — di"
+ },
+ {
+  "text": "Dungeon uniques drop again. Every clear after the first has a 1 in 50 chance.",
+  "count": 1,
+  "ctx": "uniques drop again. Every clear after the first has a 1 in 50 chance.\",\"Your first copy of any loot drop is never auto-sold and never lost to a full bag.\",\"Guar"
+ },
+ {
+  "text": "Each completed action grants XP. Level up to unlock new actions and features!",
+  "count": 1,
+  "ctx": "pleted action grants XP. Level up to unlock new actions and features!\",targetElement:'[data-tutorial-target=\"skill-panel\"], [data-tutorial-target=\"mastery-bar\"]"
+ },
+ {
+  "text": "Each skill tree is a constellation, and its nodes are the stars you light up.",
+  "count": 1,
+  "ctx": "ll tree is a constellation, and its nodes are the stars you light up.\",\"Star Events are a star you can watch fall, in the settlement and on the map.\"]},{type:\"a"
+ },
+ {
+  "text": "Explorer's Boots say what is true: they are needed from Exploration level 38.",
+  "count": 1,
+  "ctx": "'s Boots say what is true: they are needed from Exploration level 38.\",\"The 1-second minimum attack interval now shows on speed nodes, the speed breakdown and t"
+ },
+ {
+  "text": "Forge the ultimate blade: an aetherite edge plated with overlapping wyrmscale",
+  "count": 1,
+  "ctx": "e ultimate blade: an aetherite edge plated with overlapping wyrmscale\",skill:l.SMITHING,levelRequired:95,baseInterval:6750,baseSkillXp:550,baseMasteryXp:58,gold"
+ },
+ {
+  "text": "Gauntlet fights need a weapon. Rungs without one say so and where to get one.",
+  "count": 1,
+  "ctx": " fights need a weapon. Rungs without one say so and where to get one.\",\"Explorer's Boots say what is true: they are needed from Exploration level 38.\",\"The 1-se"
+ },
+ {
+  "text": "Home is always neutral with zero travel time. Other areas cost time to reach.",
+  "count": 1,
+  "ctx": "always neutral with zero travel time. Other areas cost time to reach.\",source:\"src/data/areas.ts:21-28\",reach:{kind:\"areaReached\",areaId:\"coastal\"}},{id:\"factio"
+ },
+ {
+  "text": "Level 99 Cooking: Cook Abyssal Fish — best food in game (80 HP / 85 Stamina).",
+  "count": 1,
+  "ctx": " Cooking: Cook Abyssal Fish — best food in game (80 HP / 85 Stamina).\",\"Level 99 Fletching: Dragon Crossbow — costs Dragon Logs × 3 + Bowstring × 2 + Dragon Sca"
+ },
+ {
+  "text": "Loading a save no longer pays again for time the offline report already paid.",
+  "count": 1,
+  "ctx": "a save no longer pays again for time the offline report already paid.\",\"Passive milestones at 110 and 120 that an older save missed are unlocked when it loads.\""
+ },
+ {
+  "text": "New characters start with a pickaxe and fishing rod, and with Quiet Mode off.",
+  "count": 1,
+  "ctx": "acters start with a pickaxe and fishing rod, and with Quiet Mode off.\",\"The bank sell tooltip and the faction shop preview show the conflict price.\"]},{type:\"ch"
+ },
+ {
+  "text": "New saves start with 150 gold instead of 500. Existing saves keep their gold.",
+  "count": 1,
+  "ctx": "s start with 150 gold instead of 500. Existing saves keep their gold.\",\"Offline speed is 50% plus Dream Efficiency. The Settings slider can only lower it.\",\"The"
+ },
+ {
+  "text": "Next Rewards: effective XP/Mastery XP shown with percentage bonus indicators.",
+  "count": 1,
+  "ctx": "ards: effective XP/Mastery XP shown with percentage bonus indicators.\",\"Special Effects Display: double resource chance, preserve inputs, +1 resource, gold on a"
+ },
+ {
+  "text": "Offline efficiency now adds up, so Dream Efficiency reaches its stated value.",
+  "count": 1,
+  "ctx": "efficiency now adds up, so Dream Efficiency reaches its stated value.\",\"Familiarity now feeds resource chance and mastery XP while you play.\",\"Mount cost reduct"
+ },
+ {
+  "text": "Open it to take what the bird hoarded: gold, and sometimes something shinier.",
+  "count": 1,
+  "ctx": "to take what the bird hoarded: gold, and sometimes something shinier.\"}};function Nf(e,t,s){const n=t-e;return e+(n>0?Math.floor(s()*(n+1)):0)}function OC(e,t,s"
+ },
+ {
+  "text": "Quest board no longer shows global statistics (moved to Chronicle → Records).",
+  "count": 1,
+  "ctx": "ard no longer shows global statistics (moved to Chronicle → Records).\",\"Quest board no longer has a Generate button — quests are issued automatically by faction"
+ },
+ {
+  "text": "Red dot notifications on the Completion button when new discoveries are made.",
+  "count": 1,
+  "ctx": "notifications on the Completion button when new discoveries are made.\",\"Red dot indicators inside the modal on newly discovered items (dismiss by hovering).\",\"R"
+ },
+ {
+  "text": "Reduces damage taken from monster attacks. Only active during combat actions.",
+  "count": 1,
+  "ctx": "damage taken from monster attacks. Only active during combat actions.\",agilityEfficiency:\"Reduces stamina cost of agility courses. Only active during Agility ac"
+ },
+ {
+  "text": "Rogue's Gear crafting recipe (Crafting lv 35) — 5 Bandit Loot + Leather Body.",
+  "count": 1,
+  "ctx": "Gear crafting recipe (Crafting lv 35) — 5 Bandit Loot + Leather Body.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Silver Amulet and Silver Ring now correctly require"
+ },
+ {
+  "text": "Self-Sufficient achievement (Gold): Reach level 50 in all 4 gathering skills.",
+  "count": 1,
+  "ctx": "ficient achievement (Gold): Reach level 50 in all 4 gathering skills.\",\"Grand Artisan achievement (Platinum): Reach level 75 in all 4 processing skills.\"]}]},{v"
+ },
+ {
+  "text": "Skill Tree Modal: access via \"Skill Tree\" button in skill panel or press \"G\".",
+  "count": 1,
+  "ctx": "ee Modal: access via \"Skill Tree\" button in skill panel or press \"G\".',\"100 total nodes: 10 nodes per skill (Tier 1: 3 nodes, Tier 2: 4 nodes, Tier 3: 3 capston"
+ },
+ {
+  "text": "Speed bonuses show total reduction percentage with detailed source breakdown.",
+  "count": 1,
+  "ctx": "nuses show total reduction percentage with detailed source breakdown.\",\"Action display now calculates the complete effective interval (previously only 3/7 sourc"
+ },
+ {
+  "text": "The desktop app shows the Caelumora icon instead of the default Electron one.",
+  "count": 1,
+  "ctx": "top app shows the Caelumora icon instead of the default Electron one.\"]}]},{version:\"2.26.0\",date:\"2026-09-02\",title:\"v2.26.0 — Promises Kept\",sections:[{type:\""
+ },
+ {
+  "text": "Tip: Check the Completion Log (L key) to see what you haven't discovered yet.",
+  "count": 1,
+  "ctx": "ck the Completion Log (L key) to see what you haven't discovered yet.\"})]})}const z=Rs.bird_nest,cr=z.consumeEffect.type===\"open_container\"?Is(z.consumeEffect.c"
+ },
+ {
+  "text": "Topbar now shows your current area name instead of the generic \"Areas\" label.",
+  "count": 1,
+  "ctx": "ow shows your current area name instead of the generic \"Areas\" label.']},{type:\"added\",title:\"Added\",items:['\"Back to Equipment\" button in the Gem modal when na"
+ },
+ {
+  "text": "Topbar reduced from 12 buttons to 9 — cleaner navigation on all screen sizes.",
+  "count": 1,
+  "ctx": "educed from 12 buttons to 9 — cleaner navigation on all screen sizes.\",\"Red dot notification for new discoveries moved from Completion button to Statistics butt"
+ },
+ {
+  "text": "What the Exiled hoard in their deepest dens: rare materials no faction sells.",
+  "count": 1,
+  "ctx": "e Exiled hoard in their deepest dens: rare materials no faction sells.\",icon:\"🔴\",factionId:\"exiled\",tier:\"exclusive\",cost:4500,dailyStock:1,reward:{resources:[{"
+ },
+ {
+  "text": "XP potions past level 105 no longer award the 105 and 115 skill points again.",
+  "count": 1,
+  "ctx": "ns past level 105 no longer award the 105 and 115 skill points again.\",\"XP potions respect the prestige cap, refuse a capped skill and report the XP you really "
+ },
+ {
+  "text": "You must travel to an area to place buildings or commit a tier upgrade there.",
+  "count": 1,
+  "ctx": " travel to an area to place buildings or commit a tier upgrade there.\",\"New endgame line in Arcane: Aether Wellspring → Aether Resonator → Sky Conduit, capping "
+ },
+ {
+  "text": " and can be done any time: the bond XP for each skill is tracked independently",
+  "count": 1,
+  "ctx": "be done any time: the bond XP for each skill is tracked independently\"]}),e.jsxs(\"li\",{children:[\"• Each assistant has a permanent\",\" \",e.jsx(\"strong\",{style:{c"
+ },
+ {
+  "text": ", not skills sitting at 99. Your tier only ever increases. It never decreases.",
+  "count": 1,
+  "ctx": "lls sitting at 99. Your tier only ever increases. It never decreases.\"]})]}),e.jsxs(\"div\",{children:[e.jsx(\"h4\",{className:\"font-semibold text-sm mb-1\",style:{c"
+ },
+ {
+  "text": ": +1 Aether per 60 seconds while you're in the Arcane Sanctum (scales with the",
+  "count": 1,
+  "ctx": "er per 60 seconds while you're in the Arcane Sanctum (scales with the\",\" \",e.jsx(\"em\",{children:\"Aether Yield\"}),\" gem). Pauses outside Arcane.\"]})]})]}),e.jsxs"
+ },
+ {
+  "text": "• Grants flat reputation plus signature gold or resource rewards on completion",
+  "count": 1,
+  "ctx": "flat reputation plus signature gold or resource rewards on completion\"}),e.jsxs(\"li\",{children:[\"• Separately, the\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text"
+ },
+ {
+  "text": "+10% Combat Action Speed (attack speed cannot go below 1.0s), +6% Attack Power",
+  "count": 1,
+  "ctx": "bat Action Speed (attack speed cannot go below 1.0s), +6% Attack Power\",icon:\"🌪️\",skill:l.COMBAT,tier:ne.TIER_3,cost:3,levelRequired:50,prerequisites:[\"cb_berse"
+ },
+ {
+  "text": "2 new Smithing actions: Draw Gold Wire (lv50) and Forge Silver Setting (lv40).",
+  "count": 1,
+  "ctx": "thing actions: Draw Gold Wire (lv50) and Forge Silver Setting (lv40).\",\"Jewelry skill tree with 9 nodes across 3 tiers.\",\"Jeweler's Prism gem — new gem type for"
+ },
+ {
+  "text": "A knockout now starts the 15 second recovery, and dungeons wait for it to end.",
+  "count": 1,
+  "ctx": "t now starts the 15 second recovery, and dungeons wait for it to end.\",\"A knockout says so and offers Fight again. A mob kill says ENEMY DOWN.\",\"Changing race o"
+ },
+ {
+  "text": "A Prestige Shop refund asks before it spends 5,000 gold and 25 star fragments.",
+  "count": 1,
+  "ctx": "e Shop refund asks before it spends 5,000 gold and 25 star fragments.\",\"The companion bond enchant pays its full Archmage bonus, online and offline.\",\"The Econo"
+ },
+ {
+  "text": "A seam of void ore found deep in the arcane caverns. Requires Mining prestige.",
+  "count": 1,
+  "ctx": " void ore found deep in the arcane caverns. Requires Mining prestige.\",skill:l.MINING,levelRequired:100,areaRequired:\"arcane\",baseInterval:14175,baseSkillXp:600"
+ },
+ {
+  "text": "A splinter of the primordial core. Bound into a Shard Talisman (Crafting 115).",
+  "count": 1,
+  "ctx": "er of the primordial core. Bound into a Shard Talisman (Crafting 115).\",icon:\"💎\",category:\"combat\"},blessing_scroll:{id:\"blessing_scroll\",name:\"Scroll of Blessi"
+ },
+ {
+  "text": "A tree of pure crystallized magic: every chop yields translucent arcane lumber",
+  "count": 1,
+  "ctx": " pure crystallized magic: every chop yields translucent arcane lumber\",skill:l.WOODCUTTING,levelRequired:92,areaRequired:\"arcane\",baseInterval:12600,baseSkillXp"
+ },
+ {
+  "text": "Achievement, goblin and confirm overlays are proper dialogs that close on Esc.",
+  "count": 1,
+  "ctx": "nt, goblin and confirm overlays are proper dialogs that close on Esc.\",\"The shop ticker honours reduced motion.\",\"The bank auto-sell dot is hollow when off and "
+ },
+ {
+  "text": "Agility passive reduces build time (same −2% to −22% formula as action speed).",
+  "count": 1,
+  "ctx": "assive reduces build time (same −2% to −22% formula as action speed).\",\"In-progress build countdown timer and progress bar shown in the Areas modal.\",\"Offline p"
+ },
+ {
+  "text": "An enchanted shortbow crafted from sky-touched aurora wood; cannot be equipped",
+  "count": 1,
+  "ctx": "ted shortbow crafted from sky-touched aurora wood; cannot be equipped\",icon:\"✨\",category:\"ranged\"},starsilver_arrows:{id:\"starsilver_arrows\",name:\"Starsilver Ar"
+ },
+ {
+  "text": "Click an empty equipment slot to equip straight from there — no Treasury trip.",
+  "count": 1,
+  "ctx": "empty equipment slot to equip straight from there — no Treasury trip.\",\"The picker lists everything you own for that slot, including enchanted gear.\",\"Items you"
+ },
+ {
+  "text": "Enchanted equipment provides +3% bonus effectiveness per enchantment property.",
+  "count": 1,
+  "ctx": " equipment provides +3% bonus effectiveness per enchantment property.\",value:.03},factionAffinities:{exiled:-100,merchants:100,black_market:-200,iron_vanguard:-"
+ },
+ {
+  "text": "Enchanted inventory slots now show full enchantment property details on hover.",
+  "count": 1,
+  "ctx": " inventory slots now show full enchantment property details on hover.\"]},{type:\"added\",title:\"Added\",items:[\"Per-skill Prestige Evolution: prestige any skill at"
+ },
+ {
+  "text": "Faction presence no longer overshoots to full or empty after a long time away.",
+  "count": 1,
+  "ctx": "resence no longer overshoots to full or empty after a long time away.\",\"Save import now rejects broken numbers instead of loading a corrupted value.\"]}]},{versi"
+ },
+ {
+  "text": "Fletching: Mithril Arrows (lv 73) — batch arrows using mithril bar + yew logs.",
+  "count": 1,
+  "ctx": ": Mithril Arrows (lv 73) — batch arrows using mithril bar + yew logs.\",\"Fletching: Ancient Shortbow (lv 80) — compact bow requiring ancient logs.\",\"Enchanting: "
+ },
+ {
+  "text": "Increases armor penetration in combat, bypassing a portion of monster defense.",
+  "count": 1,
+  "ctx": " armor penetration in combat, bypassing a portion of monster defense.\",armorShred:\"Each hit reduces enemy effective armor (stacks per fight, resets on new enemy"
+ },
+ {
+  "text": "Intermediate balanced magic. Rolls 1–2 properties from the full property pool.",
+  "count": 1,
+  "ctx": "ate balanced magic. Rolls 1–2 properties from the full property pool.\",skill:l.ENCHANTING,levelRequired:50,baseInterval:6500,baseSkillXp:140,baseMasteryXp:26,co"
+ },
+ {
+  "text": "It explains milestones unlock at level 110 or 120 in a skill you've prestiged.",
+  "count": 1,
+  "ctx": "ns milestones unlock at level 110 or 120 in a skill you've prestiged.\",\"So greyed-out milestones now make sense — level not reached, or skill not prestiged yet."
+ },
+ {
+  "text": "Jewelry trains far faster: roughly 170 hours to level 99, down from about 290.",
+  "count": 1,
+  "ctx": "rains far faster: roughly 170 hours to level 99, down from about 290.\",\"Total lifesteal is capped at 75%.\",\"Presence now scales with how many actions complete i"
+ },
+ {
+  "text": "New \"Cost penalties\" line shows each surcharge so you see why food costs more.",
+  "count": 1,
+  "ctx": " penalties\" line shows each surcharge so you see why food costs more.']},{type:\"fixed\",title:\"Fixed\",items:[\"Modal said you had enough but Travel refused — Disc"
+ },
+ {
+  "text": "Offline rewards now apply through the same completion engine online play uses.",
+  "count": 1,
+  "ctx": "ewards now apply through the same completion engine online play uses.\",\"Offline auto-sell, rent, refusals, and assistant bonds verified identical to before, dow"
+ },
+ {
+  "text": "Rates tab is now focused purely on skill rates (actions/sec, XP/hr per skill).",
+  "count": 1,
+  "ctx": " is now focused purely on skill rates (actions/sec, XP/hr per skill).\"]}]},{version:\"0.95.4\",date:\"2026-03-31\",title:\"Icon Registry Complete\",sections:[{type:\"h"
+ },
+ {
+  "text": "React.cloneElement(...): The argument must be a React element, but you passed ",
+  "count": 1,
+  "ctx": "neElement(...): The argument must be a React element, but you passed \"+e+\".\");var r=Ai({},e.props),l=e.key,u=e.ref,o=e._owner;if(t!=null){if(t.ref!==void 0&&(u="
+ },
+ {
+  "text": "Rent scales by level: 5g (lv 1-30), 20g (31-60), 100g (61-99), 500g (lv 100+).",
+  "count": 1,
+  "ctx": "es by level: 5g (lv 1-30), 20g (31-60), 100g (61-99), 500g (lv 100+).\",\"Hostile factions charge 2× rent until you build your own facility there.\"]}]},{version:\""
+ },
+ {
+  "text": "Ring crafting moved from Crafting to Jewelry skill (existing rings unchanged).",
+  "count": 1,
+  "ctx": "ting moved from Crafting to Jewelry skill (existing rings unchanged).\",\"Gem modal is now management-only (merge / reroll / sell) — equipping moved to Equipment "
+ },
+ {
+  "text": "Save compression — prevents hitting the browser storage limit for large saves.",
+  "count": 1,
+  "ctx": "ression — prevents hitting the browser storage limit for large saves.\",\"Gem Hoarder achievement (Silver): Own 10 gems simultaneously.\",\"Master Merger achievemen"
+ },
+ {
+  "text": "Special attacks for prestige weapons: Void Rend, Void Volley, Primordial Bolt.",
+  "count": 1,
+  "ctx": "ttacks for prestige weapons: Void Rend, Void Volley, Primordial Bolt.\",\"Combat stats (evasion) for all 19 jewelry items (amulets, rings, necklaces).\",\"Accuracy "
+ },
+ {
+  "text": "Starting an action at your cap no longer stops a running action when it fails.",
+  "count": 1,
+  "ctx": "an action at your cap no longer stops a running action when it fails.\",\"Class and race resource procs now respect auto-sell.\",\"Warlock void bonuses were zero bo"
+ },
+ {
+  "text": "Swordfish items now have sell prices: raw swordfish 20g, cooked swordfish 25g.",
+  "count": 1,
+  "ctx": " items now have sell prices: raw swordfish 20g, cooked swordfish 25g.\",\"Removed the Skill Reset shop item (it was a test item that was not intended for release)"
+ },
+ {
+  "text": "T3 shop preserves the full -30% discount the legacy T1+T2+T3 chain stacked to.",
+  "count": 1,
+  "ctx": "reserves the full -30% discount the legacy T1+T2+T3 chain stacked to.\",\"Migration grants any in-progress shop build as completed — no progress lost on conversio"
+ },
+ {
+  "text": "The buffs panel and action breakdown refresh when a timed buff starts or ends.",
+  "count": 1,
+  "ctx": " panel and action breakdown refresh when a timed buff starts or ends.\",\"Adaptation shows only when it applies.\",\"The consent banner and the analytics toggle in "
+ },
+ {
+  "text": "The wiki no longer prices areas in tokens. It shows how each one really opens.",
+  "count": 1,
+  "ctx": "no longer prices areas in tokens. It shows how each one really opens.\",\"Crab Shell, Serpent Scale, Ancient Relic and Primordial Shard now sell. Before, they did"
+ },
+ {
+  "text": "Willow Tree now drops Exploration Tokens and bird nests like every other tree.",
+  "count": 1,
+  "ctx": "ee now drops Exploration Tokens and bird nests like every other tree.\",\"Shop purchases and quest claims are refused when backpack and bank are full, instead of "
+ },
+ {
+  "text": "Woodcutting lv100: Void Ash — chops void ash logs (used by Fletching 100/108).",
+  "count": 1,
+  "ctx": "ng lv100: Void Ash — chops void ash logs (used by Fletching 100/108).\",\"Woodcutting lv108: Primordial Bark — harvests primordial bark (used by Fletching 115, Cr"
+ },
+ {
+  "text": " (Pickaxe / Mining helm): adds flat bonus ore per cast during an active strike.",
+  "count": 1,
+  "ctx": "/ Mining helm): adds flat bonus ore per cast during an active strike.\"]}),e.jsxs(\"li\",{children:[\"• \",e.jsx(\"strong\",{style:{color:\"rgba(167,139,250,0.9)\"},chil"
+ },
+ {
+  "text": " are a Mountain-only Mining signature mechanic. Each cast has a small chance to",
+  "count": 1,
+  "ctx": "ntain-only Mining signature mechanic. Each cast has a small chance to\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"strike a vein\"}),\", g"
+ },
+ {
+  "text": " unlocks permanent bonuses that persist forever, even through future prestiges.",
+  "count": 1,
+  "ctx": "ermanent bonuses that persist forever, even through future prestiges.\"]}),e.jsx(\"div\",{className:\"overflow-x-auto\",children:e.jsxs(\"table\",{className:\"w-full te"
+ },
+ {
+  "text": ": Increases your hit chance against mobs. Stacks with equipment accuracy stats.",
+  "count": 1,
+  "ctx": "s your hit chance against mobs. Stacks with equipment accuracy stats.\"]}),e.jsxs(\"p\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[e.jsx("
+ },
+ {
+  "text": "3 new very rare resources: Ancient Relic, Primordial Shard, Scroll of Blessing.",
+  "count": 1,
+  "ctx": " rare resources: Ancient Relic, Primordial Shard, Scroll of Blessing.\",\"Two-tab combat layout: Mobs tab and Dungeons tab.\",\"Collapsible Combat Statistics: Auto-"
+ },
+ {
+  "text": "Added PNG icons for all combat enemies, agility courses, and fishing resources.",
+  "count": 1,
+  "ctx": "icons for all combat enemies, agility courses, and fishing resources.\",\"Internal cleanup — store internals reorganized for cleaner code (no other player-visible"
+ },
+ {
+  "text": "Alerts in the sidebar now jump to the alerted area, not your last-selected one.",
+  "count": 1,
+  "ctx": "the sidebar now jump to the alerted area, not your last-selected one.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Faction target chip no longer pops in and out as ar"
+ },
+ {
+  "text": "Assistants modal shows upkeep cost, current gold, and estimated time remaining.",
+  "count": 1,
+  "ctx": " modal shows upkeep cost, current gold, and estimated time remaining.\"]},{type:\"changed\",title:\"Changed\",items:[\"Concurrent action slot count now reflects activ"
+ },
+ {
+  "text": "Backpack Skins — your inventory is now a visual backpack that opens and closes.",
+  "count": 1,
+  "ctx": "kins — your inventory is now a visual backpack that opens and closes.\",\"Chronicle Rework — 3-tab layout replacing the old 4-tab structure.\"]},{type:\"added\",titl"
+ },
+ {
+  "text": "Boots enchanted with orc trophy energy - Enchanting practice, not wearable gear",
+  "count": 1,
+  "ctx": "hanted with orc trophy energy - Enchanting practice, not wearable gear\",icon:\"👢✨\",category:\"enchanted\"},enchanted_hatchet:{id:\"enchanted_hatchet\",name:\"Enchante"
+ },
+ {
+  "text": "Both assistants re-lock on prestige, giving you a meaningful goal each new run.",
+  "count": 1,
+  "ctx": "tants re-lock on prestige, giving you a meaningful goal each new run.\"]},{type:\"added\",title:\"Added\",items:[\"Assistants System: two Arcane Assistants each grant"
+ },
+ {
+  "text": "Channel intermediate abundance magic. May roll 1–2 resource-focused properties.",
+  "count": 1,
+  "ctx": "termediate abundance magic. May roll 1–2 resource-focused properties.\",skill:l.ENCHANTING,levelRequired:40,baseInterval:6500,baseSkillXp:110,baseMasteryXp:22,co"
+ },
+ {
+  "text": "Combat food picker now scans both player inventory and bank for available food.",
+  "count": 1,
+  "ctx": "d picker now scans both player inventory and bank for available food.\",\"Agility food picker now uses the full food registry instead of deriving from cooking act"
+ },
+ {
+  "text": "Combat speed label: \"Action Speed\" renamed to \"Attack Speed\" in combat context.",
+  "count": 1,
+  "ctx": "ed label: \"Action Speed\" renamed to \"Attack Speed\" in combat context.',\"All bonus breakdown percentages now display 2 decimal places.\",\"Per-equipment stat break"
+ },
+ {
+  "text": "Completion Log now shows which skill/category each recent discovery belongs to.",
+  "count": 1,
+  "ctx": " Log now shows which skill/category each recent discovery belongs to.\",\"Action reward notifications now disappear faster (1 second).\",\"Multiple bug fixes for RE"
+ },
+ {
+  "text": "Discovering new items, actions, equipment, enemies, gems, and milestones grants",
+  "count": 1,
+  "ctx": "g new items, actions, equipment, enemies, gems, and milestones grants\",\" \",e.jsx(\"strong\",{style:{color:\"var(--text-secondary)\"},children:\"permanent passive bon"
+ },
+ {
+  "text": "Dungeon knockout: properly fails the dungeon and pauses combat on player death.",
+  "count": 1,
+  "ctx": "ockout: properly fails the dungeon and pauses combat on player death.\",'Mastery toast: dungeon mob names now display correctly (was showing \"undefined\").',\"Dung"
+ },
+ {
+  "text": "Efficient Management now cuts upkeep by one point per rank, from 8% down to 3%.",
+  "count": 1,
+  "ctx": "Management now cuts upkeep by one point per rank, from 8% down to 3%.\",\"Sovereign's Boon generalist floor now scales from 3% to 8% with your hold on the area.\","
+ },
+ {
+  "text": "Enchantment action speed bonus applied during active play and offline progress.",
+  "count": 1,
+  "ctx": "t action speed bonus applied during active play and offline progress.\",\"Enchantment Reset Scroll: craftable at Enchanting lv 85 (ancient scale + enchanted cryst"
+ },
+ {
+  "text": "Exploration Tokens and Construction Points now display in the top currency bar.",
+  "count": 1,
+  "ctx": "n Tokens and Construction Points now display in the top currency bar.\",\"Bank, Chronicle, Prestige, and Assistants are now accessible directly from the sidebar.\""
+ },
+ {
+  "text": "Focus casts: enchantment rolls one tier higher (up to your Enchanting tier cap)",
+  "count": 1,
+  "ctx": "s: enchantment rolls one tier higher (up to your Enchanting tier cap)\"},jewelry:{type:\"gem_bonus_attribute\",chance:.01,description:\"Gem gains a bonus random att"
+ },
+ {
+  "text": "Hard Mode label now accurately describes permanent enrage with +50% HP & stats.",
+  "count": 1,
+  "ctx": "label now accurately describes permanent enrage with +50% HP & stats.\",\"Jewelry ring actions now correctly produce the Jewelry-specific ring variants.\",\"Complet"
+ },
+ {
+  "text": "Hardcore and Insano no longer mention a faction tax. It never charged anything.",
+  "count": 1,
+  "ctx": "nd Insano no longer mention a faction tax. It never charged anything.\",\"Jewelry no longer claims a gem socket. Gems go in your three character gem slots.\"]},{ty"
+ },
+ {
+  "text": "Increases mastery XP earned per action. Helps unlock mastery milestones faster.",
+  "count": 1,
+  "ctx": "mastery XP earned per action. Helps unlock mastery milestones faster.\",resourceGain:\"Increases the quantity of resources gathered or produced per action.\",goldG"
+ },
+ {
+  "text": "Infuse equipment with basic speed magic. Biased toward action speed reductions.",
+  "count": 1,
+  "ctx": "ipment with basic speed magic. Biased toward action speed reductions.\",skill:l.ENCHANTING,levelRequired:1,baseInterval:5e3,baseSkillXp:30,baseMasteryXp:8,costs:"
+ },
+ {
+  "text": "Lightning Feet now truly reduces global action speed (all skills) as described.",
+  "count": 1,
+  "ctx": "Feet now truly reduces global action speed (all skills) as described.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Tasks for Fletching, Crafting, Agility, and Enchant"
+ },
+ {
+  "text": "Lightweight boots designed for agility courses, increasing your maximum stamina",
+  "count": 1,
+  "ctx": "ht boots designed for agility courses, increasing your maximum stamina\",icon:\"👟\",slot:\"boots\",levelRequired:40,skillRequired:l.CRAFTING,bonuses:[{type:\"stamina_"
+ },
+ {
+  "text": "Long save files are tidied automatically on load; your milestones are all kept.",
+  "count": 1,
+  "ctx": "files are tidied automatically on load; your milestones are all kept.\",\"The Timeline shows your most recent events, newest first.\"]}]},{version:\"2.20.9\",date:\"2"
+ },
+ {
+  "text": "New \"Commerce\" tab in the building picker so trade posts have their own filter.",
+  "count": 1,
+  "ctx": "rce\" tab in the building picker so trade posts have their own filter.',\"Faction shop selling now respects Hardcore and Insano mode restrictions.\"]},{type:\"fixed"
+ },
+ {
+  "text": "New Bank \"Auto-Sell\" filter tab to quickly view all resources set to auto-sell.",
+  "count": 1,
+  "ctx": "Auto-Sell\" filter tab to quickly view all resources set to auto-sell.',\"Settings toggle to disable action reward notifications.\"]},{type:\"added\",title:\"Added\",i"
+ },
+ {
+  "text": "PENDING online too (PENDING_CLASS_PROCS): there is no potion resource to grant.",
+  "count": 1,
+  "ctx": "line too (PENDING_CLASS_PROCS): there is no potion resource to grant.\"},xX=[{id:\"construction_efficiency\",category:\"gem\",label:\"the Construction Efficiency gem "
+ },
+ {
+  "text": "Permanently increase bank capacity by 10 slots. Price rises with each purchase.",
+  "count": 1,
+  "ctx": "ly increase bank capacity by 10 slots. Price rises with each purchase.\",icon:\"🏦\",category:je.UPGRADES,itemType:we.BANK_SLOT,cost:{gold:Of[0]},priceTiers:Of,rewa"
+ },
+ {
+  "text": "Sell tab shows a clear \"build to unlock\" prompt when the Trade Post is missing.",
+  "count": 1,
+  "ctx": "hows a clear \"build to unlock\" prompt when the Trade Post is missing.']}]},{version:\"2.11.2\",date:\"2026-05-07\",title:\"v2.11.2 — Auto-Sell Pause\",sections:[{type"
+ },
+ {
+  "text": "Settings modal title now shows the settings cog icon as the primary affordance.",
+  "count": 1,
+  "ctx": "odal title now shows the settings cog icon as the primary affordance.\"]}]},{version:\"0.82.1\",date:\"2026-03-30\",title:\"Equipment Set Bonuses Fix\",sections:[{type"
+ },
+ {
+  "text": "Seventeen weapons retuned so every weapon family holds its own within its tier.",
+  "count": 1,
+  "ctx": "weapons retuned so every weapon family holds its own within its tier.\",\"Every level band now has a monster weak to each combat style.\",\"Dungeon clears give more"
+ },
+ {
+  "text": "Shortens travel time to every area. A 20% cut is a 25% speed increase, not 20%.",
+  "count": 1,
+  "ctx": "ravel time to every area. A 20% cut is a 25% speed increase, not 20%.\",enchanting_potency:\"Raises the value rolled for enchantment properties when you enchant a"
+ },
+ {
+  "text": "Tab navigation icons (Chronicle, Prestige, Wiki, Shop) converted to crisp SVGs.",
+  "count": 1,
+  "ctx": "tion icons (Chronicle, Prestige, Wiki, Shop) converted to crisp SVGs.\",\"Achievement notifications, Active Buffs panel sparkles, and assistant slot icons now use"
+ },
+ {
+  "text": "Task tab counter showing wrong counts when switching between Daily/Weekly tabs.",
+  "count": 1,
+  "ctx": "ounter showing wrong counts when switching between Daily/Weekly tabs.\",\"Gold in sidebar not using abbreviated format for large numbers (now shows 1.2K, 1.5M, et"
+ },
+ {
+  "text": "These actions are permanent and cannot be undone. Proceed with extreme caution.",
+  "count": 1,
+  "ctx": "ons are permanent and cannot be undone. Proceed with extreme caution.\"}),Fe?e.jsxs(\"div\",{className:\"rounded-lg p-4 space-y-4\",style:{background:\"rgba(127,29,29"
+ },
+ {
+  "text": "Title selector auto-collapses after you pick a title — no more lingering panel.",
+  "count": 1,
+  "ctx": "ctor auto-collapses after you pick a title — no more lingering panel.\",\"Structure cards in Areas now show per-tier buff values on hover (T1: +3% / T2: +6% / … /"
+ },
+ {
+  "text": "Turn 1 ore into the tier above (not star fragments; needs a tier you can reach)",
+  "count": 1,
+  "ctx": " into the tier above (not star fragments; needs a tier you can reach)\"},cooking:{type:\"bonus_potion\",chance:.015,description:\"Produce bonus potion (alchemical t"
+ }
+]

@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "Swift Chop",
+  "count": 1,
+  "ctx": "},Gw={skill:l.WOODCUTTING,nodes:[{id:\"wc_swift_chop\",name:\"Swift Chop\",description:\"+5% Woodcutting Action Speed\",icon:\"⚡\",skill:l.WOODCUTTING,tier:ne.TIER_1,co"
+ },
+ {
+  "text": "Swift Cuts",
+  "count": 1,
+  "ctx": "}}]},Pw={skill:l.JEWELRY,nodes:[{id:\"jew_swift_cuts\",name:\"Swift Cuts\",description:\"-5% Jewelry action time\",icon:\"✂️\",skill:l.JEWELRY,tier:ne.TIER_1,cost:1,lev"
+ },
+ {
+  "text": "Tab Switch",
+  "count": 1,
+  "ctx": "lose\",volume:.3,formats:[\"wav\"]},{id:\"ui_tab_switch\",name:\"Tab Switch\",category:st.UI,file:\"ui/tab\",volume:.25,cooldown:100,formats:[\"mp3\"]},{id:\"ui_equip\",name"
+ },
+ {
+  "text": "The Exiled",
+  "count": 1,
+  "ctx": "0,totalGemsSalvaged:0}}const ot={exiled:{id:\"exiled\",name:\"The Exiled\",description:\"Outcasts, survivalists, raiders\",icon:\"⚔️\",homeAreas:[\"desert\",\"caverns\"],al"
+ },
+ {
+  "text": "Thick Hide",
+  "count": 1,
+  "ctx": "fects:[{stat:\"accuracy\",value:.15}]},{id:\"thick_hide\",name:\"Thick Hide\",description:\"A divine ward makes you harder to hit.\",icon:\"🪬\",levelRequired:40,bpCostPer"
+ },
+ {
+  "text": "Tidal Bond",
+  "count": 1,
+  "ctx": "FISHING}],position:{row:3,col:1}},{id:\"fs_tidal_bond\",name:\"Tidal Bond\",description:\"+6% Fishing XP; 8% of Fishing XP also goes to Cooking\",icon:\"🍳\",skill:l.FIS"
+ },
+ {
+  "text": "Tidemaster",
+  "count": 1,
+  "ctx": "nted:!0},{id:\"fishing_120\",skill:l.FISHING,level:120,name:\"Tidemaster\",description:\"Lv100+ fish food HP restore +30%\",appliesTo:l.FISHING,bonusType:\"other\",valu"
+ },
+ {
+  "text": "Troll Skin",
+  "count": 1,
+  "ctx": "on:\"🦷\",category:\"combat\"},troll_skin:{id:\"troll_skin\",name:\"Troll Skin\",description:\"Regenerating troll skin\",icon:\"🧟\",category:\"combat\"},dark_essence:{id:\"dark"
+ },
+ {
+  "text": "Trout Spot",
+  "count": 1,
+  "ctx": "ropConfig:Dt(),icon:\"🐠\"},trout_spot:{id:\"trout_spot\",name:\"Trout Spot\",description:\"Freshwater fish from rivers and streams\",skill:l.FISHING,levelRequired:30,ar"
+ },
+ {
+  "text": "War Effort",
+  "count": 1,
+  "ctx": "ds:{gold:2500},weight:5},{id:\"daily_easy_war_effort\",name:\"War Effort\",description:\"Complete 1 combat operation\",type:be.DAILY,difficulty:ye.EASY,icon:\"⚔️\",cond"
+ },
+ {
+  "text": "Woodcutter",
+  "count": 1,
+  "ctx": "r\"},{type:\"bonus\",value:5}],order:8},{id:\"woodcutter\",name:\"Woodcutter\",description:\"Reach level 50 in Woodcutting\",category:he.SKILLS,tier:me.GOLD,icon:\"🪓\",con"
+ },
+ {
+  "text": "World Tree",
+  "count": 1,
+  "ctx": "zt(),icon:\"🌳\"},fell_world_tree:{id:\"fell_world_tree\",name:\"World Tree\",description:\"The rarest of trees: a single log carries more energy than a whole forest.\","
+ },
+ {
+  "text": "Zero Waste",
+  "count": 1,
+  "ctx": "COOKING}],position:{row:2,col:0}},{id:\"ck_zero_waste\",name:\"Zero Waste\",description:\"15% chance to preserve inputs\",icon:\"🌿\",skill:l.COOKING,tier:ne.TIER_3,cost"
+ },
+ {
+  "text": "Arcane Flow",
+  "count": 1,
+  "ctx": "lue:8}],position:{row:2,col:4}},{id:\"en_arcane_flow\",name:\"Arcane Flow\",description:\"+8% Enchanting Action Speed\",icon:\"🌀\",skill:l.ENCHANTING,tier:ne.TIER_4,cos"
+ },
+ {
+  "text": "Arcane Link",
+  "count": 1,
+  "ctx": "NTING}],position:{row:3,col:1}},{id:\"en_arcane_link\",name:\"Arcane Link\",description:\"+6% Enchanting XP; 8% of Enchanting XP also goes to Crafting\",icon:\"💠\",skil"
+ },
+ {
+  "text": "Armor Break",
+  "count": 1,
+  "ctx": " 3 ticks), Venom Strike (8 dmg a tick × 4 ticks)\"},{name:\"Armor Break\",desc:\"Cuts the mob's armor by a percentage for your next few landed hits, so those hits l"
+ },
+ {
+  "text": "Armor Crush",
+  "count": 1,
+  "ctx": "_speed\",value:.06}],specialAttack:{id:\"armor_crush\",name:\"Armor Crush\",description:\"Shatters enemy armor, reducing it by 30% for your next 3 landed hits.\",chanc"
+ },
+ {
+  "text": "Assassinate",
+  "count": 1,
+  "ctx": "chance\",value:.05}],specialAttack:{id:\"assassinate\",name:\"Assassinate\",description:\"A perfectly placed strike dealing 3.5× damage.\",chance:.08,effect:{type:\"bon"
+ },
+ {
+  "text": "Aurora Tree",
+  "count": 1,
+  "ctx": "Config:zt(),icon:\"👻\"},aurora_tree:{id:\"aurora_tree\",name:\"Aurora Tree\",description:\"A sky-touched tree that catches and refracts the light of the heavens\",skill"
+ },
+ {
+  "text": "Bandit Loot",
+  "count": 1,
+  "ctx": "\"🐺\",category:\"combat\"},bandit_loot:{id:\"bandit_loot\",name:\"Bandit Loot\",description:\"Stolen goods from bandits\",icon:\"💰\",category:\"combat\"},orc_tusk:{id:\"orc_tu"
+ },
+ {
+  "text": "Bar Magnate",
+  "count": 1,
+  "ctx": "ooked\",targetValue:1e3}],order:13},{id:\"bar_magnate\",name:\"Bar Magnate\",description:\"Smelt 1,000 bars\",category:he.RESOURCES,tier:me.SILVER,icon:\"🔥\",conditions:"
+ },
+ {
+  "text": "Battle Fury",
+  "count": 1,
+  "ctx": "}}]},Cw={skill:l.COMBAT,nodes:[{id:\"cb_battle_fury\",name:\"Battle Fury\",description:\"+5% Combat Action Speed (attack speed cannot go below 1.0s)\",icon:\"⚡\",skill:"
+ },
+ {
+  "text": "Blood Price",
+  "count": 1,
+  "ctx": "OMBAT}],position:{row:3,col:1}},{id:\"cb_blood_price\",name:\"Blood Price\",description:\"+6% Combat XP; 8% of Combat XP also goes to Agility\",icon:\"🏃\",skill:l.COMBA"
+ },
+ {
+  "text": "Body & Mind",
+  "count": 1,
+  "ctx": "TY}],position:{row:3,col:1}},{id:\"ag_body_and_mind\",name:\"Body & Mind\",description:\"+6% Agility XP; 8% of Agility XP also goes to Combat\",icon:\"⚔️\",skill:l.AGIL"
+ },
+ {
+  "text": "Bonus Yield",
+  "count": 1,
+  "ctx": "THING}],position:{row:1,col:3}},{id:\"sm_bonus_yield\",name:\"Bonus Yield\",description:\"+5% Smithing resource gain\",icon:\"🍀\",skill:l.SMITHING,tier:ne.TIER_2,cost:2"
+ },
+ {
+  "text": "Broodmother",
+  "count": 1,
+  "ctx": ",armor:20,evasion:15}},broodmother:{id:\"broodmother\",name:\"Broodmother\",description:\"A colossal spider queen who commands the lair with venomous fury\",icon:\"🕷️\""
+ },
+ {
+  "text": "Bulk Trader",
+  "count": 1,
+  "ctx": "ue:3}],maxPurchases:1},{id:\"prestige_unlock_bulkbuy\",name:\"Bulk Trader\",description:\"Unlock bulk purchase options in regular shop (5x/10x buttons)\",icon:\"📦\",cat"
+ },
+ {
+  "text": "Cathelineau",
+  "count": 1,
+  "ctx": " icons\",url:\"https://twitter.com/unstoppableCarl\"},{name:\"Cathelineau\",works:\"2 icons\",url:\"https://game-icons.net/about.html#authors\"},{name:\"Willdabeast\",work"
+ },
+ {
+  "text": "Copper Rock",
+  "count": 1,
+  "ctx": "unt:1}]}}const Ga=lc({copper_rock:{id:\"copper_rock\",name:\"Copper Rock\",description:\"A common rock rich in copper ore\",skill:l.MINING,levelRequired:1,areaRequire"
+ },
+ {
+  "text": "Crystal Ore",
+  "count": 1,
+  "ctx": "on:\"⬛\",category:\"ore\"},crystal_ore:{id:\"crystal_ore\",name:\"Crystal Ore\",description:\"A cluster of pure arcane crystals pulsing with magical energy\",icon:\"💎\",cat"
+ },
+ {
+  "text": "Double Duty",
+  "count": 1,
+  "ctx": "],maxPurchases:1},{id:\"prestige_unlock_double_tasks\",name:\"Double Duty\",description:\"Generate 2x daily tasks (6 instead of 3)\",icon:\"📋\",category:gt.UNLOCKS,cost"
+ },
+ {
+  "text": "Dragon Bolt",
+  "count": 1,
+  "ctx": "chance\",value:.06}],specialAttack:{id:\"dragon_bolt\",name:\"Dragon Bolt\",description:\"A draconic bolt that deals 2.5× damage.\",chance:.1,effect:{type:\"bonus_damag"
+ },
+ {
+  "text": "Dragon Logs",
+  "count": 1,
+  "ctx": "n:\"👻\",category:\"logs\"},dragon_logs:{id:\"dragon_logs\",name:\"Dragon Logs\",description:\"Magically infused lumber with draconic properties\",icon:\"🐲\",category:\"logs\""
+ },
+ {
+  "text": "Dragon Tree",
+  "count": 1,
+  "ctx": "Config:zt(),icon:\"💠\"},dragon_tree:{id:\"dragon_tree\",name:\"Dragon Tree\",description:\"A legendary tree suffused with draconic energy: only masters dare approach\","
+ },
+ {
+  "text": "Enchant Bow",
+  "count": 1,
+  "ctx": "Amount:1}],icon:\"🪖✨\"},enchant_bow:{id:\"enchant_bow\",name:\"Enchant Bow\",description:\"Infuse an oak bow with goblin magic\",skill:l.ENCHANTING,levelRequired:15,bas"
+ },
+ {
+  "text": "Fine Palate",
+  "count": 1,
+  "ctx": "GILITY}],position:{row:3,col:3}},{id:\"ck_fine_palate\",name:\"Fine Palate\",description:\"+2% Cooking resource gain per rank (max 5)\",icon:\"👨‍🍳\",skill:l.COOKING,tie"
+ },
+ {
+  "text": "First Blood",
+  "count": 1,
+  "ctx": "ime\",targetValue:36e7}],order:12},{id:\"first_blood\",name:\"First Blood\",description:\"Defeat 10 enemies\",category:he.COMBAT,tier:me.BRONZE,icon:\"⚔️\",conditions:[{"
+ },
+ {
+  "text": "First Catch",
+  "count": 1,
+  "ctx": "ds:{gold:113},weight:10},{id:\"daily_easy_fishing_10\",name:\"First Catch\",description:\"Complete 100 Fishing actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"🎣\",con"
+ },
+ {
+  "text": "First Craft",
+  "count": 1,
+  "ctx": "nchant\"],targetValue:8}],order:19},{id:\"first_craft\",name:\"First Craft\",description:\"Craft any equipment\",category:he.EQUIPMENT,tier:me.BRONZE,icon:\"🔧\",conditio"
+ },
+ {
+  "text": "First Forge",
+  "count": 1,
+  "ctx": "ds:{gold:165},weight:7},{id:\"daily_easy_equipment_1\",name:\"First Forge\",description:\"Craft 10 pieces of equipment\",type:be.DAILY,difficulty:ye.EASY,icon:\"🛡️\",co"
+ },
+ {
+  "text": "Fish Market",
+  "count": 1,
+  "ctx": "Mined\",targetValue:1e3}],order:11},{id:\"fish_market\",name:\"Fish Market\",description:\"Catch 1,000 fish\",category:he.RESOURCES,tier:me.BRONZE,icon:\"🐟\",conditions:"
+ },
+ {
+  "text": "Forest Link",
+  "count": 1,
+  "ctx": "TTING}],position:{row:3,col:1}},{id:\"wc_forest_link\",name:\"Forest Link\",description:\"+6% Woodcutting XP; 8% of Woodcutting XP also goes to Construction\",icon:\"🏗"
+ },
+ {
+  "text": "Fortune III",
+  "count": 1,
+  "ctx": "unt\",value:20}]},{id:\"resource_multiplier_upgrade_3\",name:\"Fortune III\",description:\"Permanent +3% resource gain\",icon:\"🍀\",category:je.UPGRADES,itemType:we.RESO"
+ },
+ {
+  "text": "Frame Walls",
+  "count": 1,
+  "ctx": "Progress:6,icon:\"🏗️\"},frame_walls:{id:\"frame_walls\",name:\"Frame Walls\",description:\"Cut timber and shape stone to raise the walls of a building.\",skill:l.CONSTR"
+ },
+ {
+  "text": "Goblin Ears",
+  "count": 1,
+  "ctx": "\"🐔\",category:\"combat\"},goblin_ears:{id:\"goblin_ears\",name:\"Goblin Ears\",description:\"Trophy from defeated goblins\",icon:\"👂\",category:\"combat\"},wolf_hide:{id:\"wo"
+ },
+ {
+  "text": "Goblin Runt",
+  "count": 1,
+  "ctx": "sPerPet:ri},pet_goblin_chief:{id:\"pet_goblin_chief\",name:\"Goblin Runt\",description:\"The Goblin Chief's smallest son, who likes you better.\",source:{kind:\"dungeo"
+ },
+ {
+  "text": "Golden Fish",
+  "count": 1,
+  "ctx": "ory:\"equipment\"}},nw={golden_fish:{id:\"golden_fish\",name:\"Golden Fish\",description:\"A rare shimmering fish. Cooks serve it in a Golden Feast (Cooking 108).\",ico"
+ },
+ {
+  "text": "Guard Tower",
+  "count": 1,
+  "ctx": "hreshold\"},prerequisite:null},{id:\"defense_tower_t2\",name:\"Guard Tower\",description:\"A reinforced guard tower. +400 threshold.\",icon:\"🏰\",category:\"defensive\",ti"
+ },
+ {
+  "text": "Guild Wages",
+  "count": 1,
+  "ctx": "TION}],position:{row:0,col:6}},{id:\"con_guild_wages\",name:\"Guild Wages\",description:\"+2 gold per Construction action\",icon:\"💰\",skill:l.CONSTRUCTION,tier:ne.TIER"
+ },
+ {
+  "text": "Knocked Out",
+  "count": 1,
+  "ctx": "e:\"errors/warning\",volume:.6},{id:\"combat_knockout\",name:\"Knocked Out\",category:st.ERRORS,file:\"errors/knockout\",volume:.7},{id:\"error_insufficient_gold\",name:\""
+ },
+ {
+  "text": "Knowledge I",
+  "count": 1,
+  "ctx": ":l.FISHING,value:30}]},{id:\"xp_multiplier_upgrade_1\",name:\"Knowledge I\",description:\"Permanent +2% XP gain\",icon:\"📚\",category:je.UPGRADES,itemType:we.XP_MULTIPL"
+ },
+ {
+  "text": "Lore Seeker",
+  "count": 1,
+  "ctx": "uestDifficulty:\"easy\"}],order:31},{id:\"lore_seeker\",name:\"Lore Seeker\",description:\"Complete your first unique (story) quest\",category:he.PROGRESSION,tier:me.BR"
+ },
+ {
+  "text": "Master Plan",
+  "count": 1,
+  "ctx": "ue:8}],position:{row:0,col:8}},{id:\"con_master_plan\",name:\"Master Plan\",description:\"-8% Construction action time\",icon:\"📐\",skill:l.CONSTRUCTION,tier:ne.TIER_2,"
+ },
+ {
+  "text": "Midas Touch",
+  "count": 1,
+  "ctx": "TTING}],position:{row:2,col:2}},{id:\"wc_midas_touch\",name:\"Midas Touch\",description:\"Earn 2 gold per Woodcutting action\",icon:\"💰\",skill:l.WOODCUTTING,tier:ne.TI"
+ },
+ {
+  "text": "Modal Close",
+  "count": 1,
+  "ctx": "en\",volume:.4,formats:[\"wav\"]},{id:\"ui_modal_close\",name:\"Modal Close\",category:st.UI,file:\"ui/modal_close\",volume:.3,formats:[\"wav\"]},{id:\"ui_tab_switch\",name:"
+ },
+ {
+  "text": "Normal Logs",
+  "count": 1,
+  "ctx": "ceSkill===e)}const tw={normal_logs:{id:\"normal_logs\",name:\"Normal Logs\",description:\"Basic logs from normal trees\",icon:\"🌲\",category:\"logs\"},oak_logs:{id:\"oak_l"
+ },
+ {
+  "text": "Normal Tree",
+  "count": 1,
+  "ctx": "unt:1}]}}const pc=lc({normal_tree:{id:\"normal_tree\",name:\"Normal Tree\",description:\"A common tree found everywhere\",skill:l.WOODCUTTING,levelRequired:1,areaRequ"
+ },
+ {
+  "text": "Pale Archon",
+  "count": 1,
+  "ctx": "armor:75,evasion:30}},pale_archon:{id:\"pale_archon\",name:\"Pale Archon\",description:\"The pale archon of the shadow crypt: an immortal sovereign wielding death ma"
+ },
+ {
+  "text": "Peacekeeper",
+  "count": 1,
+  "ctx": "ustom\",targetValue:25}],order:49},{id:\"peacekeeper\",name:\"Peacekeeper\",description:\"Own all 6 non-home areas simultaneously\",category:he.SPECIAL,tier:me.DIAMOND"
+ },
+ {
+  "text": "Pearl Diver",
+  "count": 1,
+  "ctx": "SHING}],position:{row:2,col:2}},{id:\"fs_pearl_diver\",name:\"Pearl Diver\",description:\"Earn 2 gold per Fishing action\",icon:\"💰\",skill:l.FISHING,tier:ne.TIER_3,cos"
+ },
+ {
+  "text": "Potion Belt",
+  "count": 1,
+  "ctx": "chases:2,hidden:!0},{id:\"prestige_unlock_boost_slot\",name:\"Potion Belt\",description:\"+1 active boost slot: stack more boosts simultaneously\",icon:\"🧪\",category:g"
+ },
+ {
+  "text": "Quartz Rock",
+  "count": 1,
+  "ctx": "Config:Kt(),icon:\"🪨\"},quartz_rock:{id:\"quartz_rock\",name:\"Quartz Rock\",description:\"Pale crystal-veined rock found in the Verdant Woods\",skill:l.MINING,levelReq"
+ },
+ {
+  "text": "Rapid Roast",
+  "count": 1,
+  "ctx": "OKING}],position:{row:0,col:4}},{id:\"ck_rapid_roast\",name:\"Rapid Roast\",description:\"+8% Cooking Action Speed\",icon:\"💨\",skill:l.COOKING,tier:ne.TIER_2,cost:2,le"
+ },
+ {
+  "text": "Rapid Swing",
+  "count": 1,
+  "ctx": "TTING}],position:{row:0,col:4}},{id:\"wc_rapid_swing\",name:\"Rapid Swing\",description:\"+8% Woodcutting Action Speed\",icon:\"💨\",skill:l.WOODCUTTING,tier:ne.TIER_2,c"
+ },
+ {
+  "text": "Raw Chicken",
+  "count": 1,
+  "ctx": "n:\"🌊\",category:\"fish\"},raw_chicken:{id:\"raw_chicken\",name:\"Raw Chicken\",description:\"Fresh chicken meat, can be cooked\",icon:\"🍗\",category:\"fish\"},raw_pork:{id:\""
+ },
+ {
+  "text": "Raw Herring",
+  "count": 1,
+  "ctx": "n:\"🐟\",category:\"fish\"},raw_herring:{id:\"raw_herring\",name:\"Raw Herring\",description:\"A common fish found in coastal waters\",icon:\"🐠\",category:\"fish\"},raw_trout:"
+ },
+ {
+  "text": "Raw Lobster",
+  "count": 1,
+  "ctx": "n:\"🐡\",category:\"fish\"},raw_lobster:{id:\"raw_lobster\",name:\"Raw Lobster\",description:\"Prized crustacean from deep waters\",icon:\"🦞\",category:\"fish\"},raw_shark:{id"
+ },
+ {
+  "text": "Raw Sardine",
+  "count": 1,
+  "ctx": "n:\"🦐\",category:\"fish\"},raw_sardine:{id:\"raw_sardine\",name:\"Raw Sardine\",description:\"Small oily fish, good for cooking\",icon:\"🐟\",category:\"fish\"},raw_herring:{i"
+ },
+ {
+  "text": "Resourceful",
+  "count": 1,
+  "ctx": "TION}],position:{row:2,col:4}},{id:\"con_resourceful\",name:\"Resourceful\",description:\"20% preserve chance on all inputs, +10% build progress\",icon:\"🔄\",skill:l.CO"
+ },
+ {
+  "text": "Rising Star",
+  "count": 1,
+  "ctx": "Gained\",targetValue:10}],order:7},{id:\"rising_star\",name:\"Rising Star\",description:\"Gain 100 total levels across all skills\",category:he.PROGRESSION,tier:me.SIL"
+ },
+ {
+  "text": "Salmon Spot",
+  "count": 1,
+  "ctx": "Config:Dt(),icon:\"🐟\"},salmon_spot:{id:\"salmon_spot\",name:\"Salmon Spot\",description:\"Prized fish with rich, flavorful meat\",skill:l.FISHING,levelRequired:45,area"
+ },
+ {
+  "text": "Second Wind",
+  "count": 1,
+  "ctx": "ted:!0},{id:\"agility_110\",skill:l.AGILITY,level:110,name:\"Second Wind\",description:\"+20 max stamina\",appliesTo:l.AGILITY,bonusType:\"stamina\",value:20,implemente"
+ },
+ {
+  "text": "Sharp Focus",
+  "count": 1,
+  "ctx": ":[{stat:\"attackPower\",value:.15}]},{id:\"sharp_focus\",name:\"Sharp Focus\",description:\"Divine clarity increases your chance to land special blows.\",icon:\"🔮\",level"
+ },
+ {
+  "text": "Shop Boosts",
+  "count": 1,
+  "ctx": "el:25,unlockSkill:null},shopBoosts:{id:\"shopBoosts\",name:\"Shop Boosts\",description:\"Buy temporary XP, speed and resource boosts in the Shop\",icon:\"⚡\",unlockLeve"
+ },
+ {
+  "text": "Shrimp Spot",
+  "count": 1,
+  "ctx": "Config:Dt(),icon:\"🐟\"},shrimp_spot:{id:\"shrimp_spot\",name:\"Shrimp Spot\",description:\"A shallow coastal spot abundant with shrimp\",skill:l.FISHING,levelRequired:1"
+ },
+ {
+  "text": "Silver Rock",
+  "count": 1,
+  "ctx": "Config:Kt(),icon:\"🟤\"},silver_rock:{id:\"silver_rock\",name:\"Silver Rock\",description:\"A lustrous rock containing silver ore\",skill:l.MINING,levelRequired:30,areaR"
+ },
+ {
+  "text": "Spider Silk",
+  "count": 1,
+  "ctx": "\"🦂\",category:\"combat\"},spider_silk:{id:\"spider_silk\",name:\"Spider Silk\",description:\"Exceptionally strong thread harvested from giant spiders\",icon:\"🕸️\",categor"
+ },
+ {
+  "text": "Spirit Logs",
+  "count": 1,
+  "ctx": "n:\"🔶\",category:\"logs\"},spirit_logs:{id:\"spirit_logs\",name:\"Spirit Logs\",description:\"Ethereal wood that glows faintly in the dark\",icon:\"👻\",category:\"logs\"},dra"
+ },
+ {
+  "text": "Spirit Tree",
+  "count": 1,
+  "ctx": "Config:zt(),icon:\"🌿\"},spirit_tree:{id:\"spirit_tree\",name:\"Spirit Tree\",description:\"A ghostly tree that glows with ethereal light in the desert night\",skill:l.W"
+ },
+ {
+  "text": "Steady Pace",
+  "count": 1,
+  "ctx": "ILITY}],position:{row:1,col:3}},{id:\"ag_steady_pace\",name:\"Steady Pace\",description:\"10% stamina efficiency\",icon:\"🍀\",skill:l.AGILITY,tier:ne.TIER_2,cost:2,leve"
+ },
+ {
+  "text": "Steel Sword",
+  "count": 1,
+  "ctx": "xAmount:1}],icon:\"🎣\"},steel_sword:{id:\"steel_sword\",name:\"Steel Sword\",description:\"Forge a keen steel combat blade\",skill:l.SMITHING,levelRequired:42,baseInter"
+ },
+ {
+  "text": "Stone Sense",
+  "count": 1,
+  "ctx": "INING}],position:{row:3,col:1}},{id:\"mn_stone_sense\",name:\"Stone Sense\",description:\"+6% Mining XP; 8% of Mining XP also goes to Smithing\",icon:\"🔨\",skill:l.MINI"
+ },
+ {
+  "text": "Strip Miner",
+  "count": 1,
+  "ctx": "sCut\",targetValue:1e3}],order:10},{id:\"strip_miner\",name:\"Strip Miner\",description:\"Mine 1,000 ores\",category:he.RESOURCES,tier:me.BRONZE,icon:\"⛏️\",conditions:["
+ },
+ {
+  "text": "Task Reroll",
+  "count": 1,
+  "ctx": "\",skill:l.AGILITY,value:60}]}],vN=[{id:\"task_reroll\",name:\"Task Reroll\",description:\"Reroll your daily tasks for new options\",icon:\"🔄\",category:je.SPECIAL,itemT"
+ },
+ {
+  "text": "The Seekers",
+  "count": 1,
+  "ctx": "_accord\",joinRequirement:500},seekers:{id:\"seekers\",name:\"The Seekers\",description:\"Warriors, athletes, and thrill-seekers\",icon:\"⚔️\",skillFocus:[\"combat\",\"agil"
+ },
+ {
+  "text": "Timber Haul",
+  "count": 1,
+  "ctx": "TTING}],position:{row:1,col:0}},{id:\"wc_timber_haul\",name:\"Timber Haul\",description:\"+8% resource gain, +5% mastery XP\",icon:\"📦\",skill:l.WOODCUTTING,tier:ne.TIE"
+ },
+ {
+  "text": "Trailblazer",
+  "count": 1,
+  "ctx": ":.01}],position:{row:2,col:0}},{id:\"ex_trailblazer\",name:\"Trailblazer\",description:\"+12% Exploration Action Speed, +5% Global Action Speed\",icon:\"⚡\",skill:l.EXP"
+ },
+ {
+  "text": "Tree Hugger",
+  "count": 1,
+  "ctx": "},{type:\"bonus\",value:2}],order:5},{id:\"tree_hugger\",name:\"Tree Hugger\",description:\"Reach mastery 99 on all trees\",category:he.MASTERY,tier:me.GOLD,icon:\"🌳\",co"
+ },
+ {
+  "text": "Void Course",
+  "count": 1,
+  "ctx": "xAmount:9}],icon:\"🌑\"},void_course:{id:\"void_course\",name:\"Void Course\",description:\"A course through the void between worlds: few dare attempt it.\",skill:l.AGIL"
+ },
+ {
+  "text": "Void Pierce",
+  "count": 1,
+  "ctx": "_speed\",value:.06}],specialAttack:{id:\"void_pierce\",name:\"Void Pierce\",description:\"A void-charged strike dealing 2.5× damage.\",chance:.12,effect:{type:\"bonus_d"
+ },
+ {
+  "text": "Void Volley",
+  "count": 1,
+  "ctx": "chance\",value:.05}],specialAttack:{id:\"void_volley\",name:\"Void Volley\",description:\"Fires a volley of void-infused arrows dealing 2× damage.\",chance:.12,effect:"
+ },
+ {
+  "text": "War Marshal",
+  "count": 1,
+  "ctx": "\"custom\",targetValue:1}],order:48},{id:\"war_marshal\",name:\"War Marshal\",description:\"Complete 25 combat operations\",category:he.COMBAT,tier:me.GOLD,icon:\"🎖️\",co"
+ },
+ {
+  "text": "War Scholar",
+  "count": 1,
+  "ctx": "OMBAT}],position:{row:1,col:2}},{id:\"cb_war_scholar\",name:\"War Scholar\",description:\"+10% Combat XP gain\",icon:\"📚\",skill:l.COMBAT,tier:ne.TIER_2,cost:2,levelReq"
+ },
+ {
+  "text": "Weekly Cook",
+  "count": 1,
+  "ctx": "ds:{gold:525},weight:8},{id:\"weekly_easy_cooking_75\",name:\"Weekly Cook\",description:\"Complete 750 Cooking actions\",type:be.WEEKLY,difficulty:ye.EASY,icon:\"🍳\",co"
+ },
+ {
+  "text": "Willdabeast",
+  "count": 1,
+  "ctx": "\",url:\"https://game-icons.net/about.html#authors\"},{name:\"Willdabeast\",works:\"2 icons\",url:\"http://wjbstories.blogspot.com\"},{name:\"Kier Heyl\",works:\"1 icon\",ur"
+ },
+ {
+  "text": "Willow Logs",
+  "count": 1,
+  "ctx": "n:\"🌳\",category:\"logs\"},willow_logs:{id:\"willow_logs\",name:\"Willow Logs\",description:\"Flexible logs from willow trees\",icon:\"🍃\",category:\"logs\"},maple_logs:{id:\""
+ },
+ {
+  "text": "Willow Tree",
+  "count": 1,
+  "ctx": "Config:zt(),icon:\"🌾\"},willow_tree:{id:\"willow_tree\",name:\"Willow Tree\",description:\"A graceful willow tree near water\",skill:l.WOODCUTTING,levelRequired:25,area"
+ },
+ {
+  "text": "XP Champion",
+  "count": 1,
+  "ctx": "rds:{gold:3120},weight:6},{id:\"daily_hard_xp_10000\",name:\"XP Champion\",description:\"Gain 100,000 total XP\",type:be.DAILY,difficulty:ye.HARD,icon:\"✨\",conditions:"
+ },
+ {
+  "text": "Action Start",
+  "count": 1,
+  "ctx": "cooldown:50,formats:[\"mp3\"]},{id:\"ui_action_start\",name:\"Action Start\",category:st.UI,file:\"ui/action_start\",volume:.4,cooldown:100},{id:\"ui_modal_open\",name:\"M"
+ },
+ {
+  "text": "Aelin Course",
+  "count": 1,
+  "ctx": "unt:5}],icon:\"⛏️\"},aelin_course:{id:\"aelin_course\",name:\"Aelin Course\",description:\"An aelin-folk course set high in the silver-bough heights.\",skill:l.AGILITY,"
+ },
+ {
+  "text": "Agility Jump",
+  "count": 1,
+  "ctx": "mplete\",volume:.4,cooldown:300},{id:\"agility_jump\",name:\"Agility Jump\",category:st.ACTIONS,file:\"actions/jump\",volume:.5,cooldown:400},{id:\"enchanting_sparkle\","
+ },
+ {
+  "text": "Arcane Study",
+  "count": 1,
+  "ctx": ".05}],position:{row:0,col:2}},{id:\"en_arcane_study\",name:\"Arcane Study\",description:\"+5% Enchanting XP gain\",icon:\"👁️\",skill:l.ENCHANTING,tier:ne.TIER_1,cost:1,"
+ },
+ {
+  "text": "Artifact Eye",
+  "count": 1,
+  "ctx": "e:4}],position:{row:1,col:2}},{id:\"ex_artifact_eye\",name:\"Artifact Eye\",description:\"+10% Exploration mastery XP\",icon:\"🔮\",skill:l.EXPLORATION,tier:ne.TIER_2,co"
+ },
+ {
+  "text": "Artisan Link",
+  "count": 1,
+  "ctx": "NG}],position:{row:3,col:1}},{id:\"cr_artisan_link\",name:\"Artisan Link\",description:\"+6% Crafting XP; 8% of Crafting XP also goes to Enchanting\",icon:\"✨\",skill:l"
+ },
+ {
+  "text": "Beacon Spire",
+  "count": 1,
+  "ctx": "ies\"},prerequisite:null},{id:\"watchtower_spire_t2\",name:\"Beacon Spire\",description:\"A taller spire crowned with relay beacons. Your scouts watch the armies mass"
+ },
+ {
+  "text": "Bonus Arrows",
+  "count": 1,
+  "ctx": "ING}],position:{row:1,col:3}},{id:\"fl_bonus_arrows\",name:\"Bonus Arrows\",description:\"+5% Fletching resource gain\",icon:\"🍀\",skill:l.FLETCHING,tier:ne.TIER_2,cost"
+ },
+ {
+  "text": "Bonus Damage",
+  "count": 1,
+  "ctx": "t arcs through the target for heavy damage.\"}],x=[{name:\"Bonus Damage\",desc:\"Deals a multiplied amount of normal damage in a single hit (e.g., 1.5×, 2×, 3×). Th"
+ },
+ {
+  "text": "Button Click",
+  "count": 1,
+  "ctx": "ns/enchant\",volume:.5,cooldown:300},{id:\"ui_click\",name:\"Button Click\",category:st.UI,file:\"ui/click\",volume:.3,cooldown:50,formats:[\"mp3\"]},{id:\"ui_action_star"
+ },
+ {
+  "text": "Conservation",
+  "count": 1,
+  "ctx": "ING}],position:{row:1,col:0}},{id:\"fl_conservation\",name:\"Conservation\",description:\"8% chance to preserve inputs, +5% mastery XP\",icon:\"📦\",skill:l.FLETCHING,ti"
+ },
+ {
+  "text": "Crystal Bolt",
+  "count": 1,
+  "ctx": "ance\",value:.05}],specialAttack:{id:\"crystal_bolt\",name:\"Crystal Bolt\",description:\"A bolt of crystallized energy that shatters on impact, dealing 2.2× damage.\""
+ },
+ {
+  "text": "Crystal Logs",
+  "count": 1,
+  "ctx": "🐲\",category:\"logs\"},crystal_logs:{id:\"crystal_logs\",name:\"Crystal Logs\",description:\"Translucent crystallized wood from the arcane realm\",icon:\"💠\",category:\"log"
+ },
+ {
+  "text": "Crystal Tree",
+  "count": 1,
+  "ctx": "fig:zt(),icon:\"🌳\"},crystal_tree:{id:\"crystal_tree\",name:\"Crystal Tree\",description:\"A tree of pure crystallized magic: every chop yields translucent arcane lumb"
+ },
+ {
+  "text": "Dark Essence",
+  "count": 1,
+  "ctx": "category:\"combat\"},dark_essence:{id:\"dark_essence\",name:\"Dark Essence\",description:\"Corrupted energy from dark knights\",icon:\"⚫\",category:\"combat\"},dragon_scale"
+ },
+ {
+  "text": "Deep Caverns",
+  "count": 1,
+  "ctx": "omposiia_163176\",\"composiia_173742\"]},{id:\"caverns\",name:\"Deep Caverns\",description:\"Treacherous underground tunnels hiding ancient secrets.\",icon:\"🕳️\",travelTi"
+ },
+ {
+  "text": "Divine Wrath",
+  "count": 1,
+  "ctx": ".3},{stat:\"armor\",value:-.15}]},{id:\"divine_wrath\",name:\"Divine Wrath\",description:\"Channel the gods' fury and steal life from your foes.\",icon:\"⚔️\",levelRequir"
+ },
+ {
+  "text": "Dragon Scale",
+  "count": 1,
+  "ctx": ",category:\"combat\"},dragon_scale:{id:\"dragon_scale\",name:\"Dragon Scale\",description:\"Legendary scale from a dragon\",icon:\"🐉\",category:\"combat\"},ancient_scale:{i"
+ },
+ {
+  "text": "Earthbreaker",
+  "count": 1,
+  "ctx": "nted:!0},{id:\"mining_120\",skill:l.MINING,level:120,name:\"Earthbreaker\",description:\"10% chance +2 ore per action\",appliesTo:l.MINING,bonusType:\"other\",value:.1,"
+ },
+ {
+  "text": "Efficiency I",
+  "count": 1,
+  "ctx": "urchases:1,hidden:!0},{id:\"action_speed_upgrade_1\",name:\"Efficiency I\",description:\"Permanent +1% Action Speed\",icon:\"⚡\",category:je.UPGRADES,itemType:we.ACTION"
+ },
+ {
+  "text": "Elder Dragon",
+  "count": 1,
+  "ctx": "sion:25}},elder_dragon_boss:{id:\"elder_dragon_boss\",name:\"Elder Dragon\",description:\"An ancient dragon of immense power, guardian of the mountain peak\",icon:\"🐲\""
+ },
+ {
+  "text": "Enchant Ring",
+  "count": 1,
+  "ctx": "unt:1}],icon:\"📿✨\"},enchant_ring:{id:\"enchant_ring\",name:\"Enchant Ring\",description:\"Fuse a gold ring with starsilver energy to amplify skill bonuses\",skill:l.EN"
+ },
+ {
+  "text": "First Sortie",
+  "count": 1,
+  "ctx": "d\",targetValue:1}],order:47},{id:\"first_operation\",name:\"First Sortie\",description:\"Complete your first combat operation\",category:he.COMBAT,tier:me.BRONZE,icon"
+ },
+ {
+  "text": "Fluid Motion",
+  "count": 1,
+  "ctx": "ITY}],position:{row:2,col:4}},{id:\"ag_fluid_motion\",name:\"Fluid Motion\",description:\"+8% Agility Action Speed\",icon:\"💨\",skill:l.AGILITY,tier:ne.TIER_4,cost:2,le"
+ },
+ {
+  "text": "Focused Mind",
+  "count": 1,
+  "ctx": "w={skill:l.ENCHANTING,nodes:[{id:\"en_focused_mind\",name:\"Focused Mind\",description:\"+5% Enchanting Action Speed\",icon:\"⚡\",skill:l.ENCHANTING,tier:ne.TIER_1,cost"
+ },
+ {
+  "text": "Forest Herbs",
+  "count": 1,
+  "ctx": "🥩\",category:\"fish\"},forest_herbs:{id:\"forest_herbs\",name:\"Forest Herbs\",description:\"A bundle of aromatic herbs gathered from the Verdant Woods canopy\",icon:\"🌿\""
+ },
+ {
+  "text": "Forge Basics",
+  "count": 1,
+  "ctx": "s:{gold:150},weight:8},{id:\"daily_easy_smithing_5\",name:\"Forge Basics\",description:\"Complete 50 Smithing actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"⚒️\",con"
+ },
+ {
+  "text": "Fully Geared",
+  "count": 1,
+  "ctx": "lue:\"Master Crafter\"}],order:6},{id:\"fully_geared\",name:\"Fully Geared\",description:\"Have all 9 equipment slots filled\",category:he.EQUIPMENT,tier:me.SILVER,icon"
+ },
+ {
+  "text": "Goblin Chief",
+  "count": 1,
+  "ctx": ":1,maxAmount:1}])},goblin_chief:{id:\"goblin_chief\",name:\"Goblin Chief\",description:\"The cunning leader of the goblin hideout: wields a stolen sword with surpris"
+ },
+ {
+  "text": "Golden Feast",
+  "count": 1,
+  "ctx": "\"},prepare_golden_feast:{id:\"prepare_golden_feast\",name:\"Golden Feast\",description:\"Serve a golden fish with void fish for three portions of grand feast.\",skill"
+ },
+ {
+  "text": "Healing Aura",
+  "count": 1,
+  "ctx": "s:[{stat:\"lootBonus\",value:.1}]},{id:\"healing_aura\",name:\"Healing Aura\",description:\"Surround yourself with restorative holy energy.\",icon:\"💚\",levelRequired:50,"
+ },
+ {
+  "text": "Heavy Strike",
+  "count": 1,
+  "ctx": "peed\",value:.04}],specialAttack:{id:\"heavy_strike\",name:\"Heavy Strike\",description:\"A powerful blow that deals 1.5× normal damage.\",chance:.1,effect:{type:\"bonu"
+ },
+ {
+  "text": "Herring Spot",
+  "count": 1,
+  "ctx": "fig:Dt(),icon:\"🦀\"},herring_spot:{id:\"herring_spot\",name:\"Herring Spot\",description:\"Common fish found in coastal waters\",skill:l.FISHING,levelRequired:20,areaRe"
+ },
+ {
+  "text": "Incoming Hit",
+  "count": 1,
+  "ctx": "volume:.55,cooldown:200},{id:\"combat_incoming_hit\",name:\"Incoming Hit\",category:st.ACTIONS,file:\"actions/combat_hit\",volume:.6,cooldown:250},{id:\"fletching_craf"
+ },
+ {
+  "text": "Killing Blow",
+  "count": 1,
+  "ctx": ":60}],position:{row:2,col:4}},{id:\"cb_killing_blow\",name:\"Killing Blow\",description:\"+12% Attack Power\",icon:\"🗡️\",skill:l.COMBAT,tier:ne.TIER_4,cost:2,levelRequ"
+ },
+ {
+  "text": "Kitchen Prep",
+  "count": 1,
+  "ctx": "rds:{gold:113},weight:8},{id:\"daily_easy_cooking_5\",name:\"Kitchen Prep\",description:\"Complete 50 Cooking actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"🍳\",cond"
+ },
+ {
+  "text": "Knowledge II",
+  "count": 1,
+  "ctx": "ue:2},maxPurchases:1},{id:\"xp_multiplier_upgrade_2\",name:\"Knowledge II\",description:\"Permanent +2% XP gain\",icon:\"📚\",category:je.UPGRADES,itemType:we.XP_MULTIPL"
+ },
+ {
+  "text": "Lobster Spot",
+  "count": 1,
+  "ctx": "fig:Dt(),icon:\"🐢\"},lobster_spot:{id:\"lobster_spot\",name:\"Lobster Spot\",description:\"Prized crustacean from deep waters\",skill:l.FISHING,levelRequired:75,areaReq"
+ },
+ {
+  "text": "Magic Attack",
+  "count": 1,
+  "ctx": "volume:.55,cooldown:200},{id:\"combat_attack_magic\",name:\"Magic Attack\",category:st.ACTIONS,file:\"actions/combat_hit\",volume:.55,cooldown:200},{id:\"combat_incomi"
+ },
+ {
+  "text": "Manufacturer",
+  "count": 1,
+  "ctx": "ed\"],targetValue:5e3}],order:7},{id:\"manufacturer\",name:\"Manufacturer\",description:\"Complete 25,000 production actions\",category:he.PRODUCTION,tier:me.PLATINUM,"
+ },
+ {
+  "text": "Master Miner",
+  "count": 1,
+  "ctx": ".05}],position:{row:1,col:4}},{id:\"mn_master_miner\",name:\"Master Miner\",description:\"+12% Mining Action Speed\",icon:\"🌪️\",skill:l.MINING,tier:ne.TIER_3,cost:3,le"
+ },
+ {
+  "text": "Melee Attack",
+  "count": 1,
+  "ctx": ",volume:.6,cooldown:400},{id:\"combat_attack_melee\",name:\"Melee Attack\",category:st.ACTIONS,file:\"actions/combat_hit\",volume:.55,cooldown:200},{id:\"combat_attack"
+ },
+ {
+  "text": "Million Club",
+  "count": 1,
+  "ctx": "ted\",targetValue:1e5}],order:2},{id:\"million_club\",name:\"Million Club\",description:\"Collect 1,000,000 total resources\",category:he.RESOURCES,tier:me.GOLD,icon:\""
+ },
+ {
+  "text": "Multitasking",
+  "count": 1,
+  "ctx": ",maxPurchases:1},{id:\"prestige_unlock_action_slot\",name:\"Multitasking\",description:\"+1 concurrent action slot: run more skills simultaneously\",icon:\"⚡\",category"
+ },
+ {
+  "text": "Nourish Link",
+  "count": 1,
+  "ctx": "ING}],position:{row:3,col:1}},{id:\"ck_nourish_link\",name:\"Nourish Link\",description:\"+6% Cooking XP; 8% of Cooking XP also goes to Agility\",icon:\"🏃\",skill:l.COO"
+ },
+ {
+  "text": "Pond Fishing",
+  "count": 1,
+  "ctx": ":1}]}}const dc=lc({pond_fishing:{id:\"pond_fishing\",name:\"Pond Fishing\",description:\"A quiet village pond brimming with tiny minnows\",skill:l.FISHING,levelRequir"
+ },
+ {
+  "text": "Power Strike",
+  "count": 1,
+  "ctx": "ING}],position:{row:0,col:4}},{id:\"mn_power_strike\",name:\"Power Strike\",description:\"+8% Mining Action Speed\",icon:\"💨\",skill:l.MINING,tier:ne.TIER_2,cost:2,leve"
+ },
+ {
+  "text": "Quest Addict",
+  "count": 1,
+  "ctx": "fficulty:\"very_hard\"}],order:36},{id:\"quest_addict\",name:\"Quest Addict\",description:\"Complete 100 quests in total\",category:he.PROGRESSION,tier:me.GOLD,icon:\"🎯\""
+ },
+ {
+  "text": "Quick Hammer",
+  "count": 1,
+  "ctx": ",$w={skill:l.SMITHING,nodes:[{id:\"sm_quick_hammer\",name:\"Quick Hammer\",description:\"+5% Smithing Action Speed\",icon:\"⚡\",skill:l.SMITHING,tier:ne.TIER_1,cost:1,l"
+ },
+ {
+  "text": "Quick Stitch",
+  "count": 1,
+  "ctx": "ING}],position:{row:0,col:4}},{id:\"cr_quick_stitch\",name:\"Quick Stitch\",description:\"+8% Crafting Action Speed\",icon:\"💨\",skill:l.CRAFTING,tier:ne.TIER_2,cost:2,"
+ },
+ {
+  "text": "Rainbow Aura",
+  "count": 1,
+  "ctx": "3}],maxPurchases:2},{id:\"prestige_cosmetic_rainbow\",name:\"Rainbow Aura\",description:\"Skill icons display with rainbow gradient effect\",icon:\"🌈\",category:gt.COSM"
+ },
+ {
+  "text": "Redwood Logs",
+  "count": 1,
+  "ctx": "🪵\",category:\"logs\"},redwood_logs:{id:\"redwood_logs\",name:\"Redwood Logs\",description:\"Massive logs from towering mountain redwoods\",icon:\"🔶\",category:\"logs\"},spi"
+ },
+ {
+  "text": "Redwood Tree",
+  "count": 1,
+  "ctx": "fig:zt(),icon:\"🍁\"},redwood_tree:{id:\"redwood_tree\",name:\"Redwood Tree\",description:\"A towering mountain redwood of immense girth\",skill:l.WOODCUTTING,levelRequi"
+ },
+ {
+  "text": "Sardine Spot",
+  "count": 1,
+  "ctx": "fig:Dt(),icon:\"🐠\"},sardine_spot:{id:\"sardine_spot\",name:\"Sardine Spot\",description:\"Small oily fish swimming in schools\",skill:l.FISHING,levelRequired:10,areaRe"
+ },
+ {
+  "text": "Shadow Cloth",
+  "count": 1,
+  "ctx": ",category:\"combat\"},shadow_cloth:{id:\"shadow_cloth\",name:\"Shadow Cloth\",description:\"Ethereal fabric woven from shadow energy\",icon:\"🌑\",category:\"combat\"},pale_"
+ },
+ {
+  "text": "Shadow Crypt",
+  "count": 1,
+  "ctx": "50,minAmount:1,maxAmount:2}]}}},{id:\"shadow_crypt\",name:\"Shadow Crypt\",description:\"An ancient burial ground overrun by shades and dark knights, ruled by the Pa"
+ },
+ {
+  "text": "Siege Master",
+  "count": 1,
+  "ctx": "old:2500},weight:5},{id:\"weekly_hard_siege_master\",name:\"Siege Master\",description:\"Kill 30 army units in combat operations\",type:be.WEEKLY,difficulty:ye.HARD,i"
+ },
+ {
+  "text": "Speed Runner",
+  "count": 1,
+  "ctx": ":\"The Completionist\"}],order:1},{id:\"speed_runner\",name:\"Speed Runner\",description:\"Reach level 50 in any skill within the first hour of play\",category:he.SPECI"
+ },
+ {
+  "text": "The Watchers",
+  "count": 1,
+  "ctx": "ccord\",joinRequirement:500},watchers:{id:\"watchers\",name:\"The Watchers\",description:\"Explorers, fishers, and coastal navigators\",icon:\"🔭\",skillFocus:[\"explorati"
+ },
+ {
+  "text": "The Woodsmen",
+  "count": 1,
+  "ctx": "guard\",joinRequirement:500},woodsmen:{id:\"woodsmen\",name:\"The Woodsmen\",description:\"Foresters, fletchers, and woodworkers\",icon:\"🪓\",skillFocus:[\"woodcutting\",\""
+ },
+ {
+  "text": "Token Signet",
+  "count": 1,
+  "ctx": "n:\"👑\"},craft_token_signet:{id:\"craft_token_signet\",name:\"Token Signet\",description:\"Melt exploration tokens into a void bar band to make a Void Signet.\",skill:l"
+ },
+ {
+  "text": "True Endgame",
+  "count": 1,
+  "ctx": "type:\"bonus\",value:4}],order:17},{id:\"true_endgame\",name:\"True Endgame\",description:\"Reach level 99 in all 13 skills\",category:he.SKILLS,tier:me.DIAMOND,icon:\"🏆"
+ },
+ {
+  "text": "Trusted Ally",
+  "count": 1,
+  "ctx": "nown\",targetValue:1}],order:40},{id:\"trusted_ally\",name:\"Trusted Ally\",description:\"Reach Trusted reputation with any faction (2000 rep)\",category:he.PROGRESSIO"
+ },
+ {
+  "text": "United Front",
+  "count": 1,
+  "ctx": "lted\",targetValue:1}],order:45},{id:\"united_front\",name:\"United Front\",description:\"Reach Trusted reputation with all five factions simultaneously\",category:he."
+ },
+ {
+  "text": "Venom Strike",
+  "count": 1,
+  "ctx": "teal\",value:.05}],specialAttack:{id:\"venom_strike\",name:\"Venom Strike\",description:\"Injects venom that bleeds for 8 damage a tick over the next 4 ticks.\",chance"
+ },
+ {
+  "text": "Void Ash Log",
+  "count": 1,
+  "ctx": "\",category:\"bars\"},void_ash_log:{id:\"void_ash_log\",name:\"Void Ash Log\",description:\"A log from the void ash tree, faintly glowing with dark energy. Used in high"
+ },
+ {
+  "text": "Void Circuit",
+  "count": 1,
+  "ctx": ",icon:\"⭐\"},run_void_circuit:{id:\"run_void_circuit\",name:\"Void Circuit\",description:\"Sprint a circuit through collapsing void rifts: stamina-heavy but rewarding."
+ },
+ {
+  "text": "Void Essence",
+  "count": 1,
+  "ctx": "\",category:\"food\"},void_essence:{id:\"void_essence\",name:\"Void Essence\",description:\"A dark residue dropped by void creatures. Used in advanced enchanting.\",icon"
+ },
+ {
+  "text": "Weekly Miner",
+  "count": 1,
+  "ctx": "{gold:563},weight:10},{id:\"weekly_easy_mining_150\",name:\"Weekly Miner\",description:\"Complete 1,500 Mining actions\",type:be.WEEKLY,difficulty:ye.EASY,icon:\"⛏️\",c"
+ },
+ {
+  "text": "Weekly Smith",
+  "count": 1,
+  "ctx": "{gold:638},weight:8},{id:\"weekly_easy_smithing_75\",name:\"Weekly Smith\",description:\"Complete 750 Smithing actions\",type:be.WEEKLY,difficulty:ye.EASY,icon:\"⚒️\",c"
+ },
+ {
+  "text": "World Walker",
+  "count": 1,
+  "ctx": "id:\"exploration_120\",skill:l.EXPLORATION,level:120,name:\"World Walker\",description:\"-10% travel time between areas\",appliesTo:l.EXPLORATION,bonusType:\"other\",va"
+ },
+ {
+  "text": "XP Collector",
+  "count": 1,
+  "ctx": "wards:{gold:113},weight:8},{id:\"daily_easy_xp_500\",name:\"XP Collector\",description:\"Gain 5,000 total XP\",type:be.DAILY,difficulty:ye.EASY,icon:\"✨\",conditions:[{"
+ },
+ {
+  "text": "XP Enchant I",
+  "count": 1,
+  "ctx": "tmentGoldCost:5e3},enchant_xp_1:{id:\"enchant_xp_1\",name:\"XP Enchant I\",description:\"Imbue equipment with basic knowledge magic. Biased toward XP gain bonuses.\","
+ },
+ {
+  "text": "Action Addict",
+  "count": 1,
+  "ctx": "ed\",targetValue:100}],order:4},{id:\"action_addict\",name:\"Action Addict\",description:\"Complete 10,000 actions\",category:he.PROGRESSION,tier:me.SILVER,icon:\"🎪\",co"
+ },
+ {
+  "text": "Aetherite Ore",
+  "count": 1,
+  "ctx": ",category:\"ore\"},aetherite_ore:{id:\"aetherite_ore\",name:\"Aetherite Ore\",description:\"Crystalline ore that hums with raw mana\",icon:\"🔴\",category:\"ore\"},limestone"
+ },
+ {
+  "text": "Agility Token",
+  "count": 1,
+  "ctx": "category:\"misc\"},agility_token:{id:\"agility_token\",name:\"Agility Token\",description:\"Token earned from completing agility courses\",icon:\"🏃\",category:\"tokens\"},e"
+ },
+ {
+  "text": "Ancient Grove",
+  "count": 1,
+  "ctx": "G}],position:{row:2,col:0}},{id:\"wc_ancient_grove\",name:\"Ancient Grove\",description:\"10% chance for double logs, +5% resource gain\",icon:\"🌿\",skill:l.WOODCUTTING"
+ },
+ {
+  "text": "Ancient Relic",
+  "count": 1,
+  "ctx": "egory:\"combat\"},ancient_relic:{id:\"ancient_relic\",name:\"Ancient Relic\",description:\"A fragment of forgotten power. Set into a Relic Ring (Crafting 108).\",icon:\""
+ },
+ {
+  "text": "Ancient Scale",
+  "count": 1,
+  "ctx": "tegory:\"combat\"},ancient_scale:{id:\"ancient_scale\",name:\"Ancient Scale\",description:\"A primordial scale from an ancient dragon, radiating immense power\",icon:\"🔥"
+ },
+ {
+  "text": "Arcane Basics",
+  "count": 1,
+  "ctx": "{gold:113},weight:8},{id:\"daily_easy_enchanting_5\",name:\"Arcane Basics\",description:\"Complete 50 Enchanting actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"🔮\",c"
+ },
+ {
+  "text": "Arrow Artisan",
+  "count": 1,
+  "ctx": "\"],targetValue:13}],order:15},{id:\"arrow_artisan\",name:\"Arrow Artisan\",description:\"Reach mastery 99 on all fletching actions\",category:he.MASTERY,tier:me.GOLD,"
+ },
+ {
+  "text": "Arrow Mastery",
+  "count": 1,
+  "ctx": "},{id:\"fletching_110\",skill:l.FLETCHING,level:110,name:\"Arrow Mastery\",description:\"+3% Combat action speed\",appliesTo:l.COMBAT,bonusType:\"speed\",value:.03,impl"
+ },
+ {
+  "text": "Bowyer's Bond",
+  "count": 1,
+  "ctx": "G}],position:{row:3,col:1}},{id:\"fl_bowyers_bond\",name:\"Bowyer's Bond\",description:\"+6% Fletching XP; 8% of Fletching XP also goes to Combat\",icon:\"⚔️\",skill:l."
+ },
+ {
+  "text": "Builder's Eye",
+  "count": 1,
+  "ctx": "N}],position:{row:0,col:0}},{id:\"con_builders_eye\",name:\"Builder's Eye\",description:\"+5% Construction XP gain\",icon:\"👁️\",skill:l.CONSTRUCTION,tier:ne.TIER_1,cos"
+ },
+ {
+  "text": "Caro Asercion",
+  "count": 1,
+  "ctx": "url:\"https://game-icons.net/about.html#authors\"},{name:\"Caro Asercion\",works:\"5 icons\",url:\"https://game-icons.net/about.html#authors\"},{name:\"Sbed\",works:\"4 ic"
+ },
+ {
+  "text": "Completionist",
+  "count": 1,
+  "ctx": "ed\",targetValue:1e3}],order:9},{id:\"completionist\",name:\"Completionist\",description:\"Unlock all other achievements\",category:he.SPECIAL,tier:me.DIAMOND,icon:\"💎\""
+ },
+ {
+  "text": "Contract Work",
+  "count": 1,
+  "ctx": "}],position:{row:1,col:5}},{id:\"con_contract_work\",name:\"Contract Work\",description:\"+3 gold per Construction action\",icon:\"📜\",skill:l.CONSTRUCTION,tier:ne.TIER"
+ },
+ {
+  "text": "Crystal Cache",
+  "count": 1,
+  "ctx": "_logs\",amount:5}]}},{id:\"blackmarket_crystal_pack\",name:\"Crystal Cache\",description:\"Crystal ore sourced from undisclosed locations.\",icon:\"💎\",factionId:\"black_"
+ },
+ {
+  "text": "Deep Net Haul",
+  "count": 1,
+  "ctx": "icon:\"🐟\"},deep_net_fishing:{id:\"deep_net_fishing\",name:\"Deep Net Haul\",description:\"Drag a wide net through abyssal depths. Occasionally snags pearls.\",skill:l."
+ },
+ {
+  "text": "Double Output",
+  "count": 1,
+  "ctx": "G}],position:{row:1,col:3}},{id:\"cr_double_output\",name:\"Double Output\",description:\"+5% Crafting resource gain\",icon:\"🍀\",skill:l.CRAFTING,tier:ne.TIER_2,cost:2"
+ },
+ {
+  "text": "Dragon Hunter",
+  "count": 1,
+  "ctx": "d\",targetValue:100}],order:10},{id:\"dragon_hunter\",name:\"Dragon Hunter\",description:\"Defeat 100 dragons\",category:he.COMBAT,tier:me.PLATINUM,icon:\"🐉\",conditions"
+ },
+ {
+  "text": "Dragon's Peak",
+  "count": 1,
+  "ctx": "50,minAmount:1,maxAmount:1}]}}},{id:\"dragons_peak\",name:\"Dragon's Peak\",description:\"A volcanic mountain where an elder dragon guards an ancient hoard.\",icon:\"🌋"
+ },
+ {
+  "text": "Druid's Trial",
+  "count": 1,
+  "ctx": "d:\"accord_wild\",chainOrder:1},{id:\"accord_wild_2\",name:\"Druid's Trial\",description:\"Demonstrate mastery over nature's crafts.\",loreText:\"The Circle of Elders wa"
+ },
+ {
+  "text": "Efficiency II",
+  "count": 1,
+  "ctx": "e:1},maxPurchases:1},{id:\"action_speed_upgrade_2\",name:\"Efficiency II\",description:\"Permanent +1% Action Speed\",icon:\"⚡\",category:je.UPGRADES,itemType:we.ACTION"
+ },
+ {
+  "text": "Efficiency IV",
+  "count": 1,
+  "ctx": "l.MINING,value:25}]},{id:\"action_speed_upgrade_4\",name:\"Efficiency IV\",description:\"Permanent +1% Action Speed\",icon:\"⚡\",category:je.UPGRADES,itemType:we.ACTION"
+ },
+ {
+  "text": "Enchant Armor",
+  "count": 1,
+  "ctx": "1}],icon:\"🛡️✨\"},enchant_armor:{id:\"enchant_armor\",name:\"Enchant Armor\",description:\"Combine Dragonscale Armor and an Aurora Longbow with Aether\",skill:l.ENCHANT"
+ },
+ {
+  "text": "Enchant Boots",
+  "count": 1,
+  "ctx": "1}],icon:\"⚔️✨\"},enchant_boots:{id:\"enchant_boots\",name:\"Enchant Boots\",description:\"Channel orc trophy energy into steel boots - Enchanting practice\",skill:l.EN"
+ },
+ {
+  "text": "Enchanted Bow",
+  "count": 1,
+  "ctx": "ory:\"enchanted\"},enchanted_bow:{id:\"enchanted_bow\",name:\"Enchanted Bow\",description:\"A bow imbued with arcane energy\",icon:\"🎯✨\",category:\"enchanted\"},enchanted_"
+ },
+ {
+  "text": "Endurance Run",
+  "count": 1,
+  "ctx": "{gold:3120},weight:6},{id:\"daily_hard_agility_100\",name:\"Endurance Run\",description:\"Complete 1,000 Agility actions\",type:be.DAILY,difficulty:ye.HARD,icon:\"🏃\",c"
+ },
+ {
+  "text": "Errand Runner",
+  "count": 1,
+  "ctx": "ted\",targetValue:1}],order:30},{id:\"errand_runner\",name:\"Errand Runner\",description:\"Complete 10 easy quests\",category:he.PROGRESSION,tier:me.BRONZE,icon:\"🏃\",co"
+ },
+ {
+  "text": "Fishing Pearl",
+  "count": 1,
+  "ctx": "ategory:\"fish\"},fishing_pearl:{id:\"fishing_pearl\",name:\"Fishing Pearl\",description:\"A rare pearl from deep-sea carp. Jewelers set it into a Pearl Diadem (Jewelr"
+ },
+ {
+  "text": "Fit Metalwork",
+  "count": 1,
+  "ctx": "s:48,icon:\"⚙️\"},fit_metalwork:{id:\"fit_metalwork\",name:\"Fit Metalwork\",description:\"Install precision metalwork: starsilver fittings set into starwood frames.\","
+ },
+ {
+  "text": "Forest Wisdom",
+  "count": 1,
+  "ctx": "G}],position:{row:1,col:1}},{id:\"wc_forest_wisdom\",name:\"Forest Wisdom\",description:\"+10% Woodcutting XP gain\",icon:\"📚\",skill:l.WOODCUTTING,tier:ne.TIER_2,cost:"
+ },
+ {
+  "text": "Frost Crystal",
+  "count": 1,
+  "ctx": "tegory:\"combat\"},frost_crystal:{id:\"frost_crystal\",name:\"Frost Crystal\",description:\"A shard of living ice from a frost giant\",icon:\"🧊\",category:\"combat\"},ancie"
+ },
+ {
+  "text": "Golden Thread",
+  "count": 1,
+  "ctx": "5}],position:{row:2,col:2}},{id:\"cr_golden_thread\",name:\"Golden Thread\",description:\"Earn 2 gold per Crafting action\",icon:\"💰\",skill:l.CRAFTING,tier:ne.TIER_3,c"
+ },
+ {
+  "text": "Golden Ticket",
+  "count": 1,
+  "ctx": "el\",skill:l.COMBAT,value:40}]},{id:\"golden_ticket\",name:\"Golden Ticket\",description:\"Instantly complete all daily tasks and claim rewards\",icon:\"🎫\",category:je."
+ },
+ {
+  "text": "Knowledge III",
+  "count": 1,
+  "ctx": "k_count\",value:15}]},{id:\"xp_multiplier_upgrade_3\",name:\"Knowledge III\",description:\"Permanent +3% XP gain\",icon:\"📚\",category:je.UPGRADES,itemType:we.XP_MULTIPL"
+ },
+ {
+  "text": "Lay Stonework",
+  "count": 1,
+  "ctx": "ss:32,icon:\"🔩\"},lay_stonework:{id:\"lay_stonework\",name:\"Lay Stonework\",description:\"Lay intricate stonework using aurora timber and fine starsilver fittings.\",s"
+ },
+ {
+  "text": "Lumber Empire",
+  "count": 1,
+  "ctx": "e:20},weight:5},{id:\"weekly_hard_woodcutting_800\",name:\"Lumber Empire\",description:\"Complete 8,000 Woodcutting actions\",type:be.WEEKLY,difficulty:ye.HARD,icon:\""
+ },
+ {
+  "text": "Lumber Expert",
+  "count": 1,
+  "ctx": ":188},weight:6},{id:\"daily_medium_woodcutting_50\",name:\"Lumber Expert\",description:\"Complete 500 Woodcutting actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\""
+ },
+ {
+  "text": "Lumber Legend",
+  "count": 1,
+  "ctx": "d:900},weight:5},{id:\"daily_hard_woodcutting_200\",name:\"Lumber Legend\",description:\"Complete 2,000 Woodcutting actions\",type:be.DAILY,difficulty:ye.HARD,icon:\""
+ },
+ {
+  "text": "Lumber Tycoon",
+  "count": 1,
+  "ctx": "75},weight:7},{id:\"weekly_medium_woodcutting_400\",name:\"Lumber Tycoon\",description:\"Complete 4,000 Woodcutting actions\",type:be.WEEKLY,difficulty:ye.MEDIUM,icon"
+ },
+ {
+  "text": "Master Cutter",
+  "count": 1,
+  "ctx": "}],position:{row:0,col:6}},{id:\"jew_master_cutter\",name:\"Master Cutter\",description:\"-8% Jewelry action time\",icon:\"🔪\",skill:l.JEWELRY,tier:ne.TIER_2,cost:2,lev"
+ },
+ {
+  "text": "Master Merger",
+  "count": 1,
+  "ctx": "pe:\"bonus\",value:2}],order:14},{id:\"master_merger\",name:\"Master Merger\",description:\"Merge 25 gems\",category:he.SPECIAL,tier:me.GOLD,icon:\"🔄\",conditions:[{type:"
+ },
+ {
+  "text": "Master Setter",
+  "count": 1,
+  "ctx": "}],position:{row:2,col:3}},{id:\"jew_master_setter\",name:\"Master Setter\",description:\"+8% Jewelry Action Speed\",icon:\"🛠️\",skill:l.JEWELRY,tier:ne.TIER_4,cost:2,l"
+ },
+ {
+  "text": "Mastery Adept",
+  "count": 1,
+  "ctx": "el\",targetValue:10}],order:1},{id:\"mastery_adept\",name:\"Mastery Adept\",description:\"Reach mastery level 50 on any action\",category:he.MASTERY,tier:me.SILVER,ico"
+ },
+ {
+  "text": "Miner's Prism",
+  "count": 1,
+  "ctx": "}],baseSellPrice:100},mining_gem:{id:\"mining_gem\",name:\"Miner's Prism\",description:\"Crystallized determination from deep earth\",icon:\"⛏️\",sourceSkill:l.MINING,f"
+ },
+ {
+  "text": "Miner's Start",
+  "count": 1,
+  "ctx": ":{gold:113},weight:10},{id:\"daily_easy_mining_10\",name:\"Miner's Start\",description:\"Complete 100 Mining actions\",type:be.DAILY,difficulty:ye.EASY,icon:\"⛏️\",cond"
+ },
+ {
+  "text": "Mining Empire",
+  "count": 1,
+  "ctx": "gold:7875},weight:6},{id:\"weekly_hard_mining_800\",name:\"Mining Empire\",description:\"Complete 8,000 Mining actions\",type:be.WEEKLY,difficulty:ye.HARD,icon:\"⛏️\",c"
+ },
+ {
+  "text": "Mystic Shield",
+  "count": 1,
+  "ctx": "ts:[{stat:\"armor\",value:.25}]},{id:\"mystic_shield\",name:\"Mystic Shield\",description:\"An ethereal shield deflects magical and physical threats alike.\",icon:\"🌀\",l"
+ },
+ {
+  "text": "Obsidian Seam",
+  "count": 1,
+  "ctx": ":Kt(),icon:\"🟡\"},obsidian_rock:{id:\"obsidian_rock\",name:\"Obsidian Seam\",description:\"Volcanic glass formed where lava meets cavern stone\",skill:l.MINING,levelReq"
+ },
+ {
+  "text": "Ore Collector",
+  "count": 1,
+  "ctx": "gold:540},weight:10},{id:\"daily_medium_mining_50\",name:\"Ore Collector\",description:\"Complete 500 Mining actions\",type:be.DAILY,difficulty:ye.MEDIUM,icon:\"⛏️\",co"
+ }
+]

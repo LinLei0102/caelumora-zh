@@ -1,0 +1,647 @@
+[
+ {
+  "text": "sub-skill",
+  "count": 8,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "race:",
+  "count": 6,
+  "file": "assets\\CharacterCreationView-B3fj-trH.js"
+ },
+ {
+  "text": "scaleX(",
+  "count": 5,
+  "file": "assets\\ActiveBoostsPanel-I1f5Cu81.js"
+ },
+ {
+  "text": "panel-tabs-item",
+  "count": 5,
+  "file": "assets\\FactionShopPanel-CDOi7_37.js"
+ },
+ {
+  "text": "faction:",
+  "count": 5,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "font-semibold",
+  "count": 4,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "translate(",
+  "count": 4,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "Z M",
+  "count": 4,
+  "file": "assets\\SkillTreePanel-C60Ppk1N.js"
+ },
+ {
+  "text": "font-medium",
+  "count": 3,
+  "file": "assets\\ActiveBuffsModal-Cz2a_kT3.js"
+ },
+ {
+  "text": "class:",
+  "count": 3,
+  "file": "assets\\CharacterCreationView-B3fj-trH.js"
+ },
+ {
+  "text": "rep",
+  "count": 3,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "skill:",
+  "count": 3,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "Trade Post",
+  "count": 3,
+  "file": "assets\\FactionShopPanel-CDOi7_37.js"
+ },
+ {
+  "text": "not found",
+  "count": 3,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "rotate(",
+  "count": 3,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "bank-pill",
+  "count": 3,
+  "file": "assets\\TreasuryPanel-Bo11oYcs.js"
+ },
+ {
+  "text": "s min",
+  "count": 2,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "text-sm font-semibold",
+  "count": 2,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "reputation",
+  "count": 2,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "d ago",
+  "count": 2,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "h ago",
+  "count": 2,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "m ago",
+  "count": 2,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "pet:",
+  "count": 2,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "transition-colors flex flex-col",
+  "count": 2,
+  "file": "assets\\ClassSelectionModal-dI-ArbxQ.js"
+ },
+ {
+  "text": "blessing:",
+  "count": 2,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "mob:",
+  "count": 2,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "area:",
+  "count": 2,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "rgba(",
+  "count": 2,
+  "file": "assets\\FactionShopPanel-CDOi7_37.js"
+ },
+ {
+  "text": "getStorage",
+  "count": 2,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "serialize",
+  "count": 2,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "deserialize",
+  "count": 2,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "storage",
+  "count": 2,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "total).",
+  "count": 2,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "PP)",
+  "count": 2,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "reward",
+  "count": 2,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "prestige-card-",
+  "count": 2,
+  "file": "assets\\PrestigePanel-lirFGdYG.js"
+ },
+ {
+  "text": "PP, rising with each respec",
+  "count": 2,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "bond",
+  "count": 1,
+  "file": "assets\\AssistantsPanel-nsvlJ1x_.js"
+ },
+ {
+  "text": "focus",
+  "count": 1,
+  "file": "assets\\AssistantsPanel-nsvlJ1x_.js"
+ },
+ {
+  "text": "empty-",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "x damage on proc",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "label-section truncate",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "changed",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "unassigned",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "slipped from your grasp",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "Blessing Points",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "mo ago",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "action",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "Resource-",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "Action-",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "Equipment-",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "Enemy-",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "Gem-",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "text-sm font-medium",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "rounded-full overflow-hidden",
+  "count": 1,
+  "file": "assets\\CharacterPanel-B5FqV4Xh.js"
+ },
+ {
+  "text": "Auto-eat food:",
+  "count": 1,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "Auto-eat threshold",
+  "count": 1,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "c-splat",
+  "count": 1,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "dungeon:",
+  "count": 1,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "is following you",
+  "count": 1,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "DMG",
+  "count": 1,
+  "file": "assets\\CombatPanel-DOJ4ay9_.js"
+ },
+ {
+  "text": "text-xs font-semibold",
+  "count": 1,
+  "file": "assets\\FactionShopPanel-CDOi7_37.js"
+ },
+ {
+  "text": "you-",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "enemy-",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "kill-",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "speed",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "log-",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "unlocked",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "gold",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "skill points refunded.",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "g, +",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "Enchanted item instance",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "boost",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "Shop item",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "Unknown shop item type:",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "offer-bones-",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "drop:",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "goblin-",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "Faction shop item not found:",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "currency.gold is negative (",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "currency.gold is not finite (",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "caelumora-save-",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "inline-block",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "relative inline-flex items-center justify-center",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "active",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "workshop:",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "default:",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "settlement--",
+  "count": 1,
+  "file": "assets\\index-_slAfgWJ.js"
+ },
+ {
+  "text": "card--tome-tier text-xs",
+  "count": 1,
+  "file": "assets\\ReputationTab-Cco1lCaM.js"
+ },
+ {
+  "text": "min",
+  "count": 1,
+  "file": "assets\\ReputationTab-Cco1lCaM.js"
+ },
+ {
+  "text": "guild:",
+  "count": 1,
+  "file": "assets\\ReputationTab-Cco1lCaM.js"
+ },
+ {
+  "text": "rep)",
+  "count": 1,
+  "file": "assets\\reputationTierLabel-ByuTjNeO.js"
+ },
+ {
+  "text": "band-",
+  "count": 1,
+  "file": "assets\\SkillTreePanel-C60Ppk1N.js"
+ },
+ {
+  "text": "label-",
+  "count": 1,
+  "file": "assets\\SkillTreePanel-C60Ppk1N.js"
+ },
+ {
+  "text": "h-full overflow-y-auto",
+  "count": 1,
+  "file": "assets\\SkillTreePanel-C60Ppk1N.js"
+ },
+ {
+  "text": "sky-sheet",
+  "count": 1,
+  "file": "assets\\SkillTreePanel-C60Ppk1N.js"
+ },
+ {
+  "text": "sky-panel",
+  "count": 1,
+  "file": "assets\\SkillTreePanel-C60Ppk1N.js"
+ },
+ {
+  "text": "repeat(",
+  "count": 1,
+  "file": "assets\\TreasuryPanel-Bo11oYcs.js"
+ },
+ {
+  "text": "label",
+  "count": 1,
+  "file": "assets\\TreasuryPanel-Bo11oYcs.js"
+ },
+ {
+  "text": "ctx-menu-row",
+  "count": 1,
+  "file": "assets\\TreasuryPanel-Bo11oYcs.js"
+ },
+ {
+  "text": "Error generating stack:",
+  "count": 1,
+  "file": "assets\\vendor-react-C14am9Lm.js"
+ },
+ {
+  "text": "destroy",
+  "count": 1,
+  "file": "assets\\vendor-zustand-CTOy2FFj.js"
+ },
+ {
+  "text": "createWithEqualityFn",
+  "count": 1,
+  "file": "assets\\vendor-zustand-CTOy2FFj.js"
+ },
+ {
+  "text": "create",
+  "count": 1,
+  "file": "assets\\vendor-zustand-CTOy2FFj.js"
+ },
+ {
+  "text": "useStoreWithEqualityFn",
+  "count": 1,
+  "file": "assets\\vendor-zustand-CTOy2FFj.js"
+ },
+ {
+  "text": "useStore",
+  "count": 1,
+  "file": "assets\\vendor-zustand-CTOy2FFj.js"
+ },
+ {
+  "text": "travel food cost",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "reputation gain",
+  "count": 1,
+  "file": "assets\\WikiCombatTab-CzGTJfkF.js"
+ },
+ {
+  "text": "Preserve Resource Chance",
+  "count": 1,
+  "file": "assets\\wikiFormatters-56-eJdT5.js"
+ },
+ {
+  "text": "Operation Presence Removal per Op Kill",
+  "count": 1,
+  "file": "assets\\wikiFormatters-56-eJdT5.js"
+ },
+ {
+  "text": "Operation Rep Reduction per Op Kill",
+  "count": 1,
+  "file": "assets\\wikiFormatters-56-eJdT5.js"
+ },
+ {
+  "text": "Stamina Regen",
+  "count": 1,
+  "file": "assets\\wikiFormatters-56-eJdT5.js"
+ },
+ {
+  "text": "sectionRegistry: WikiCategory '",
+  "count": 1,
+  "file": "assets\\WikiModal-DXovskkj.js"
+ },
+ {
+  "text": "skull",
+  "count": 1,
+  "file": "assets\\WikiModal-DXovskkj.js"
+ },
+ {
+  "text": "slots",
+  "count": 1,
+  "file": "assets\\WikiModal-DXovskkj.js"
+ },
+ {
+  "text": "font-medium truncate",
+  "count": 1,
+  "file": "assets\\wikiSearch-D1h1Qt0V.js"
+ },
+ {
+  "text": "skill",
+  "count": 1,
+  "file": "assets\\WikiSkillsTab-BX8prG_z.js"
+ },
+ {
+  "text": "wiki-skill-card-",
+  "count": 1,
+  "file": "assets\\WikiSkillsTab-BX8prG_z.js"
+ },
+ {
+  "text": "crit chance",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "crit damage",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "special attack chance",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "attack speed",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "armor",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "lifesteal",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "void affinity",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "void resonance",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "per purchase)",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "casts",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ },
+ {
+  "text": "ore",
+  "count": 1,
+  "file": "assets\\WikiSystemsTab-CyWr2Axd.js"
+ }
+]

@@ -1,0 +1,1 @@
+(async () => { try { const m = await import("/assets/wikiFormatters-56-eJdT5.js"); return { action_speed: m.b({type:"action_speed",value:0.08}), skill_speed: m.b({type:"skill_speed",value:0.08,skill:"woodcutting"}), xp_gain: m.b({type:"xp_gain",value:0.05}), objective: m.a({type:"skill_level",skill:"woodcutting",targetValue:50}) }; } catch(e) { return {err:String(e)}; } })()

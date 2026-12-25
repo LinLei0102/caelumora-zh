@@ -1,0 +1,1102 @@
+[
+ {
+  "text": "A scroll crafted from star fragments. At the Enchanting Table (Enchant Equipment tab, Apply Scroll), use it on an enchanted item: one property you pick gets 5x its value (max 100%) and the item gains one more property. One per item; a Reset Scroll clears it.",
+  "count": 1,
+  "ctx": " item gains one more property. One per item; a Reset Scroll clears it.\",icon:\"🌟\",category:\"tokens\"},enchantment_reset_scroll:{id:\"enchantment_reset_scroll\",name"
+ },
+ {
+  "text": "A serene grove-side stall where Accord druids barter for natural resources.",
+  "count": 1,
+  "ctx": "ene grove-side stall where Accord druids barter for natural resources.\",icon:\"🌿\"},black_market:{name:\"Black Market Outpost\",description:\"A discreet smuggler-run"
+ },
+ {
+  "text": "A share of the XP from the skill you are training also goes to its paired skill. The pairing follows what you train, not the gem: Woodcutting feeds Construction, Mining feeds Smithing, and so on.",
+  "count": 1,
+  "ctx": "em: Woodcutting feeds Construction, Mining feeds Smithing, and so on.\",companion_empathy:\"Increases bond XP earned by assistants assigned to this skill. Bond XP"
+ },
+ {
+  "text": "A simple ring shaped from copper and gem shards (Jewelry skill)",
+  "count": 1,
+  "ctx": "ption:\"A simple ring shaped from copper and gem shards (Jewelry skill)\",icon:\"💍\",category:\"equipment\"},silver_ring_j:{id:\"silver_ring_j\",name:\"Silver Band\",desc"
+ },
+ {
+  "text": "A simple ring shaped from copper and gem shards: boosts action speed slightly",
+  "count": 1,
+  "ctx": "e ring shaped from copper and gem shards: boosts action speed slightly\",icon:\"💍\",slot:\"ring2\",levelRequired:5,skillRequired:l.JEWELRY,combatStats:{evasion:0,arm"
+ },
+ {
+  "text": "A sky-touched tree that catches and refracts the light of the heavens",
+  "count": 1,
+  "ctx": "A sky-touched tree that catches and refracts the light of the heavens\",skill:l.WOODCUTTING,levelRequired:75,areaRequired:\"caverns\",baseInterval:10800,baseSkillX"
+ },
+ {
+  "text": "A smooth, lustrous gem polished to near perfection. Rarely dropped by monsters of level 10 to 59, or polished from Rough Gems.",
+  "count": 1,
+  "ctx": "ly dropped by monsters of level 10 to 59, or polished from Rough Gems.\",icon:\"💎\",category:\"gems\"},faceted_gem:{id:\"faceted_gem\",name:\"Faceted Gem\",description:\""
+ },
+ {
+  "text": "A sun-drenched harbor town where the ocean provides bounty.",
+  "count": 1,
+  "ctx": "scription:\"A sun-drenched harbor town where the ocean provides bounty.\",icon:\"🏖️\",travelTime:3e4,discoversArea:\"forest\",firstTravelCost:[{id:\"normal_logs\",amoun"
+ },
+ {
+  "text": "A Tumba do Soberano Decaído",
+  "count": 1,
+  "ctx": "st_steps\"}},{id:\"composiia_171842\",title:\"A Tumba do Soberano Decaído\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/A Tumba do Soberano Decaído.ogg\",un"
+ },
+ {
+  "text": "A vast web-covered cavern ruled by a massive broodmother.",
+  "count": 1,
+  "ctx": "description:\"A vast web-covered cavern ruled by a massive broodmother.\",icon:\"🕸️\",levelRequired:50,areaRequired:\"forest\",waves:[{mobId:\"giant_spider\",count:2,en"
+ },
+ {
+  "text": "A void bar ring made with a precision gem or exploration tokens (Jewelry skill)",
+  "count": 1,
+  "ctx": "r ring made with a precision gem or exploration tokens (Jewelry skill)\",icon:\"💍\",category:\"equipment\"},astral_diadem:{id:\"astral_diadem\",name:\"Astral Diadem\",de"
+ },
+ {
+  "text": "A void bar ring made with a precision gem or exploration tokens; it drinks the light",
+  "count": 1,
+  "ctx": "g made with a precision gem or exploration tokens; it drinks the light\",icon:\"💍\",slot:\"ring2\",levelRequired:100,skillRequired:l.JEWELRY,combatStats:{evasion:0,a"
+ },
+ {
+  "text": "A world-tree so ancient it bleeds bark instead of sap. Stronger than steel.",
+  "count": 1,
+  "ctx": "d-tree so ancient it bleeds bark instead of sap. Stronger than steel.\",skill:l.WOODCUTTING,levelRequired:108,areaRequired:\"arcane\",baseInterval:16200,baseSkillX"
+ },
+ {
+  "text": "a[href]:not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "rea:not([inert]):not([inert] *)\",\"a[href]:not([inert]):not([inert] *)\",\"area[href]:not([inert]):not([inert] *)\",\"button:not([inert]):not([inert] *)\",\"[tabindex]"
+ },
+ {
+  "text": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-$",
+  "count": 1,
+  "ctx": ",r=\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-$\",a={};function i(d,u){if(!a[d]){a[d]={};for(var m=0;m<d.length;m++)a[d][d.charAt(m)]=m}ret"
+ },
+ {
+  "text": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=",
+  "count": 1,
+  "ctx": ",n=\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=\",r=\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-$\",a={};function i(d,u"
+ },
+ {
+  "text": "abort auxClick cancel canPlay canPlayThrough click close contextMenu copy cut drag dragEnd dragEnter dragExit dragLeave dragOver dragStart drop durationChange emptied encrypted ended error gotPointerCapture input invalid keyDown keyPress keyUp load loadedData loadedMetadata loadStart lostPointerCapture mouseDown mouseMove mouseOut mouseOver mouseUp paste pause play playing pointerCancel pointerDown pointerMove pointerOut pointerOver pointerUp progress rateChange reset resize seeked seeking stalled submit suspend timeUpdate touchCancel touchEnd touchStart volumeChange scroll toggle touchMove waiting wheel",
+  "count": 1,
+  "ctx": "ouchEnd touchStart volumeChange scroll toggle touchMove waiting wheel\".split(\" \");function ct(e,t){Hs.set(e,t),zt(t,[e])}for(var zl=0;zl<ri.length;zl++){var Tl="
+ },
+ {
+  "text": "abort canplay canplaythrough durationchange emptied encrypted ended error loadeddata loadedmetadata loadstart pause play playing progress ratechange resize seeked seeking stalled suspend timeupdate volumechange waiting",
+  "count": 1,
+  "ctx": "resize seeked seeking stalled suspend timeupdate volumechange waiting\".split(\" \"),Tc=new Set(\"cancel close invalid load scroll toggle\".split(\" \").concat(wn));fu"
+ },
+ {
+  "text": "act(...) is not supported in production builds of React.",
+  "count": 1,
+  "ctx": "throw Error(\"act(...) is not supported in production builds of React.\")}T.Children={map:bn,forEach:function(e,t,n){bn(e,function(){t.apply(this,arguments)},n)},"
+ },
+ {
+  "text": "Action auto-resumes the moment an inventory slot frees up.",
+  "count": 1,
+  "ctx": "he bank.\",\"Action auto-resumes the moment an inventory slot frees up.\"]},{type:\"fixed\",title:\"Fixed\",items:['Backpack overlay no longer says \"new items go to ba"
+ },
+ {
+  "text": "Action card stats row interval and XP icons converted to pixel-style SVGs.",
+  "count": 1,
+  "ctx": "n card stats row interval and XP icons converted to pixel-style SVGs.\",\"Bank panel section headers, building slots, and character panel header all use proper SV"
+ },
+ {
+  "text": "Action card tooltip showed the wrong XP and Mastery XP bonus % because it summed bonus values additively instead of stacking them multiplicatively — now matches the Next Rewards panel exactly.",
+  "count": 1,
+  "ctx": "g them multiplicatively — now matches the Next Rewards panel exactly.\",\"When a timed shop boost expired mid-action, the Next Rewards panel kept showing the boos"
+ },
+ {
+  "text": "Action completion now computes all randomized outcomes (preserve-input chances, gem synergy proc) before applying any rewards — if a bonus calculation fails, no partial rewards are applied.",
+  "count": 1,
+  "ctx": "wards — if a bonus calculation fails, no partial rewards are applied.\"]}]},{version:\"0.52.0\",date:\"2026-03-20\",title:\"Action UX Polish\",sections:[{type:\"changed"
+ },
+ {
+  "text": "Action tooltip max width respects the viewport — at 375 px it shrinks to fit with a 16 px gutter on each side instead of overflowing off-screen.",
+  "count": 1,
+  "ctx": "t with a 16 px gutter on each side instead of overflowing off-screen.\",\"Combat panel no longer overlaps the spec sheet stats with the duel hexagons at any width"
+ },
+ {
+  "text": "Actions auto-pause when the main-hand item is unequipped or swapped to a non-matching tool.",
+  "count": 1,
+  "ctx": "n the main-hand item is unequipped or swapped to a non-matching tool.\",\"Actions auto-resume when the correct tool is re-equipped.\"]},{type:\"changed\",title:\"Chan"
+ },
+ {
+  "text": "Actions auto-resume when the correct tool is re-equipped.",
+  "count": 1,
+  "ctx": "ing tool.\",\"Actions auto-resume when the correct tool is re-equipped.\"]},{type:\"changed\",title:\"Changed\",items:[\"Bronze Hatchet, Bronze Pickaxe, Fishing Rod, an"
+ },
+ {
+  "text": "Added exact-outcome checks for offline exploration progress and auto-sell pausing.",
+  "count": 1,
+  "ctx": "utcome checks for offline exploration progress and auto-sell pausing.\"]}]},{version:\"2.20.8\",date:\"2026-06-11\",title:\"v2.20.8 — Quiet Hardening\",sections:[{type"
+ },
+ {
+  "text": "Aether Yield gem attribute is now selectable in the gem auto-rules filter.",
+  "count": 1,
+  "ctx": "r Yield gem attribute is now selectable in the gem auto-rules filter.\"]}]},{version:\"2.17.6\",date:\"2026-05-10\",title:\"v2.17.6 — Gold Passive Repair\",sections:[{"
+ },
+ {
+  "text": "Agility auto-eat: food stored only in player inventory now correctly appears in the food selector.",
+  "count": 1,
+  "ctx": " only in player inventory now correctly appears in the food selector.\"]}]},{version:\"0.70.0\",date:\"2026-03-24\",title:\"Combat Rework\",sections:[{type:\"highlights"
+ },
+ {
+  "text": "Agility Skill: stamina-based courses with speed bonuses.",
+  "count": 1,
+  "ctx": " creation.\",\"Agility Skill: stamina-based courses with speed bonuses.\",\"Enchanting Skill: consume dead-end resources for bonuses.\",\"Prestige System: 5-tier prog"
+ },
+ {
+  "text": "Alien Void Attunement: each filled gem slot boosts gem bonuses 5%; void enchantment bonuses amplified 20%.",
+  "count": 1,
+  "ctx": "m slot boosts gem bonuses 5%; void enchantment bonuses amplified 20%.\",\"Changeling Attunement: +5% XP after spending 5+ minutes in the same area.\"]},{type:\"chan"
+ },
+ {
+  "text": "All enemies now have weakness/resistance values — using an effective style speeds up kills by 50%, ineffective slows them by 50%.",
+  "count": 1,
+  "ctx": "ffective style speeds up kills by 50%, ineffective slows them by 50%.\",\"Magic Staves: Apprentice Staff (lv20, Crafting), Mystic Staff (lv45, Crafting), Arcane S"
+ },
+ {
+  "text": "allowFullScreen async autoFocus autoPlay controls default defer disabled disablePictureInPicture disableRemotePlayback formNoValidate hidden loop noModule noValidate open playsInline readOnly required reversed scoped seamless itemScope",
+  "count": 1,
+  "ctx": "open playsInline readOnly required reversed scoped seamless itemScope\".split(\" \").forEach(function(e){b[e]=new ie(e,3,!1,e.toLowerCase(),null,!1,!1)});[\"checked"
+ },
+ {
+  "text": "Alt",
+  "count": 1,
+  "ctx": "kspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\","
+ },
+ {
+  "text": "Amplifies all per-area building bonuses. Stacks multiplicatively with building tier bonuses. Armor slot only.",
+  "count": 1,
+  "ctx": " Stacks multiplicatively with building tier bonuses. Armor slot only.\",questEfficiency:\"Increases quest gold and resource rewards. Applied when claiming complet"
+ },
+ {
+  "text": "Amplifies bonuses from socketed gems. Increases all gem attribute values while equipped.",
+  "count": 1,
+  "ctx": "rom socketed gems. Increases all gem attribute values while equipped.\",jewelryMasteryRate:\"Increases mastery XP earned specifically for Jewelry skill actions.\","
+ },
+ {
+  "text": "Amplifies class-specific mastery XP bonuses. Stacks with base class mastery multipliers. Armor slot only.",
+  "count": 1,
+  "ctx": "bonuses. Stacks with base class mastery multipliers. Armor slot only.\",classProcAmplifier:\"Increases the trigger chance of character class procs globally. Weapo"
+ },
+ {
+  "text": "Amplifies every other bonus the gems in your three character gem slots provide, after they are totalled. It never amplifies itself, and it does not apply to Treasury Capacity.",
+  "count": 1,
+  "ctx": "t never amplifies itself, and it does not apply to Treasury Capacity.\",shard_magnetism:\"Chance for bonus gem shards from Mining, Fishing and Combat.\",blessing_e"
+ },
+ {
+  "text": "An aelin-folk course set high in the silver-bough heights.",
+  "count": 1,
+  "ctx": "scription:\"An aelin-folk course set high in the silver-bough heights.\",skill:l.AGILITY,levelRequired:60,areaRequired:\"mountain\",baseInterval:8100,baseSkillXp:19"
+ },
+ {
+  "text": "An exquisite gold ring mounted with a polished gem (Jewelry skill)",
+  "count": 1,
+  "ctx": "on:\"An exquisite gold ring mounted with a polished gem (Jewelry skill)\",icon:\"💍\",category:\"equipment\"},pearl_necklace:{id:\"pearl_necklace\",name:\"Pearl Necklace\""
+ },
+ {
+  "text": "An exquisite ring mounted with a polished gem on gold wire",
+  "count": 1,
+  "ctx": "escription:\"An exquisite ring mounted with a polished gem on gold wire\",icon:\"💍\",slot:\"ring2\",levelRequired:50,skillRequired:l.JEWELRY,combatStats:{evasion:0,ar"
+ },
+ {
+  "text": "Anti-dry-streak pity system — consecutive misses on rare drops progressively increase drop chance, with configurable thresholds per resource.",
+  "count": 1,
+  "ctx": "vely increase drop chance, with configurable thresholds per resource.\",\"Four new enchantment properties: Operation Momentum, Siege Breaker, Bonus Drop Chance, D"
+ },
+ {
+  "text": "Apóstatas",
+  "count": 1,
+  "ctx": "iia/Andando em Círculos.ogg\"},{id:\"composiia_177057\",title:\"Apóstatas\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Apóstatas.ogg\",unlockCondition:{typ"
+ },
+ {
+  "text": "Apply an advanced cutting technique with gem dust to prepare gems for higher-tier infusions",
+  "count": 1,
+  "ctx": "ing technique with gem dust to prepare gems for higher-tier infusions\",skill:l.JEWELRY,levelRequired:75,baseInterval:13500,baseSkillXp:210,baseMasteryXp:18,gold"
+ },
+ {
+  "text": "Arcane Assistants got a full panel rebuild. The cramped 448-px-wide column on a 1920-px desktop is gone. The new layout fans out to a top strip (slot count, gold upkeep, and a live \"Active Bonuses\" summary across both assistants) plus a side-by-side card grid that compares your two assistants at a glance.",
+  "count": 1,
+  "ctx": "side-by-side card grid that compares your two assistants at a glance.',\"Each assistant now has a Bond Map — a 13-skill grid showing your bond level in every ski"
+ },
+ {
+  "text": "Arcane Assistants now cost gold upkeep (10g/min per active assistant). Run out of gold and they go inactive until you can afford them again.",
+  "count": 1,
+  "ctx": "Run out of gold and they go inactive until you can afford them again.\"]},{type:\"added\",title:\"Added\",items:[\"30+ new custom icons for skills, woodcutting action"
+ },
+ {
+  "text": "Arcane Assistants now opens as a full main-content panel instead of a modal overlay.",
+  "count": 1,
+  "ctx": "ts now opens as a full main-content panel instead of a modal overlay.\",'\"Open Gems\" in the Equipment screen now navigates to the Bank panel (Gems tab) instead o"
+ },
+ {
+  "text": "Arcane Sanctum now shows a passive Aether ticker. See your stockpile and per-minute trickle without opening Enchanting.",
+  "count": 1,
+  "ctx": "See your stockpile and per-minute trickle without opening Enchanting.\",\"Alerts in the sidebar now jump to the alerted area, not your last-selected one.\"]},{type"
+ },
+ {
+  "text": "Arcane Satchel backpack cosmetic finally renders the new artwork instead of a missing-image placeholder.",
+  "count": 1,
+  "ctx": "nally renders the new artwork instead of a missing-image placeholder.\"]}]},{version:\"1.8.1\",date:\"2026-04-20\",title:\"v1.8.1 — Dungeon Loot Unification\",sections"
+ },
+ {
+  "text": "Area discovery system: explore your current area to 100% to unlock the next one instead of spending exploration tokens.",
+  "count": 1,
+  "ctx": "o 100% to unlock the next one instead of spending exploration tokens.\",\"Each exploration action now yields contextual loot (resources from skills active in that"
+ },
+ {
+  "text": "Area System: 7 areas with exploration token unlock costs, travel timers, and per-skill or global bonuses.",
+  "count": 1,
+  "ctx": "on token unlock costs, travel timers, and per-skill or global bonuses.\",\"Travel system: click any unlocked area in the Area modal (🗺️) to begin travel — running"
+ },
+ {
+  "text": "area[href]:not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": ":not([inert]):not([inert] *)\",\"area[href]:not([inert]):not([inert] *)\",\"button:not([inert]):not([inert] *)\",\"[tabindex]:not(slot):not([inert]):not([inert] *)\",\""
+ },
+ {
+  "text": "Areias Escaldantes",
+  "count": 1,
+  "ctx": "chanting\",level:50}},{id:\"composiia_163180\",title:\"Areias Escaldantes\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Areias Escaldantes.ogg\",unlockCondi"
+ },
+ {
+  "text": "Assistant 2 unlocks after completing a 3-step quest chain at Arcane Sanctum.",
+  "count": 1,
+  "ctx": "ant 2 unlocks after completing a 3-step quest chain at Arcane Sanctum.\",\"🧙 Assistants button in the topbar and mobile menu — opens the Assistants modal showing "
+ },
+ {
+  "text": "Assistants System: two Arcane Assistants each grant +1 concurrent action slot (max 3 total).",
+  "count": 1,
+  "ctx": "Arcane Assistants each grant +1 concurrent action slot (max 3 total).\",\"Assistant 1 auto-unlocks on first travel to Arcane Sanctum — assigned a random fantasy n"
+ },
+ {
+  "text": "Assistants v2 — Skill-Bonded Companions: specialty (Speed Savant / Lore Keeper / Resource Hauler), skill assignment, bond system (5 levels, 40,000 XP cap), prestige amplifier (×1.25–×1.75 at level 120), cross-skill effects at bond 3+.",
+  "count": 1,
+  "ctx": "amplifier (×1.25–×1.75 at level 120), cross-skill effects at bond 3+.\",\"3 new enchanting properties: Companion Bond Rate (bond XP faster), Assigned Skill Focus "
+ },
+ {
+  "text": "attackInterval = weapon's attackSpeed (e.g. 2000 ms for swords)",
+  "count": 1,
+  "ctx": "dren:\"attackInterval = weapon's attackSpeed (e.g. 2000 ms for swords)\"}),e.jsx(\"p\",{children:\"damagePerHit = attackPower × styleMultiplier × hitChance\"}),e.jsx("
+ },
+ {
+  "text": "audio[controls]:not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "[inert]):not([inert] *)\",\"audio[controls]:not([inert]):not([inert] *)\",\"video[controls]:not([inert]):not([inert] *)\",'[contenteditable]:not([contenteditable=\"fa"
+ },
+ {
+  "text": "audio/flac;",
+  "count": 1,
+  "ctx": "\"),flac:!!(t.canPlayType(\"audio/x-flac;\")||t.canPlayType(\"audio/flac;\")).replace(/^no$/,\"\")},e},_unlockAudio:function(){var e=this||r;if(!(e._audioUnlocked||!e."
+ },
+ {
+  "text": "audio/m4a;",
+  "count": 1,
+  "ctx": "/,\"\"),m4a:!!(t.canPlayType(\"audio/x-m4a;\")||t.canPlayType(\"audio/m4a;\")||t.canPlayType(\"audio/aac;\")).replace(/^no$/,\"\"),m4b:!!(t.canPlayType(\"audio/x-m4b;\")||t"
+ },
+ {
+  "text": "audio/m4b;",
+  "count": 1,
+  "ctx": "/,\"\"),m4b:!!(t.canPlayType(\"audio/x-m4b;\")||t.canPlayType(\"audio/m4b;\")||t.canPlayType(\"audio/aac;\")).replace(/^no$/,\"\"),mp4:!!(t.canPlayType(\"audio/x-mp4;\")||t"
+ },
+ {
+  "text": "audio/mp3;",
+  "count": 1,
+  "ctx": "[1],10)<15;return e._codecs={mp3:!!(!l&&(n||t.canPlayType(\"audio/mp3;\").replace(/^no$/,\"\"))),mpeg:!!n,opus:!!t.canPlayType('audio/ogg; codecs=\"opus\"').replace(/"
+ },
+ {
+  "text": "audio/mp4;",
+  "count": 1,
+  "ctx": "/,\"\"),mp4:!!(t.canPlayType(\"audio/x-mp4;\")||t.canPlayType(\"audio/mp4;\")||t.canPlayType(\"audio/aac;\")).replace(/^no$/,\"\"),weba:!!(!m&&t.canPlayType('audio/webm; "
+ },
+ {
+  "text": "audio/mp4; codecs=\"ec-3\"",
+  "count": 1,
+  "ctx": ").replace(/^no$/,\"\")),dolby:!!t.canPlayType('audio/mp4; codecs=\"ec-3\"').replace(/^no$/,\"\"),flac:!!(t.canPlayType(\"audio/x-flac;\")||t.canPlayType(\"audio/flac;\"))"
+ },
+ {
+  "text": "audio/mpeg;",
+  "count": 1,
+  "ctx": "f t.canPlayType!=\"function\")return e;var n=t.canPlayType(\"audio/mpeg;\").replace(/^no$/,\"\"),o=e._navigator?e._navigator.userAgent:\"\",u=o.match(/OPR\\/(\\d+)/g),l=u"
+ },
+ {
+  "text": "audio/ogg; codecs=\"opus\"",
+  "count": 1,
+  "ctx": "(/^no$/,\"\"))),mpeg:!!n,opus:!!t.canPlayType('audio/ogg; codecs=\"opus\"').replace(/^no$/,\"\"),ogg:!!t.canPlayType('audio/ogg; codecs=\"vorbis\"').replace(/^no$/,\"\"),"
+ },
+ {
+  "text": "audio/wav; codecs=\"1\"",
+  "count": 1,
+  "ctx": "bis\"').replace(/^no$/,\"\"),wav:!!(t.canPlayType('audio/wav; codecs=\"1\"')||t.canPlayType(\"audio/wav\")).replace(/^no$/,\"\"),aac:!!t.canPlayType(\"audio/aac;\").replac"
+ },
+ {
+  "text": "audio/x-caf;",
+  "count": 1,
+  "ctx": "pe(\"audio/aac;\").replace(/^no$/,\"\"),caf:!!t.canPlayType(\"audio/x-caf;\").replace(/^no$/,\"\"),m4a:!!(t.canPlayType(\"audio/x-m4a;\")||t.canPlayType(\"audio/m4a;\")||t."
+ },
+ {
+  "text": "audio/x-flac;",
+  "count": 1,
+  "ctx": "decs=\"ec-3\"').replace(/^no$/,\"\"),flac:!!(t.canPlayType(\"audio/x-flac;\")||t.canPlayType(\"audio/flac;\")).replace(/^no$/,\"\")},e},_unlockAudio:function(){var e=this"
+ },
+ {
+  "text": "audio/x-m4a;",
+  "count": 1,
+  "ctx": "\"audio/x-caf;\").replace(/^no$/,\"\"),m4a:!!(t.canPlayType(\"audio/x-m4a;\")||t.canPlayType(\"audio/m4a;\")||t.canPlayType(\"audio/aac;\")).replace(/^no$/,\"\"),m4b:!!(t.c"
+ },
+ {
+  "text": "audio/x-m4b;",
+  "count": 1,
+  "ctx": "(\"audio/aac;\")).replace(/^no$/,\"\"),m4b:!!(t.canPlayType(\"audio/x-m4b;\")||t.canPlayType(\"audio/m4b;\")||t.canPlayType(\"audio/aac;\")).replace(/^no$/,\"\"),mp4:!!(t.c"
+ },
+ {
+  "text": "audio/x-mp4;",
+  "count": 1,
+  "ctx": "(\"audio/aac;\")).replace(/^no$/,\"\"),mp4:!!(t.canPlayType(\"audio/x-mp4;\")||t.canPlayType(\"audio/mp4;\")||t.canPlayType(\"audio/aac;\")).replace(/^no$/,\"\"),weba:!!(!m"
+ },
+ {
+  "text": "Auto-eat threshold for stamina: configure when food is consumed.",
+  "count": 1,
+  "ctx": "h.\",\"Auto-eat threshold for stamina: configure when food is consumed.\",\"Passive stamina regeneration: 2/sec when not doing agility.\",\"Manual rest button: recove"
+ },
+ {
+  "text": "Auto-Salvage and Auto-Lock (Pinned Attributes) sections in the Gem Auto-Rules panel are now collapsible (collapsed by default).",
+  "count": 1,
+  "ctx": " the Gem Auto-Rules panel are now collapsible (collapsed by default).\",\"New Discord button on the sidebar, right of Wiki.\",\"Modal backdrop is now denser (90% bl"
+ },
+ {
+  "text": "Auto-save encountered an error. Your progress may not be saved.",
+  "count": 1,
+  "ctx": "sage:\"Auto-save encountered an error. Your progress may not be saved.\",duration:5e3,dedupKey:\"save-error\"})}function AP(){var e,t,s,n,r,a;try{if(!window.__cgEna"
+ },
+ {
+  "text": "Auto-save failures now show a warning instead of failing silently.",
+  "count": 1,
+  "ctx": "\",\"Auto-save failures now show a warning instead of failing silently.\"]}]},{version:\"1.6.0\",date:\"2026-04-07\",title:\"v1.6.0 — Quick Wins + Wiki + UX Polish\",sec"
+ },
+ {
+  "text": "Auto-sell now requires a commerce building in your current area.",
+  "count": 1,
+  "ctx": "ms:[\"Auto-sell now requires a commerce building in your current area.\",\"Without one, auto-sell pauses for that resource and the resource flows to inventory inst"
+ },
+ {
+  "text": "Auto-sell requires the Auto-Merchant prestige upgrade.",
+  "count": 1,
+  "ctx": "ture\",message:\"Auto-sell requires the Auto-Merchant prestige upgrade.\"},auto_sell_unsellable:{title:\"Cannot Auto-Sell\",message:\"This resource cannot be sold.\"}}"
+ },
+ {
+  "text": "Backpack no longer shifts up and down when you pick up the first item or hit inventory cap.",
+  "count": 1,
+  "ctx": "fts up and down when you pick up the first item or hit inventory cap.\",\"Auto-eat picker and faction target picker now sit on an opaque background, readable agai"
+ },
+ {
+  "text": "Backpack Skins system — cosmetic inventory skins purchasable with Prestige Points (Arcane Satchel 25 PP, Void Pouch 50 PP).",
+  "count": 1,
+  "ctx": "asable with Prestige Points (Arcane Satchel 25 PP, Void Pouch 50 PP).\",\"Backpack opens with animation when clicking the inventory button, showing items inside.\""
+ },
+ {
+  "text": "Backspace",
+  "count": 1,
+  "ctx": ",Scroll:\"ScrollLock\",MozPrintableKey:\"Unidentified\"},tc={8:\"Backspace\",9:\"Tab\",12:\"Clear\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",2"
+ },
+ {
+  "text": "Bank \"Sell All But 1\" button now immediately reflects the updated quantity in the detail panel without needing to re-click the item.",
+  "count": 1,
+  "ctx": "ed quantity in the detail panel without needing to re-click the item.']}]},{version:\"0.24.0\",date:\"2026-02-28\",title:\"Bug Fixes & Quality of Life\",sections:[{ty"
+ },
+ {
+  "text": "Bank and inventory now play audio feedback — withdraw from bank plays equip sound, deposit to bank plays unequip sound. Applies to all transfer types: resource, enchanted item, and gem.",
+  "count": 1,
+  "ctx": "nd. Applies to all transfer types: resource, enchanted item, and gem.\",\"Chronicle Timeline v2 now fully live — action sessions log a summary on stop (skill, cou"
+ },
+ {
+  "text": "Bank Expansion shop item: one repeatable upgrade replacing the old Bank Expansion I–V items, max 10 purchases, price scales from 500g to 7.5M.",
+  "count": 1,
+  "ctx": "xpansion I–V items, max 10 purchases, price scales from 500g to 7.5M.\",\"Long-press support (500ms) on inventory slots and bank item cards for touch/mobile playe"
+ },
+ {
+  "text": "Bank item cards and the Treasury menu no longer show a price the sale does not pay.",
+  "count": 1,
+  "ctx": "s and the Treasury menu no longer show a price the sale does not pay.\",\"XP potions past level 105 no longer award the 105 and 115 skill points again.\",\"XP potio"
+ },
+ {
+  "text": "Bank item detail shows the active sell route on hover — Trade Post tier or Treasury 0.5× fallback.",
+  "count": 1,
+  "ctx": "tive sell route on hover — Trade Post tier or Treasury 0.5× fallback.\",'Area sidebar \"Structures\" section retired — info now lives only in the Building Board pi"
+ },
+ {
+  "text": "Bank maintenance, building placement and tier upgrades, gem merges and rerolls, faction shop purchases, and every enchanting gold cost now record a ledger entry in your currency history and count toward gold-spent statistics. Previously these silently slipped past the records panel.",
+  "count": 1,
+  "ctx": "statistics. Previously these silently slipped past the records panel.\"]}]},{version:\"2.18.16\",date:\"2026-05-19\",title:\"v2.18.16 — Mastery XP Baseline Surface\",s"
+ },
+ {
+  "text": "Bank now has a Gems tab for gem overflow storage.",
+  "count": 1,
+  "ctx": "e preview picker.\",\"Bank now has a Gems tab for gem overflow storage.\",\"Chronicle Timeline v2: action summaries, equipment changes, offline gains, area travel, "
+ },
+ {
+  "text": "Bank panel: click any item to see its full details in the right column — icon, name, quantity, description, and action buttons.",
+  "count": 1,
+  "ctx": "right column — icon, name, quantity, description, and action buttons.\",\"Faction Prices section shows which factions want the item, base gold and rep per unit, a"
+ },
+ {
+  "text": "Bank right column replaced: old Inventory panel removed, new Item Detail panel shows on item click.",
+  "count": 1,
+  "ctx": "d Inventory panel removed, new Item Detail panel shows on item click.\",\"Item detail panel shows Withdraw 1, Withdraw All, Sell All, and Equip buttons — same act"
+ },
+ {
+  "text": "Bank sell tooltip no longer re-renders on every game tick when an item is selected.",
+  "count": 1,
+  "ctx": "tip no longer re-renders on every game tick when an item is selected.\",\"Faction shop sell preview now matches actual payout when Chain Reward, Vendor Insight, o"
+ },
+ {
+  "text": "Bank: clicking \"Use\" on an Enchantment Reset Scroll now switches to the Enchanted tab (where you can right-click an item to reset it) instead of opening an unhelpful confirmation modal.",
+  "count": 1,
+  "ctx": "item to reset it) instead of opening an unhelpful confirmation modal.']},{type:\"fixed\",title:\"Fixed\",items:[\"Crash on consuming a Void Scroll: the Void Resonanc"
+ },
+ {
+  "text": "Bank: item hover tooltips showing name, description, and sell price per unit.",
+  "count": 1,
+  "ctx": "em hover tooltips showing name, description, and sell price per unit.\",'Settings: \"Reward Notifications\" toggle to disable floating XP/resource pop-ups on actio"
+ },
+ {
+  "text": "Banquete, Lareira e Quinhentos Canecos de Cerveja",
+  "count": 1,
+  "ctx": "siia_164522\",title:\"Banquete, Lareira e Quinhentos Canecos de Cerveja\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Banquete, Lareira e Quinhentos Cane"
+ },
+ {
+  "text": "base × (1 + overflow/200)",
+  "count": 1,
+  "ctx": "jsx(\"span\",{className:\"font-mono\",children:\"base × (1 + overflow/200)\"}),\".\"]})]})]})]}),e.jsxs(\"div\",{children:[e.jsx(\"p\",{className:\"text-xs font-semibold mb-"
+ },
+ {
+  "text": "Below the high passes the slopes are scree and scrub, crossed by goat tracks and old miners' trails. Mapping them turns up what earlier prospectors left behind, and the way toward the far sands.",
+  "count": 1,
+  "ctx": "at earlier prospectors left behind, and the way toward the far sands.\",skill:l.EXPLORATION,levelRequired:34,areaRequired:\"mountain\",baseInterval:5250,baseSkillX"
+ },
+ {
+  "text": "Bind a polished gem with refined gem dust to forge a magically infused ring",
+  "count": 1,
+  "ctx": " polished gem with refined gem dust to forge a magically infused ring\",skill:l.JEWELRY,levelRequired:65,baseInterval:16200,baseSkillXp:205,baseMasteryXp:16,gold"
+ },
+ {
+  "text": "Bind a primordial soul into a prismatic shard: the oldest magic, fused into the purest gem (produces Tier 3-4 gem, heavily weighted toward Tier 4)",
+  "count": 1,
+  "ctx": "he purest gem (produces Tier 3-4 gem, heavily weighted toward Tier 4)\",skill:l.JEWELRY,levelRequired:115,areaRequired:\"arcane\",baseInterval:18900,baseSkillXp:11"
+ },
+ {
+  "text": "Bind ancient dragon essence onto a scroll that wipes an enchanted item and resets its reroll cost",
+  "count": 1,
+  "ctx": "onto a scroll that wipes an enchanted item and resets its reroll cost\",skill:l.ENCHANTING,levelRequired:90,areaRequired:\"arcane\",baseInterval:16200,baseSkillXp:"
+ },
+ {
+  "text": "Bind powerful arcane forces into a faceted gem (produces Tier 2-3 gem)",
+  "count": 1,
+  "ctx": "ind powerful arcane forces into a faceted gem (produces Tier 2-3 gem)\",skill:l.JEWELRY,levelRequired:70,baseInterval:20250,baseSkillXp:220,baseMasteryXp:35,gold"
+ },
+ {
+  "text": "Bird Nests open: 100–200 gold each, often a Gem Shard, sometimes Exploration Tokens.",
+  "count": 1,
+  "ctx": ": 100–200 gold each, often a Gem Shard, sometimes Exploration Tokens.\",\"Open all on Bird Nests opens a whole stack at once.\",\"New Exploration 34 action, Scoutin"
+ },
+ {
+  "text": "Bless an amulet with resource-attracting enchantments",
+  "count": 1,
+  "ctx": "e\",description:\"Bless an amulet with resource-attracting enchantments\",skill:l.CRAFTING,levelRequired:55,baseInterval:5400,baseSkillXp:130,baseMasteryXp:22,gold"
+ },
+ {
+  "text": "Blessing system: 15 blessings (lv30–110), 2 active slots, BP resource, Altar action for converting bones to BP.",
+  "count": 1,
+  "ctx": "2 active slots, BP resource, Altar action for converting bones to BP.\",\"Special attacks on 10 weapons — passive proc on action completion with configurable trig"
+ },
+ {
+  "text": "Bonus breakdown modal shows an Area Signatures entry when an owned-area boon applies to the current action.",
+  "count": 1,
+  "ctx": "gnatures entry when an owned-area boon applies to the current action.\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Sovereign’s Boon no longer claims to apply at Home "
+ },
+ {
+  "text": "Bonus Breakdown panel: new \"Gold per Action\" row showing intrinsic, skill-tree, and gem gold sources separately.",
+  "count": 1,
+  "ctx": "\" row showing intrinsic, skill-tree, and gem gold sources separately.',\"Welcome Back modal now shows per-skill gold gained in the offline summary.\"]},{type:\"cha"
+ },
+ {
+  "text": "Bonus Breakdown: Equipment Familiarity is now a separate entry (✨ cyan) in speed and XP tooltips, showing the exact % bonus from time spent with each equipped item.",
+  "count": 1,
+  "ctx": "s, showing the exact % bonus from time spent with each equipped item.\",\"Bonus Breakdown: Combat speed tooltip now shows Effective Style (+33%) or Resistant Styl"
+ },
+ {
+  "text": "Bonus Crit Damage gem attribute wired into the combat gem's random pool.",
+  "count": 1,
+  "ctx": "us Crit Damage gem attribute wired into the combat gem's random pool.\",\"Crit damage breakdown in combat tooltips.\",\"Fortune combat contributions: accuracy multi"
+ },
+ {
+  "text": "Bonus Drop Chance enchantment and Loot Luck gem now apply to dungeon drops (was mob-only).",
+  "count": 1,
+  "ctx": "hantment and Loot Luck gem now apply to dungeon drops (was mob-only).\"]}]},{version:\"1.8.0\",date:\"2026-04-19\",title:\"v1.8.0 — Enchant Workflow + Sound Cleanup\","
+ },
+ {
+  "text": "Bows and crossbows are now equippable main-hand weapons that boost Combat speed and XP — craft them with Fletching to unlock them.",
+  "count": 1,
+  "ctx": "boost Combat speed and XP — craft them with Fletching to unlock them.\",\"Equip items directly from the Bank detail panel — no need to switch to the Equipment tab"
+ },
+ {
+  "text": "Bronze Hatchet, Bronze Pickaxe, Fishing Rod, and Combat Sword now require level 1 (down from 10–25) so new players can equip them immediately.",
+  "count": 1,
+  "ctx": " level 1 (down from 10–25) so new players can equip them immediately.\",\"Shop tutorial step updated to mention buying tools.\"]}]},{version:\"0.38.0\",date:\"2026-03"
+ },
+ {
+  "text": "Building losses apply while offline too; the Chronicle records them.",
+  "count": 1,
+  "ctx": "\"Building losses apply while offline too; the Chronicle records them.\",\"Default area structures always survive territory changes.\"]},{type:\"fixed\",title:\"Fixed\""
+ },
+ {
+  "text": "button:not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "ref]:not([inert]):not([inert] *)\",\"button:not([inert]):not([inert] *)\",\"[tabindex]:not(slot):not([inert]):not([inert] *)\",\"audio[controls]:not([inert]):not([ine"
+ },
+ {
+  "text": "calc(50% + ",
+  "count": 1,
+  "ctx": "0ms ease\"}}),e.jsx(\"div\",{style:{position:\"absolute\",left:`calc(50% + ${o/2}%)`,top:-3,bottom:-3,width:3,borderRadius:2,background:n?\"var(--border-mid)\":\"var(--"
+ },
+ {
+  "text": "Calmaria",
+  "count": 1,
+  "ctx": "el\",skill:\"cooking\",level:25}},{id:\"composiia_182791\",title:\"Calmaria\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Calmaria.ogg\",unlockCondition:{type"
+ },
+ {
+  "text": "cancel close invalid load scroll toggle",
+  "count": 1,
+  "ctx": "iting\".split(\" \"),Tc=new Set(\"cancel close invalid load scroll toggle\".split(\" \").concat(wn));function li(e,t,n){var r=e.type||\"unknown-event\";e.currentTarget=n"
+ },
+ {
+  "text": "Cannot merge equipped gems. Unsocket them first.",
+  "count": 1,
+  "ctx": "nnot Merge\",message:\"Cannot merge equipped gems. Unsocket them first.\"}),!1;if(c.isLocked||d.isLocked)return oe({type:\"gem_operation_error\",severity:\"error\",tit"
+ },
+ {
+  "text": "Capitão Martin",
+  "count": 1,
+  "ctx": "ill:\"fishing\",level:50}},{id:\"composiia_170516\",title:\"Capitão Martin\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Capitão Martin.ogg\",unlockCondition"
+ },
+ {
+  "text": "CapsLock",
+  "count": 1,
+  "ctx": "\",13:\"Enter\",16:\"Shift\",17:\"Control\",18:\"Alt\",19:\"Pause\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowU"
+ },
+ {
+  "text": "Carl Olsen",
+  "count": 1,
+  "ctx": ":\"3 icons\",url:\"http://darkzaitzev.deviantart.com\"},{name:\"Carl Olsen\",works:\"3 icons\",url:\"https://twitter.com/unstoppableCarl\"},{name:\"Cathelineau\",works:\"2 i"
+ },
+ {
+  "text": "Caro Asercion",
+  "count": 1,
+  "ctx": "url:\"https://game-icons.net/about.html#authors\"},{name:\"Caro Asercion\",works:\"5 icons\",url:\"https://game-icons.net/about.html#authors\"},{name:\"Sbed\",works:\"4 ic"
+ },
+ {
+  "text": "Carve decorative patterns into a rough gem using fine tools",
+  "count": 1,
+  "ctx": "cription:\"Carve decorative patterns into a rough gem using fine tools\",skill:l.JEWELRY,levelRequired:30,baseInterval:8100,baseSkillXp:65,baseMasteryXp:10,gold:2"
+ },
+ {
+  "text": "Cathelineau",
+  "count": 1,
+  "ctx": " icons\",url:\"https://twitter.com/unstoppableCarl\"},{name:\"Cathelineau\",works:\"2 icons\",url:\"https://game-icons.net/about.html#authors\"},{name:\"Willdabeast\",work"
+ },
+ {
+  "text": "Chama Aconchegante",
+  "count": 1,
+  "ctx": "ntId:\"first_blood\"}},{id:\"composiia_181871\",title:\"Chama Aconchegante\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Chama Aconchegante.ogg\",unlockCondi"
+ },
+ {
+  "text": "Chance for actions to double-count toward quest objectives. Checked per action completion. Armor slot only.",
+  "count": 1,
+  "ctx": "ard quest objectives. Checked per action completion. Armor slot only.\",vendorBargain:\"Increases gold earned when selling resources to faction vendors. Accessory"
+ },
+ {
+  "text": "Chance for an action to produce twice its output. Only one multiplier applies per completion: a gem triple, a mastery 99 double and a skill tree double all beat this one, but this one fires before your Double Chance enchant and any racial double.",
+  "count": 1,
+  "ctx": "is one fires before your Double Chance enchant and any racial double.\",preserve_input_chance:\"Chance for an action to refund its material costs after it complet"
+ },
+ {
+  "text": "Chance for bonus gem shards from Mining, Fishing and Combat.",
+  "count": 1,
+  "ctx": "gnetism:\"Chance for bonus gem shards from Mining, Fishing and Combat.\",blessing_efficiency:\"Reduces the Blessing Point cost of each combat action.\",combat_feroc"
+ },
+ {
+  "text": "change click focusin focusout input keydown keyup selectionchange",
+  "count": 1,
+  "ctx": "e\",\"change click focusin focusout input keydown keyup selectionchange\".split(\" \"));zt(\"onSelect\",\"focusout contextmenu dragend focusin keydown keyup mousedown m"
+ },
+ {
+  "text": "Changelog Modal: auto-shows on version update.",
+  "count": 1,
+  "ctx": "across 6 categories.\",\"Changelog Modal: auto-shows on version update.\",\"Credits Modal: attribution for sound creators.\",\"Sound settings with master and per-cate"
+ },
+ {
+  "text": "Channel focused arcane energy through a precision gem for elevated tier outcomes (produces Tier 2-4 gem)",
+  "count": 1,
+  "ctx": "gh a precision gem for elevated tier outcomes (produces Tier 2-4 gem)\",skill:l.JEWELRY,levelRequired:95,baseInterval:24300,baseSkillXp:800,baseMasteryXp:24,gold"
+ },
+ {
+  "text": "Channel magical energy into a rough gem to awaken its power (produces Tier 1 gem)",
+  "count": 1,
+  "ctx": "cal energy into a rough gem to awaken its power (produces Tier 1 gem)\",skill:l.JEWELRY,levelRequired:10,baseInterval:10800,baseSkillXp:33,baseMasteryXp:8,costs:"
+ },
+ {
+  "text": "Channel orc trophy energy into steel boots - Enchanting practice",
+  "count": 1,
+  "ctx": "ion:\"Channel orc trophy energy into steel boots - Enchanting practice\",skill:l.ENCHANTING,levelRequired:48,baseInterval:6750,baseSkillXp:105,baseMasteryXp:18,go"
+ },
+ {
+  "text": "children dangerouslySetInnerHTML defaultValue defaultChecked innerHTML suppressContentEditableWarning suppressHydrationWarning style",
+  "count": 1,
+  "ctx": "nerHTML suppressContentEditableWarning suppressHydrationWarning style\".split(\" \").forEach(function(e){b[e]=new ie(e,0,!1,e,null,!1,!1)});[[\"acceptCharset\",\"acce"
+ },
+ {
+  "text": "Christopherderp",
+  "count": 1,
+  "ctx": "eesound.org/people/BBoz87/sounds/816447/\"},{username:\"Christopherderp\",soundId:\"342200\",license:\"CC0\",soundName:\"Menu Button Click\",profileUrl:\"https://freesoun"
+ },
+ {
+  "text": "Chronicle panel now opens to the Collection tab when navigating from a new-discovery notification.",
+  "count": 1,
+  "ctx": "the Collection tab when navigating from a new-discovery notification.\",\"Areas button in the sidebar now opens the Areas panel instead of a legacy modal.\",\"Sideb"
+ },
+ {
+  "text": "Chronicle Timeline v2 & Sound System Completion",
+  "count": 1,
+  "ctx": "e:\"2026-04-01\",title:\"Chronicle Timeline v2 & Sound System Completion\",sections:[{type:\"added\",title:\"Added\",items:[\"Bank and inventory now play audio feedback "
+ },
+ {
+  "text": "Class and race resource procs now respect auto-sell.",
+  "count": 1,
+  "ctx": "when it fails.\",\"Class and race resource procs now respect auto-sell.\",\"Warlock void bonuses were zero both online and offline.\",\"Quest Efficiency was applying "
+ },
+ {
+  "text": "Class procs that promised a rare fish, a gem tier or an enchant tier now grant it.",
+  "count": 1,
+  "ctx": "hat promised a rare fish, a gem tier or an enchant tier now grant it.\"]},{type:\"changed\",title:\"Changed\",items:[\"Wealth removes part of the empty result on the "
+ },
+ {
+  "text": "Clothing Squeek",
+  "count": 1,
+  "ctx": "rganpurkis\",soundId:\"379971\",license:\"CC0\",soundName:\"Clothing Squeek\",profileUrl:\"https://freesound.org/people/morganpurkis/\",soundUrl:\"https://freesound.org/p"
+ },
+ {
+  "text": "Collection items are now clickable — opens the Wiki directly to that item's detail page.",
+  "count": 1,
+  "ctx": "e now clickable — opens the Wiki directly to that item's detail page.\",\"Tiered loot display in mob tooltips — shows common, uncommon, rare, and very rare drops "
+ },
+ {
+  "text": "Collection overhaul — All / Unlocked / Locked filters on every tab, clickable items open the Wiki, and a new Gems tab tracks all 13 gem discoveries.",
+  "count": 1,
+  "ctx": "tems open the Wiki, and a new Gems tab tracks all 13 gem discoveries.\",\"Dungeon mastery XP now goes through the full bonus pipeline — equipment, prestige, skill"
+ },
+ {
+  "text": "Combat actions and jewelry infusions that consume costs also auto-draw from Treasury now.",
+  "count": 1,
+  "ctx": "ewelry infusions that consume costs also auto-draw from Treasury now.\",\"Resume gates after a paused action read combined inventory + bank, so resuming after a d"
+ },
+ {
+  "text": "Combat auto-eat: all cooked food now appears in the food picker regardless of storage location.",
+  "count": 1,
+  "ctx": "d food now appears in the food picker regardless of storage location.\",\"Agility auto-eat: food stored only in player inventory now correctly appears in the food"
+ },
+ {
+  "text": "Combat panel no longer overlaps the spec sheet stats with the duel hexagons at any width. The previous fixed layout was tuned for ~1280 px and broke everywhere else; the new layout has explicit fallback shapes.",
+  "count": 1,
+  "ctx": "d broke everywhere else; the new layout has explicit fallback shapes.\"]}]},{version:\"2.4.1\",date:\"2026-04-28\",title:\"v2.4.1 — Branching Paths\",sections:[{type:\""
+ },
+ {
+  "text": "Combat stat breakdown crit chance was missing enchantment and gem sources.",
+  "count": 1,
+  "ctx": "t stat breakdown crit chance was missing enchantment and gem sources.\",\"Combat stat breakdown attack power was missing enchantment combat damage and skill tree "
+ },
+ {
+  "text": "Combat stat breakdowns show per-equipment contributions — see exactly what each equipped item provides.",
+  "count": 1,
+  "ctx": "uipment contributions — see exactly what each equipped item provides.\"]},{type:\"added\",title:\"Added\",items:[\"Dungeon tiered loot tables: 6 dungeons with themati"
+ },
+ {
+  "text": "Combat style no longer double-dips into both speed and damage pipelines.",
+  "count": 1,
+  "ctx": "bat style no longer double-dips into both speed and damage pipelines.\",\"Lifesteal no longer double-dips (removed old defensive lifesteal).\",\"Special attack bonu"
+ },
+ {
+  "text": "Common reddish-brown ore used in basic crafting",
+  "count": 1,
+  "ctx": "pper Ore\",description:\"Common reddish-brown ore used in basic crafting\",icon:\"🟫\",category:\"ore\"},tin_ore:{id:\"tin_ore\",name:\"Tin Ore\",description:\"Soft silvery "
+ },
+ {
+  "text": "Completion Log integration: Gems category with 4 milestone titles (💠 Gem Seeker, 💎 Gemologist, ✨ Master Gemsmith, 🌟 Gem Ascendant).",
+  "count": 1,
+  "ctx": "les (💠 Gem Seeker, 💎 Gemologist, ✨ Master Gemsmith, 🌟 Gem Ascendant).\",\"Gem modal UI: comprehensive interface with stats, socket management, merge mode.\",'Keybo"
+ },
+ {
+  "text": "Completion Passives footnote gained a concrete example so the per-skill cap math is no longer abstract.",
+  "count": 1,
+  "ctx": "d a concrete example so the per-skill cap math is no longer abstract.\"]}]},{version:\"2.18.10\",date:\"2026-05-19\",title:\"v2.18.10 — Wiki Polish + Doc Pins\",sectio"
+ },
+ {
+  "text": "compositionend focusout keydown keypress keyup mousedown",
+  "count": 1,
+  "ctx": "ositionEnd\",\"compositionend focusout keydown keypress keyup mousedown\".split(\" \"));zt(\"onCompositionStart\",\"compositionstart focusout keydown keypress keyup mou"
+ },
+ {
+  "text": "compositionstart focusout keydown keypress keyup mousedown",
+  "count": 1,
+  "ctx": "ionStart\",\"compositionstart focusout keydown keypress keyup mousedown\".split(\" \"));zt(\"onCompositionUpdate\",\"compositionupdate focusout keydown keypress keyup m"
+ },
+ {
+  "text": "compositionupdate focusout keydown keypress keyup mousedown",
+  "count": 1,
+  "ctx": "nUpdate\",\"compositionupdate focusout keydown keypress keyup mousedown\".split(\" \"));var wn=\"abort canplay canplaythrough durationchange emptied encrypted ended e"
+ },
+ {
+  "text": "Comprehensive sort & filter system for gem management.",
+  "count": 1,
+  "ctx": "tige levels.\",\"Comprehensive sort & filter system for gem management.\",\"Safety features: gem locking and confirmation dialogs.\"]},{type:\"fixed\",title:\"Fixed\",it"
+ },
+ {
+  "text": "Concentrated gem dust processed into a potent powder used for advanced infusions",
+  "count": 1,
+  "ctx": "d gem dust processed into a potent powder used for advanced infusions\",icon:\"✨\",category:\"gems\"},precision_gem:{id:\"precision_gem\",name:\"Precision Gem\",descript"
+ },
+ {
+  "text": "Concurrent action limit: auto-resuming paused actions now correctly evicts the oldest action when at the 3-action cap.",
+  "count": 1,
+  "ctx": "ions now correctly evicts the oldest action when at the 3-action cap.\"]}]},{version:\"0.5.0\",date:\"2026-02-01\",title:\"Agility Rework\",sections:[{type:\"highlights"
+ },
+ {
+  "text": "Construction actions are no longer area-locked — do them anywhere (level requirements still apply).",
+  "count": 1,
+  "ctx": "nger area-locked — do them anywhere (level requirements still apply).\",\"Tier progress now advances buildings across ALL your areas, not just the one you're stan"
+ },
+ {
+  "text": "Construction is now a playable skill — earn Construction Points from 12+ build actions and spend them on permanent structures via the Building Board.",
+  "count": 1,
+  "ctx": "ctions and spend them on permanent structures via the Building Board.\",\"Structures provide permanent passive bonuses to XP, action speed, and resource gain that"
+ },
+ {
+  "text": "Construction opens with Verdant Woods. Jewelry opens with your first gem shard.",
+  "count": 1,
+  "ctx": "on opens with Verdant Woods. Jewelry opens with your first gem shard.\",\"Locked skills cannot be started and gain no XP, online or offline. The XP potion skips t"
+ },
+ {
+  "text": "Construction skill-tree nodes and mastery milestones now add build progress.",
+  "count": 1,
+  "ctx": "ction skill-tree nodes and mastery milestones now add build progress.\",\"The Steel set's top bonus needs 7 pieces instead of 8, so it can finally activate.\",\"Con"
+ },
+ {
+  "text": "Cooking 110 (Chef's Instinct): 8% chance on action completion to yield +1 extra food item.",
+  "count": 1,
+  "ctx": "nstinct): 8% chance on action completion to yield +1 extra food item.\",\"Cooking 120: Auto-eat restores +15% more HP from all food.\",\"Fishing 120: Auto-eat resto"
+ },
+ {
+  "text": "Coração de Breu",
+  "count": 1,
+  "ctx": "l:\"smithing\",level:25}},{id:\"composiia_164521\",title:\"Coração de Breu\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Coração de Breu.ogg\"},{id:\"composii"
+ },
+ {
+  "text": "Correction to v0.66.0: Companion Resonance boosts only an assistant assigned to the gem's skill, not every companion.",
+  "count": 1,
+  "ctx": "s only an assistant assigned to the gem's skill, not every companion.\",\"The gem screen says which gem bonuses offline progress skips: speed, XP, mastery, yield "
+ },
+ {
+  "text": "Correction to v0.97.0: XP per Saved Loadout gives 0.8–4.0% each, by gem tier, for up to 5 loadouts, online only.",
+  "count": 1,
+  "ctx": " gives 0.8–4.0% each, by gem tier, for up to 5 loadouts, online only.\",\"Correction to v0.66.0: Companion Resonance boosts only an assistant assigned to the gem'"
+ },
+ {
+  "text": "Craft an enchanted shortbow from sky-touched aurora wood",
+  "count": 1,
+  "ctx": "description:\"Craft an enchanted shortbow from sky-touched aurora wood\",skill:l.FLETCHING,levelRequired:70,baseInterval:7425,baseSkillXp:220,baseMasteryXp:28,gol"
+ },
+ {
+  "text": "Craft the ultimate longbow infused with sky-touched aurora wood",
+  "count": 1,
+  "ctx": "tion:\"Craft the ultimate longbow infused with sky-touched aurora wood\",skill:l.FLETCHING,levelRequired:85,baseInterval:8100,baseSkillXp:320,baseMasteryXp:35,gol"
+ },
+ {
+  "text": "Crafting actions auto-draw materials from your Treasury when the Backpack is short.",
+  "count": 1,
+  "ctx": "ns auto-draw materials from your Treasury when the Backpack is short.\",\"This applies to bars, logs, ores, raw fish, gems, leather, and most other crafting mater"
+ },
+ {
+  "text": "CRITICAL: Rerolling gems no longer causes them to disappear.",
+  "count": 1,
+  "ctx": ",items:[\"CRITICAL: Rerolling gems no longer causes them to disappear.\",\"Gem bonuses no longer apply to paused actions.\",\"Multiple gems with the same synergy no "
+ },
+ {
+  "text": "Cross-area watch: territories within two steps",
+  "count": 1,
+  "ctx": "\",value:2,description:\"Cross-area watch: territories within two steps\"},prerequisite:\"watchtower_spire_t1\"},{id:\"watchtower_spire_t3\",name:\"Skywatch Spire\",desc"
+ },
+ {
+  "text": "Cross-Skill XP gem attribute (T1–T4: 2–10% range): gem version uses fixed per-skill pairings.",
+  "count": 1,
+  "ctx": "bute (T1–T4: 2–10% range): gem version uses fixed per-skill pairings.\",\"Passive Milestone system: unlocked when a prestiged skill reaches lv110 or lv120. Speed,"
+ },
+ {
+  "text": "Cross-Skill XP: new node type that grants a fraction of XP earned to a partner skill (e.g. Woodcutting → Construction). Also available as a gem attribute.",
+  "count": 1,
+  "ctx": "(e.g. Woodcutting → Construction). Also available as a gem attribute.\",\"Passive Milestones: reaching lv110 or lv120 in a prestiged skill permanently unlocks a c"
+ },
+ {
+  "text": "Crystallized Aether is sky-magic that only forms inside the Arcane Sanctum. Endgame Enchanting (lv70+ crafts) consumes it. Stored as a regular inventory item with no top-level cap, drains from backpack first then bank, like every other Enchanting cost.",
+  "count": 1,
+  "ctx": "ains from backpack first then bank, like every other Enchanting cost.\"}),e.jsxs(\"div\",{className:\"bg-obsidian-base/40 rounded p-2 space-y-1\",children:[e.jsx(\"p\""
+ },
+ {
+  "text": "currency.gold is negative (",
+  "count": 1,
+  "ctx": "(Number.isFinite(a.gold)?a.gold<0&&t.push(`currency.gold is negative (${a.gold})`):t.push(`currency.gold is not finite (${a.gold})`))}for(const a of[\"health\",\"s"
+ },
+ {
+  "text": "currency.gold is not finite (",
+  "count": 1,
+  "ctx": "y.gold is negative (${a.gold})`):t.push(`currency.gold is not finite (${a.gold})`))}for(const a of[\"health\",\"stamina\"])if(n[a]&&typeof n[a]==\"object\"){const i=n"
+ },
+ {
+  "text": "Cut precise facets into a polished gem to maximize brilliance",
+  "count": 1,
+  "ctx": "iption:\"Cut precise facets into a polished gem to maximize brilliance\",skill:l.JEWELRY,levelRequired:60,baseInterval:13500,baseSkillXp:160,baseMasteryXp:28,gold"
+ },
+ {
+  "text": "damage = baseDamage × (1 - reduction)",
+  "count": 1,
+  "ctx": " + 100)\"}),e.jsx(\"p\",{children:\"damage = baseDamage × (1 - reduction)\"})]}),e.jsxs(\"p\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[\"Exa"
+ },
+ {
+  "text": "damage = baseDamage × (1 + overflow / 200)",
+  "count": 1,
+  "ctx": "or\"}),e.jsx(\"p\",{children:\"damage = baseDamage × (1 + overflow / 200)\"})]}),e.jsxs(\"p\",{className:\"text-[10px]\",style:{color:\"var(--text-muted)\"},children:[\"Exa"
+ },
+ {
+  "text": "damage = damage × (1 - totalDR)",
+  "count": 1,
+  "ctx": "ive sources)\"]}),e.jsx(\"p\",{children:\"damage = damage × (1 - totalDR)\"})]}),e.jsxs(\"p\",{className:\"text-[10px] mt-1\",style:{color:\"var(--text-muted)\"},children:"
+ },
+ {
+  "text": "Damage: 100 × (1 + 20/200) = 100 × 1.10 =",
+  "count": 1,
+  "ctx": "0\"}),e.jsxs(\"p\",{children:[\"Damage: 100 × (1 + 20/200) = 100 × 1.10 =\",\" \",e.jsx(\"span\",{style:{color:\"rgba(248,113,113,0.9)\"},children:\"110 damage\"})]}),e.jsx("
+ },
+ {
+  "text": "damagePerHit = attackPower × styleMultiplier × hitChance",
+  "count": 1,
+  "ctx": "\",{children:\"damagePerHit = attackPower × styleMultiplier × hitChance\"}),e.jsx(\"p\",{children:\"killTime ≈ enemyHP / averageDamagePerAttack\"})]}),e.jsxs(\"div\",{cl"
+ },
+ {
+  "text": "Delapouite",
+  "count": 1,
+  "ctx": "ks:\"208 icons\",url:\"https://lorcblog.blogspot.com\"},{name:\"Delapouite\",works:\"151 icons\",url:\"https://delapouite.com\"},{name:\"Faithtoken\",works:\"13 icons\",url:\""
+ },
+ {
+  "text": "Depois da Batalha",
+  "count": 1,
+  "ctx": "Coração de Breu.ogg\"},{id:\"composiia_173739\",title:\"Depois da Batalha\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Depois da Batalha.ogg\",unlockCondit"
+ },
+ {
+  "text": "Destino Incerto",
+  "count": 1,
+  "ctx": "ill:\"combat\",level:99}},{id:\"composiia_181860\",title:\"Destino Incerto\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Destino Incerto.ogg\"},{id:\"composii"
+ },
+ {
+  "text": "details:not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "ype:not([inert]):not([inert] *)\",\"details:not([inert]):not([inert] *)\"],Rl=gx.join(\",\"),fx=typeof Element>\"u\",Ro=fx?function(){}:Element.prototype.matches||Elem"
+ },
+ {
+  "text": "details:not([open]) *",
+  "count": 1,
+  "ctx": "t-of-type\"),u=d?t.parentElement:t;if(Ro.call(u,\"details:not([open]) *\"))return!0;if(!n||n===\"full\"||n===\"full-native\"||n===\"legacy-full\"){if(typeof r==\"function"
+ },
+ {
+  "text": "details>summary:first-of-type",
+  "count": 1,
+  "ctx": "===\"collapse\")return!0;var d=Ro.call(t,\"details>summary:first-of-type\"),u=d?t.parentElement:t;if(Ro.call(u,\"details:not([open]) *\"))return!0;if(!n||n===\"full\"||"
+ },
+ {
+  "text": "details>summary:first-of-type:not([inert]):not([inert] *)",
+  "count": 1,
+  "ctx": "inert] *)',\"details>summary:first-of-type:not([inert]):not([inert] *)\",\"details:not([inert]):not([inert] *)\"],Rl=gx.join(\",\"),fx=typeof Element>\"u\",Ro=fx?functi"
+ },
+ {
+  "text": "Deziro Kaj Pereo",
+  "count": 1,
+  "ctx": "/Destino Incerto.ogg\"},{id:\"composiia_170520\",title:\"Deziro Kaj Pereo\",artist:\"Composiia\",file:\"./bg-sounds/artist/Composiia/Deziro Kaj Pereo.ogg\"},{id:\"composi"
+ },
+ {
+  "text": "Double-resource chance across the board: high-variance gathering output.",
+  "count": 1,
+  "ctx": "ble-resource chance across the board: high-variance gathering output.\"},{name:\"Mecha\",icon:\"⚙️\",theme:\"Overclocking streak: consecutive actions stack a chain bo"
+ },
+ {
+  "text": "DPS-based offline combat calculation using estimated kill time.",
+  "count": 1,
+  "ctx": "n).\",\"DPS-based offline combat calculation using estimated kill time.\",\"Percent format option for bonus breakdown tooltips.\"]},{type:\"changed\",title:\"Changed\",i"
+ },
+ {
+  "text": "Drag items between backpack slots to reorder them (desktop only; mobile defers to a later patch).",
+  "count": 1,
+  "ctx": "slots to reorder them (desktop only; mobile defers to a later patch).\",\"Drop on an empty slot to move; drop on an occupied slot to swap positions.\"]}]},{version"
+ },
+ {
+  "text": "Dungeon area names: show human-readable names instead of internal identifiers.",
+  "count": 1,
+  "ctx": "rea names: show human-readable names instead of internal identifiers.\",\"Equipment and mob names in dungeon UI: properly formatted with title case.\",\"Action disp"
+ },
+ {
+  "text": "Dungeon clear rewards now route through the same drop system as the rest of the game — Fortune scaling, the Rare Drop Table, the pity tracker, and Chronicle logging all participate.",
+  "count": 1,
+  "ctx": "e Drop Table, the pity tracker, and Chronicle logging all participate.\",\"Chronicle gets a dedicated 🗝️ dungeon_cleared card showing clear time, waves cleared, X"
+ },
+ {
+  "text": "Dungeon Loot gem rules carry over to Plunder, and a reroll restores the standard attribute count.",
+  "count": 1,
+  "ctx": " over to Plunder, and a reroll restores the standard attribute count.\",\"The travel step of the tutorial also shows at level 10.\",\"Tutorial Complete! now ends th"
+ },
+ {
+  "text": "Each combat style has its own XP track. Earn sub-skill XP by fighting with that style. Sub-skill XP ",
+  "count": 1,
+  "ctx": "P track. Earn sub-skill XP by fighting with that style. Sub-skill XP \",e.jsx(\"strong\",{style:{color:\"rgba(74,222,128,0.9)\"},children:\"never resets\"}),\": it pers"
+ },
+ {
+  "text": "Each milestone unlocks a tutorial step explaining a new system:",
+  "count": 1,
+  "ctx": "dren:\"Each milestone unlocks a tutorial step explaining a new system:\"}),e.jsx(\"div\",{className:\"text-[10px] space-y-0.5\",style:{color:\"var(--text-muted)\"},chil"
+ },
+ {
+  "text": "Each piece of equipment gains familiarity as you use it during active actions. Each familiarity level boosts that item's own bonuses by 2%, rather than a fixed list of stats. Familiarity does ",
+  "count": 1,
+  "ctx": "n bonuses by 2%, rather than a fixed list of stats. Familiarity does \",e.jsx(\"strong\",{style:{color:\"rgba(248,113,113,0.9)\"},children:\"NOT\"}),\" \",\"increase duri"
+ },
+ {
+  "text": "eatInterval = max(1000, 6000 × (1 − totalSpeedBonus))",
+  "count": 1,
+  "ctx": ".9)\"},children:\"eatInterval = max(1000, 6000 × (1 − totalSpeedBonus))\"}),e.jsxs(\"p\",{className:\"text-[10px] mb-1\",style:{color:\"var(--text-muted)\"},children:[\"M"
+ },
+ {
+  "text": "Elder Items: legacy star-scrolled items grandfathered with unique faded gold styling.",
+  "count": 1,
+  "ctx": "acy star-scrolled items grandfathered with unique faded gold styling.\",\"2 new enchantment properties: Void Affinity, Cross-Skill Resonance.\",\"3 new gem attribut"
+ },
+ {
+  "text": "Empty. Deposit items from your Backpack to store them here.",
+  "count": 1,
+  "ctx": "[ee===0&&\"Empty. Deposit items from your Backpack to store them here.\",me&&e.jsx(\"span\",{style:{color:\"var(--status-danger)\"},children:\"Vault full: new item typ"
+ },
+ {
+  "text": "Enchanted item border hierarchy: Elder (gold) > Void (violet) > Star (amber) > Normal (purple).",
+  "count": 1,
+  "ctx": "archy: Elder (gold) > Void (violet) > Star (amber) > Normal (purple).\"]},{type:\"fixed\",title:\"Fixed\",items:[\"Duplicate cost display removed from action tooltips"
+ },
+ {
+  "text": "Enchanted Item Storage panel was showing the wrong Reset Scroll gold cost (global counter instead of per-item counter).",
+  "count": 1,
+  "ctx": " Reset Scroll gold cost (global counter instead of per-item counter).\",\"Ring of Endurance drop was invisible in action tooltips — now shown correctly in the Dro"
+ },
+ {
+  "text": "Enchanted items are unique instances — properties persist when you unequip and re-equip an item.",
+  "count": 1,
+  "ctx": "instances — properties persist when you unequip and re-equip an item.\",\"New panel for viewing, equipping, or discarding stored enchanted items.\",'Enchantment bo"
+ },
+ {
+  "text": "Enchanted items in player Inventory — when you enchant an item it goes to your Inventory first (overflows to Bank if full).",
+  "count": 1,
+  "ctx": " an item it goes to your Inventory first (overflows to Bank if full).\",\"Right-click / long-press Inventory slot context menu for enchanted items: Equip, Move to"
+ },
+ {
+  "text": "Enchanted items in storage now appear directly in the Equipment panel — no need to visit the Enchanting tab to re-equip them.",
+  "count": 1,
+  "ctx": "uipment panel — no need to visit the Enchanting tab to re-equip them.\",\"Discard and Reset Cost buttons are accessible from the Equipment panel alongside the Equ"
+ },
+ {
+  "text": "Enchanted items in storage now appear in a dedicated \"✨ Enchanted\" filter tab in Available Equipment, making them easy to find regardless of how many items you own.",
+  "count": 1,
+  "ctx": "pment, making them easy to find regardless of how many items you own.']}]},{version:\"0.28.0\",date:\"2026-03-02\",title:\"Polish & Fixes\",sections:[{type:\"fixed\",ti"
+ },
+ {
+  "text": "Enchanted items no longer lose their properties when you equip a different item to the same slot.",
+  "count": 1,
+  "ctx": "se their properties when you equip a different item to the same slot.\",\"Enchanted items in storage now appear directly in the Equipment panel — no need to visit"
+ },
+ {
+  "text": "Enchanted-item icons in your inventory now show the proper item icon with the ✨ overlay (no more emoji fallback).",
+  "count": 1,
+  "ctx": "how the proper item icon with the ✨ overlay (no more emoji fallback).\",\"Gem icons in the Bank Gems tab and the dedicated Gem grid now render the gem art instead"
+ },
+ {
+  "text": "Enchanting auto-resume no longer triggers when no target slot is selected.",
+  "count": 1,
+  "ctx": "nting auto-resume no longer triggers when no target slot is selected.\"]}]},{version:\"0.32.0\",date:\"2026-03-07\",title:\"Area System & Star Events\",sections:[{type"
+ },
+ {
+  "text": "Enchanting Skill: consume dead-end resources for bonuses.",
+  "count": 1,
+  "ctx": " bonuses.\",\"Enchanting Skill: consume dead-end resources for bonuses.\",\"Prestige System: 5-tier progression with shop (20 items).\",\"Resource selling system in B"
+ },
+ {
+  "text": "Enchantment loss bug: equipping any item to a slot that held an enchanted item now correctly moves the enchanted instance to storage instead of discarding it.",
+  "count": 1,
+  "ctx": "tly moves the enchanted instance to storage instead of discarding it.\",'Mastery task description text now reads correctly (e.g. \"Reach mastery level 99 on 1 act"
+ },
+ {
+  "text": "Enchantment properties and gem attributes that described an effect and delivered nothing now work.",
+  "count": 1,
+  "ctx": "m attributes that described an effect and delivered nothing now work.\",\"Assistant upkeep is now a share of your income. It costs far more, but assistants never "
+ },
+ {
+  "text": "Enchantment property: Preserve Input — chance to refund all crafting costs on completion (similar to gem preserve chance).",
+  "count": 1,
+  "ctx": "nd all crafting costs on completion (similar to gem preserve chance).\",\"Enchantment property: Combat Damage Bonus — reduces combat action interval, increasing e"
+ },
+ {
+  "text": "Enchantment Reset Scroll cost now escalates per item, not globally — each enchanted item tracks its own reset count starting at 1,000g.",
+  "count": 1,
+  "ctx": " — each enchanted item tracks its own reset count starting at 1,000g.\",\"Ring of Endurance: a rare drop from the Hefin Agility Course (level 60) — grants −20% st"
+ },
+ {
+  "text": "Enchantment Reset Scroll gold cost is now tracked per enchanted item instead of globally. Resetting one item frequently no longer raises costs on other items.",
+  "count": 1,
+  "ctx": " Resetting one item frequently no longer raises costs on other items.\",\"Bank expansion (Prestige Shop) now allows up to 5 purchases (+100 total bonus slots, up "
+ },
+ {
+  "text": "Enchantment system expanded with 4 new property types: Preserve Input, Combat Damage, Combat Defense, and Agility Efficiency — bringing the total to 10 enchantment properties.",
+  "count": 1,
+  "ctx": "Agility Efficiency — bringing the total to 10 enchantment properties.\",\"Gem attribute pool expanded with 2 new types: Enchanting Potency (boosts enchantment pro"
+ },
+ {
+  "text": "End",
+  "count": 1,
+  "ctx": "e\",20:\"CapsLock\",27:\"Escape\",32:\" \",33:\"PageUp\",34:\"PageDown\",35:\"End\",36:\"Home\",37:\"ArrowLeft\",38:\"ArrowUp\",39:\"ArrowRight\",40:\"ArrowDown\",45:\"Insert\",46:\"Dele"
+ },
+ {
+  "text": "Endgame logs: Yew → Silvermoss, Magic → Aurora, Elder → Starwood, Ancient → Worldroot. The trees and the bows crafted from them have new names too. Oak, willow, maple, birch, teak, and redwood — real-world species — keep their names.",
+  "count": 1,
+  "ctx": "le, birch, teak, and redwood — real-world species — keep their names.\",\"Dragon armor → Wyrmscale armor: helmet, platelegs, gauntlets, boots, shield, body, sword"
+ },
+ {
+  "text": "Equip button in the Bank item detail panel for any equipment item.",
+  "count": 1,
+  "ctx": "\",\"Equip button in the Bank item detail panel for any equipment item.\",\"Slot filter bar in the Equipment panel (All, Main Hand, Helmet, Body, etc.) — only shows"
+ },
+ {
+  "text": "Equip swap now routes the swapped-out item back to where you picked from (treasury or backpack).",
+  "count": 1,
+  "ctx": "wapped-out item back to where you picked from (treasury or backpack).\"]}]},{version:\"2.17.20\",date:\"2026-05-12\",title:\"v2.17.20 — Combat Ops Discipline\",section"
+ },
+ {
+  "text": "Equipment comparison panel no longer disappears when moving the mouse from the item card into the panel.",
+  "count": 1,
+  "ctx": "r disappears when moving the mouse from the item card into the panel.\",'Bank \"Sell All But 1\" button now immediately reflects the updated quantity in the detail"
+ }
+]
