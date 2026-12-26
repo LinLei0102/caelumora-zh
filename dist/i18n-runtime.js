@@ -1,4 +1,103 @@
 /* Caelumora 简体中文汉化运行时：双语选择器 + 设置面板语言切换 */
+/* 单实例锁自愈：原版使用 origin 级、永久持有的 Web Lock「caelumora-save-owner」，
+   同域其他页面或浏览器后台/睡眠标签残留的幽灵锁会让单标签玩家永远卡在锁屏。
+   这里按路径隔离锁名，并在判定 follower 前用 BroadcastChannel 心跳确认真有活跃标签；
+   无响应则视为幽灵锁并自动接管。 */
+(function () {
+  var ORIG = 'caelumora-save-owner';
+  var locks = typeof navigator !== 'undefined' && navigator.locks;
+  if (!locks || typeof locks.request !== 'function') return;
+  try {
+    var scoped = ORIG + ':' + location.pathname;
+    var channelName = 'caelumora-lock-probe:' + location.pathname;
+    var token = Math.random().toString(36).slice(2) + '-' + Date.now();
+    var peers = Object.create(null);
+    var ch = null;
+
+    function prune() {
+      var now = Date.now();
+      for (var k in peers) if (now - peers[k] > 4000) delete peers[k];
+    }
+    function ping() {
+      if (!ch) return;
+      try { ch.postMessage({ type: 'ping', id: token }); } catch (e) {}
+      prune();
+    }
+    function ensureChannel() {
+      if (ch || typeof BroadcastChannel === 'undefined') return;
+      try {
+        ch = new BroadcastChannel(channelName);
+        ch.onmessage = function (e) {
+          var d = e.data;
+          if (!d || !d.id || d.id === token) return;
+          peers[d.id] = Date.now();
+          if (d.type === 'ping') {
+            try { ch.postMessage({ type: 'pong', id: token }); } catch (err) {}
+          }
+        };
+        ping();
+        setInterval(ping, 1200);
+      } catch (e) { ch = null; }
+    }
+    function hasLivePeer() {
+      ensureChannel();
+      ping();
+      return new Promise(function (resolve) {
+        setTimeout(function () {
+          prune();
+          resolve(Object.keys(peers).length > 0);
+        }, 300);
+      });
+    }
+    function takeover(cb) {
+      var name = scoped + ':takeover:' + Date.now() + ':' + Math.random().toString(36).slice(2, 6);
+      origRequest(name, { ifAvailable: true }, function (lock) {
+        cb(lock || null);
+      }).catch(function () { cb(null); });
+    }
+
+    var origRequest = locks.request.bind(locks);
+    Object.defineProperty(locks, 'request', {
+      configurable: true,
+      writable: true,
+      value: function (name, options, callback) {
+        if (name !== ORIG) return origRequest(name, options, callback);
+        var cb = typeof options === 'function' ? options : callback;
+        var opts = typeof options === 'function' ? undefined : options;
+        if (opts && opts.ifAvailable) {
+          return origRequest(scoped, { ifAvailable: true }, function (lock) {
+            if (lock) { cb(lock); return; }
+            hasLivePeer().then(function (live) {
+              if (live) cb(null);
+              else takeover(cb);
+            });
+          }).catch(function () { cb(null); });
+        }
+        // Follower waiting for promotion: never deadlock on a ghost lock.
+        var settled = false;
+        var guard = setTimeout(function () {
+          if (settled) return;
+          hasLivePeer().then(function (live) {
+            if (settled || live) return;
+            settled = true;
+            takeover(cb);
+          });
+        }, 2200);
+        return origRequest(scoped, opts, function (lock) {
+          if (settled) return;
+          settled = true;
+          clearTimeout(guard);
+          cb(lock);
+        }).catch(function (err) {
+          clearTimeout(guard);
+          throw err;
+        });
+      }
+    });
+  } catch (e) {
+    // If patching is unsupported, leave the native lock manager untouched.
+  }
+})();
 (function () {
   var KEY = 'caelumora_lang';
   function getLang() {
